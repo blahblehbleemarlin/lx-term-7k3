@@ -202,7 +202,7 @@ body.boss main svg{filter:grayscale(1)}
 <body>
 <header>
   <div class="topbar">
-    <div class="brand" id="brandTitle">宏观政治 × 全球半导体 情报终端<small id="syncLbl">BASELINE 2026-11-24 · v2 · FULL · 4.19</small></div>
+    <div class="brand" id="brandTitle">宏观政治 × 全球半导体 情报终端<small id="syncLbl">BASELINE 2026-11-24 · v2 · FULL · 4.20</small></div>
     <div class="spacer"></div>
     <div class="tools">
       <button id="btnNote" title="Shift+N">+ 快速记录</button><button id="btnWeekly">◷ 3分钟周报</button><button class="primary" id="btnPrompt">⧉ 复制今日更新指令</button><button id="btnImport">⇪ 导入增量 JSON</button><button class="ghost" id="btnGloss">[? 体制与级别图鉴]</button>
@@ -943,7 +943,7 @@ function openImport(){
       }catch(e){res.innerHTML='<div class="box"><h4 class="red">✕ 解析失败</h4><p class="mono" style="font-size:12px">'+esc(e.message)+'</p><p class="dim">检查是否为合法 JSON（引号、逗号、括号）。</p></div>';}
     };}});
 }
-function updateSyncLbl(){$('#syncLbl').textContent='BASELINE '+BASELINE+' · SYNC '+(S.lastSync||BASELINE)+' · v2 · FULL 4.19';}
+function updateSyncLbl(){$('#syncLbl').textContent='BASELINE '+BASELINE+' · SYNC '+(S.lastSync||BASELINE)+' · v2 · FULL 4.20';}
 
 /* ---------- 快速记录 ---------- */
 function openQuickNote(edit){
@@ -3331,6 +3331,48 @@ function bindSim(m){
     if(k[1]==='on')s.on[k[2]]=el.checked?1:0;else if(k[1]==='t'){var v=parseFloat(el.value);if(isFinite(v))s.t[+k[2]]=Math.max(10,Math.min(100,v));}else{var v2=parseFloat(el.value);if(isFinite(v2))s[k[1]]=v2;}
     save();if(el.type==='range'){var sp=el.nextElementSibling;if(sp)sp.textContent=el.value;clearTimeout(simT);simT=setTimeout(function(){simRefresh(m);},250);}else simRefresh(m);};});
   var r=$('#simReset',m);if(r)r.onclick=function(){S.ui.sim={};save();simRefresh(m);toast('已恢复默认假设');};}
+/* ---- ④-A0c 选前预测 vs 实际（校准）---- */
+var CAL={asof:'2026-11-28 中选会暂定票数（正式以 12/4 审定为准）',races:[
+ {k:'tpe',n:'台北',a:'蒋万安',b:'沈伯洋',act:[781312,664586],note:'投票率 72.1%（2022 年 67.7%）。沈只在中山·大同小赢，北投·士林打平，其余 4 区全输。',
+  p:[['中国时报','封关','电话？',44.1,37.1],['东森民调云','日期未核实','未核实',48.6,41.1],['ETtoday 民调云','11/13–15','网络问卷',48.1,42.0],['TVBS','11/14–15','市话＋手机',46,44],['锋灿传媒','11/4–9','市话＋网络',43.0,44.7],['联合报','未核实','未核实',41,45],['信民协会','11/11–13','估计得票率',33.8,48.6]],
+  m:[['模拟器（默认）',74],['Kalshi 选前',57],['Polymarket 选前',56.5]]},
+ {k:'ntp',n:'新北',a:'李四川',b:'苏巧慧',act:[1120555,1055630],note:'投票率 64.3%（2022 年约 55.6%）。高投票率没有帮到苏。',
+  p:[['中国时报','封关','未核实',null,null,3.6],['鉅闻/皮尔森','7/20','未查到',50.85,44.06],['TVBS（国民党委托）','7/20–23','市话',43.7,36.8],['TVBS','封关','未查到',42.4,43.0],['震传媒','9/23','未查到',37.1,38.2],['TPOC（AI 模拟）','11/17','非民调',49.27,50.73],['镜新闻','11/5','未查到',32.8,47.7]],
+  m:[['模拟器（只用 TVBS）',45],['Kalshi 选前',28],['Polymarket 选前',26]]},
+ {k:'txg',n:'台中',a:'江启臣',b:'何欣纯',actM:-2.29,note:'本次最大冷门：民进党翻盘。民调和盘口都押错方向。',
+  p:[['TVBS','最后一次','电话',null,null,12.6]],m:[['Kalshi 选前',79],['Polymarket 选前',73.5]]},
+ {k:'khh',n:'高雄',a:'柯志恩',b:'赖瑞隆',actM:-7.1,note:'民调普遍低估了民进党。',
+  p:[['TVBS','最后一次','电话',null,null,-0.6],['网络问卷','选前','网络问卷',46.1,44.6]],m:[['Kalshi 选前',20],['Polymarket 选前',21.1]]},
+ {k:'tnn',n:'台南',a:'谢龙介',b:'陈亭妃',actM:-7.8,note:'民调高估了民进党的领先幅度，但方向正确。',
+  p:[['TVBS','最后一次','电话',null,null,-23]],m:[['Kalshi 选前',8]]}]};
+function calAct(r){if(r.actM!=null)return r.actM;var a=r.act[0],b=r.act[1];return (a-b)/(a+b)*100;}
+function calPM(p){return p[5]!=null?p[5]:(p[3]-p[4])/(p[3]+p[4])*100;}
+function calF(x,d){return (x>0?'+':'')+x.toFixed(d==null?1:d);}
+function calHTML(){
+  var h='<section class="panel" id="calPanel"><div class="panel-head"><h2 class="amber">④-A0c 选前预测 vs 实际 · 校准表</h2><span class="sub">'+esc(CAL.asof)+'</span></div>';
+  h+='<div class="note" style="margin-bottom:10px">差距一律是“蓝减绿”，换算成两人得票率差。误差 = 预测 − 实际：负数表示低估了蓝营，正数表示高估了蓝营。胜率用 Brier 分数打分：(1 − 给实际赢家的概率)²，越小越准，0.25 等于抛硬币。</div>';
+  h+='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px">';
+  var allP=[],allM=[];
+  CAL.races.forEach(function(r){var A=calAct(r),blueWon=A>0;
+    var c='<div class="pc" style="border-left-color:'+(blueWon?'#5b8def':'#4caf7a')+'"><b>'+r.n+'：'+r.a+' vs '+r.b+'</b> <span class="mono" style="color:'+(blueWon?'#5b8def':'#4caf7a')+'">实际 '+calF(A,2)+'</span>'+(r.act?' <span class="dim mono" style="font-size:11px">'+r.act[0].toLocaleString()+' : '+r.act[1].toLocaleString()+'</span>':'');
+    c+='<div class="dim" style="font-size:11.5px;margin:3px 0 6px">'+esc(r.note)+'</div><table class="t" style="font-size:11.5px"><tr><th>民调</th><th>时间</th><th>方式</th><th>预测</th><th>误差</th></tr>';
+    r.p.map(function(p){var m=calPM(p);return {p:p,m:m,e:m-A};}).sort(function(x,y){return Math.abs(x.e)-Math.abs(y.e);}).forEach(function(o,i){allP.push([r.n,o.p[0],o.e]);c+='<tr><td>'+(i===0?'🎯 ':'')+esc(o.p[0])+'</td><td class="mono dim">'+esc(o.p[1])+'</td><td class="dim">'+esc(o.p[2])+'</td><td class="mono">'+calF(o.m)+'</td><td class="mono" style="color:'+(Math.abs(o.e)<3?'#4caf7a':Math.abs(o.e)<7?'#e0a84a':'#e05a5a')+'">'+calF(o.e)+'</td></tr>';});
+    c+='</table><table class="t" style="font-size:11.5px;margin-top:6px"><tr><th>胜率来源</th><th>'+esc(r.a)+' 胜率</th><th>Brier</th></tr>';
+    r.m.forEach(function(q){var pw=blueWon?q[1]/100:1-q[1]/100,b=Math.pow(1-pw,2);allM.push([r.n,q[0],b]);c+='<tr><td>'+esc(q[0])+'</td><td class="mono">'+q[1]+'%</td><td class="mono" style="color:'+(b<0.1?'#4caf7a':b<0.25?'#e0a84a':'#e05a5a')+'">'+b.toFixed(3)+'</td></tr>';});
+    if(r.k==='tpe'){c+='<tr><td>“沈 ≥4” · 模拟器</td><td class="mono">沈≥4 9%</td><td class="mono" style="color:#4caf7a">'+Math.pow(0.09,2).toFixed(3)+'</td></tr><tr><td>“沈 ≥4” · Kalshi Yes 价</td><td class="mono">沈≥4 31%</td><td class="mono" style="color:#e0a84a">'+Math.pow(0.31,2).toFixed(3)+'</td></tr>';}
+    c+='</table></div>';h+=c;});
+  h+='</div>';
+  var mk=allM.filter(function(x){return /Kalshi|Polymarket/.test(x[1]);}),md=allM.filter(function(x){return /模拟器/.test(x[1]);});
+  function avg(a){return a.length?a.reduce(function(s,x){return s+x[2];},0)/a.length:0;}
+  var mkN=mk.filter(function(x){return x[0]==='台北'||x[0]==='新北';});
+  h+='<div class="pc" style="margin-top:14px;border-left-color:var(--amber)"><b>这次学到的五件事</b><ol style="margin:6px 0 0 18px;font-size:12.5px;line-height:1.65">';
+  h+='<li><b>双北民调都低估了蓝营约 4 个点</b>（台北 TVBS −5.9、新北 TVBS −3.7）；最准的是中国时报（台北 +0.5、新北 +0.6）。</li>';
+  h+='<li><b>中南部的误差更大，而且方向不一</b>：台中 TVBS +14.9、高雄 +6.5（高估蓝营），台南 −15.2（高估绿营）。这几份“最后一次”可能是几个月前的民调，所以不能简单地“全部往蓝营修正”，而是：离投票日越远、越少人做的民调，越不能信。</li>';
+  h+='<li><b>盘口在双北的平均 Brier 是 '+avg(mkN).toFixed(2)+'，模拟器是 '+avg(md).toFixed(2)+'</b>。盘口在双北押得太偏绿，可能是跟着“洋流”的网络声势走；但它在台中押江启臣近八成也错了，所以它不是固定偏向哪一边，比较像在追逐当下的气氛和新闻热度。</li>';
+  h+='<li><b>口径不同、方法不明或日期未核实的民调误差最大</b>：信民协会（估计得票率）−26、镜新闻 −21.5、联合报（日期未核实）−12.7、高雄网络问卷 +8.8。下次优先看方法公开的电话民调，以及中时这种这次表现稳定的。</li>';
+  h+='<li><b>投票率高不等于对绿营有利</b>：台北 72.1%、新北 64.3% 都创了近年新高，蓝营照样赢。年龄模型里“多出来的票全是年轻人”的情境没有发生。</li>';
+  h+='</ol><div class="dim" style="font-size:11px;margin-top:6px">下次可以调整的设定：民调误差默认值从 6 点提高到 7–8 点（台中误差达 15 点）；双北封关民调先往蓝营修正约 3–4 点；中时、TVBS 给较高权重；薄盘（例如成交量只有约 1.2 万美元的“沈 ≥4”盘）的价格不当作“市场共识”。</div></div></section>';
+  return h;}
 /* =========================================================
    10. 路由 / 渲染 / 事件
    ========================================================= */
@@ -3349,7 +3391,7 @@ function renderMain(){
     post(m);renderFeed();renderDiff();renderRadar();
   }else if(k==='m2'){m.innerHTML=renderM2()+dcMapHTML()+cnTeamHTML();bindWires(m);bindM2(m);bindCnTeam(m);bindDcMap(m);post(m);}
   else if(k==='m3'){m.innerHTML=renderM3()+nukeHTML()+aisHTML()+econHTML();var af=$('#aisFear',m);if(af)af.onclick=openFear;bindWires(m);bindM3(m);bindScore(m);bindEcon(m);var nb=$('#nukeOpen',m);if(nb)nb.onclick=openNuke;post(m);}
-  else if(k==='m4'){m.innerHTML=nightHTML()+simHTML()+twHTML()+electionHTML()+twmHTML()+twplHTML()+twMidHTML()+twpHTML()+twsHTML()+twhHTML()+twjpPeopleHTML()+kcardsHTML()+renderM4();bindM4(m);bindNight(m);bindSim(m);bindTW(m);bindElection(m);bindTwm(m);bindTwpl(m);bindTwMid(m);bindTwp(m);bindTws(m);bindTwh(m);bindTWJP(m);$$('[data-k]',m).forEach(function(el){el.onclick=function(){openKCard(el.getAttribute('data-k'));};});post(m);}
+  else if(k==='m4'){m.innerHTML=calHTML()+nightHTML()+simHTML()+twHTML()+electionHTML()+twmHTML()+twplHTML()+twMidHTML()+twpHTML()+twsHTML()+twhHTML()+twjpPeopleHTML()+kcardsHTML()+renderM4();bindM4(m);bindNight(m);bindSim(m);bindTW(m);bindElection(m);bindTwm(m);bindTwpl(m);bindTwMid(m);bindTwp(m);bindTws(m);bindTwh(m);bindTWJP(m);$$('[data-k]',m).forEach(function(el){el.onclick=function(){openKCard(el.getAttribute('data-k'));};});post(m);}
   else if(k==='m5'){m.innerHTML=renderM5();bindM5(m);bindSummit(m);post(m);}
   else if(k==='m6'){m.innerHTML=renderM6();bindM6(m);post(m);renderM6List();}
   else if(k==='m7'){m.innerHTML=thHTML();bindTh(m);post(m);}
