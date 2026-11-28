@@ -1,22 +1,22 @@
 {
- "ts": "2026-11-28T22:30:29Z",
+ "ts": "2026-11-28T23:17:31Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 97.7
+     "p": 97.4
     },
     {
      "n": "民进党",
-     "p": 0.9
+     "p": 1.6
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1306.2K",
+   "vol": "1332.4K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
@@ -61,38 +61,6 @@
   }
  },
  "ks": {
-  "tpe": {
-   "top": [
-    {
-     "n": "蒋万安",
-     "p": 99.0
-    },
-    {
-     "n": "Tang Hsin-min",
-     "p": 1.0
-    },
-    {
-     "n": "沈伯洋",
-     "p": 1.0
-    }
-   ],
-   "vol": "5052.2K",
-   "url": "https://kalshi.com/markets/kxtaipeimayor"
-  },
-  "ntp": {
-   "top": [
-    {
-     "n": "李四川",
-     "p": 98.0
-    },
-    {
-     "n": "苏巧慧",
-     "p": 2.0
-    }
-   ],
-   "vol": "767.8K",
-   "url": "https://kalshi.com/markets/kxnewtaipeimayor"
-  },
   "txg": {
    "top": [
     {
@@ -111,6 +79,40 @@
    "vol": "190.0K",
    "url": "https://kalshi.com/markets/kxtaichungmayor"
   },
+  "tpe": {
+   "top": [
+    {
+     "n": "蒋万安",
+     "p": 99.0
+    },
+    {
+     "n": "Tang Hsin-min",
+     "p": 1.0
+    },
+    {
+     "n": "沈伯洋",
+     "p": 1.0
+    }
+   ],
+   "vol": "5052.2K",
+   "url": "https://kalshi.com/markets/kxtaipeimayor",
+   "stale": true
+  },
+  "ntp": {
+   "top": [
+    {
+     "n": "李四川",
+     "p": 98.0
+    },
+    {
+     "n": "苏巧慧",
+     "p": 2.0
+    }
+   ],
+   "vol": "767.8K",
+   "url": "https://kalshi.com/markets/kxnewtaipeimayor",
+   "stale": true
+  },
   "khh": {
    "top": [
     {
@@ -127,7 +129,8 @@
     }
    ],
    "vol": "285.8K",
-   "url": "https://kalshi.com/markets/kxkaohsiungmayor"
+   "url": "https://kalshi.com/markets/kxkaohsiungmayor",
+   "stale": true
   },
   "party": {
    "top": [
@@ -145,8 +148,15 @@
     }
    ],
    "vol": "110.7K",
-   "url": "https://kalshi.com/markets/kxtaiwanlocal"
+   "url": "https://kalshi.com/markets/kxtaiwanlocal",
+   "stale": true
   }
  },
- "err": []
+ "err": [
+  "ks:tpe:KXTAIPEIMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:ntp:KXNEWTAIPEIMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:khh:KXKAOHSIUNGMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:party:KXTAIWANLOCAL:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:party:KXTAIWANLOCALELECTION:HTTPError:HTTP Error 429: Too Many Requests"
+ ]
 }
