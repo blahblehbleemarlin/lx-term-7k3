@@ -1,29 +1,29 @@
 {
- "ts": "2026-11-28T14:28:04Z",
+ "ts": "2026-11-28T15:14:04Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 97.2
+     "p": 98.0
     },
     {
      "n": "民进党",
-     "p": 3.0
+     "p": 1.1
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1209.8K",
+   "vol": "1232.8K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
    "top": [
     {
      "n": "蒋万安",
-     "p": 99.8
+     "p": 100.0
     },
     {
      "n": "沈伯洋",
@@ -34,14 +34,14 @@
      "p": 0.1
     }
    ],
-   "vol": "14556.3K",
+   "vol": "14950.2K",
    "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
   },
   "ntp": {
    "top": [
     {
      "n": "李四川",
-     "p": 99.7
+     "p": 100.0
     },
     {
      "n": "苏巧慧",
@@ -52,14 +52,14 @@
      "p": 0.1
     }
    ],
-   "vol": "2179.8K",
+   "vol": "2201.6K",
    "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
   },
   "txg": {
    "top": [
     {
      "n": "何欣纯",
-     "p": 99.8
+     "p": 100.0
     },
     {
      "n": "江启臣",
@@ -70,22 +70,14 @@
      "p": 0.1
     }
    ],
-   "vol": "1010.2K",
+   "vol": "1016.2K",
    "url": "https://polymarket.com/event/taichung-mayor-election-winner-20260813125857400"
   },
   "khh": {
    "top": [
     {
      "n": "赖瑞隆",
-     "p": 99.6
-    },
-    {
-     "n": "柯志恩",
-     "p": 0.1
-    },
-    {
-     "n": "Lin Tai-hua",
-     "p": 0.1
+     "p": 100.0
     }
    ],
    "vol": "755.5K",
@@ -108,7 +100,7 @@
      "p": 1.0
     }
    ],
-   "vol": "5019.1K",
+   "vol": "5026.2K",
    "url": "https://kalshi.com/markets/kxtaipeimayor"
   },
   "ntp": {
@@ -122,7 +114,7 @@
      "p": 2.0
     }
    ],
-   "vol": "767.7K",
+   "vol": "767.8K",
    "url": "https://kalshi.com/markets/kxnewtaipeimayor"
   },
   "txg": {
@@ -158,25 +150,25 @@
      "p": 1.0
     }
    ],
-   "vol": "278.8K",
+   "vol": "280.0K",
    "url": "https://kalshi.com/markets/kxkaohsiungmayor"
   },
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 94.0
-    },
-    {
-     "n": "民进党",
-     "p": 4.0
+     "p": 97.0
     },
     {
      "n": "民众党",
-     "p": 2.0
+     "p": 1.0
+    },
+    {
+     "n": "民进党",
+     "p": 1.0
     }
    ],
-   "vol": "105.8K",
+   "vol": "106.3K",
    "url": "https://kalshi.com/markets/kxtaiwanlocal"
   }
  },
