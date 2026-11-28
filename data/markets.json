@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-28T15:14:04Z",
+ "ts": "2026-11-28T15:57:47Z",
  "pm": {
   "party": {
    "top": [
@@ -9,14 +9,14 @@
     },
     {
      "n": "民进党",
-     "p": 1.1
+     "p": 1.0
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1232.8K",
+   "vol": "1240.1K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
@@ -34,7 +34,7 @@
      "p": 0.1
     }
    ],
-   "vol": "14950.2K",
+   "vol": "14988.9K",
    "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
   },
   "ntp": {
@@ -52,7 +52,7 @@
      "p": 0.1
     }
    ],
-   "vol": "2201.6K",
+   "vol": "2246.9K",
    "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
   },
   "txg": {
@@ -70,7 +70,7 @@
      "p": 0.1
     }
    ],
-   "vol": "1016.2K",
+   "vol": "1058.2K",
    "url": "https://polymarket.com/event/taichung-mayor-election-winner-20260813125857400"
   },
   "khh": {
@@ -100,7 +100,7 @@
      "p": 1.0
     }
    ],
-   "vol": "5026.2K",
+   "vol": "5052.2K",
    "url": "https://kalshi.com/markets/kxtaipeimayor"
   },
   "ntp": {
@@ -121,7 +121,7 @@
    "top": [
     {
      "n": "何欣纯",
-     "p": 97.0
+     "p": 99.0
     },
     {
      "n": "Hong Li-hua",
@@ -132,7 +132,7 @@
      "p": 1.0
     }
    ],
-   "vol": "189.6K",
+   "vol": "190.0K",
    "url": "https://kalshi.com/markets/kxtaichungmayor"
   },
   "khh": {
@@ -150,14 +150,14 @@
      "p": 1.0
     }
    ],
-   "vol": "280.0K",
+   "vol": "280.3K",
    "url": "https://kalshi.com/markets/kxkaohsiungmayor"
   },
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 97.0
+     "p": 98.0
     },
     {
      "n": "民众党",
@@ -168,7 +168,7 @@
      "p": 1.0
     }
    ],
-   "vol": "106.3K",
+   "vol": "107.1K",
    "url": "https://kalshi.com/markets/kxtaiwanlocal"
   }
  },
