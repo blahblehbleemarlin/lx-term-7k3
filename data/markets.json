@@ -1,22 +1,22 @@
 {
- "ts": "2026-11-28T16:37:13Z",
+ "ts": "2026-11-28T17:24:36Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 97.5
+     "p": 99.1
     },
     {
      "n": "民进党",
-     "p": 1.1
+     "p": 0.8
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1240.5K",
+   "vol": "1242.8K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
@@ -24,17 +24,9 @@
     {
      "n": "蒋万安",
      "p": 100.0
-    },
-    {
-     "n": "沈伯洋",
-     "p": 0.1
-    },
-    {
-     "n": "Kuo Hsi",
-     "p": 0.1
     }
    ],
-   "vol": "14995.9K",
+   "vol": "15132.4K",
    "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
   },
   "ntp": {
@@ -42,17 +34,9 @@
     {
      "n": "李四川",
      "p": 100.0
-    },
-    {
-     "n": "苏巧慧",
-     "p": 0.1
-    },
-    {
-     "n": "Huang Kuo-chang",
-     "p": 0.1
     }
    ],
-   "vol": "2247.5K",
+   "vol": "2257.3K",
    "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
   },
   "txg": {
@@ -60,17 +44,9 @@
     {
      "n": "何欣纯",
      "p": 100.0
-    },
-    {
-     "n": "江启臣",
-     "p": 0.1
-    },
-    {
-     "n": "Yang Chiung-ying",
-     "p": 0.1
     }
    ],
-   "vol": "1058.6K",
+   "vol": "1059.9K",
    "url": "https://polymarket.com/event/taichung-mayor-election-winner-20260813125857400"
   },
   "khh": {
