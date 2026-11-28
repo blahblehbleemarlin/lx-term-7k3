@@ -1,22 +1,22 @@
 {
- "ts": "2026-11-28T13:41:26Z",
+ "ts": "2026-11-28T14:28:04Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 94.0
+     "p": 97.2
     },
     {
      "n": "民进党",
-     "p": 4.8
+     "p": 3.0
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1141.0K",
+   "vol": "1209.8K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
@@ -34,14 +34,14 @@
      "p": 0.1
     }
    ],
-   "vol": "14485.2K",
+   "vol": "14556.3K",
    "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100"
   },
   "ntp": {
    "top": [
     {
      "n": "李四川",
-     "p": 99.6
+     "p": 99.7
     },
     {
      "n": "苏巧慧",
@@ -52,14 +52,14 @@
      "p": 0.1
     }
    ],
-   "vol": "2168.2K",
+   "vol": "2179.8K",
    "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200"
   },
   "txg": {
    "top": [
     {
      "n": "何欣纯",
-     "p": 99.7
+     "p": 99.8
     },
     {
      "n": "江启臣",
@@ -70,14 +70,14 @@
      "p": 0.1
     }
    ],
-   "vol": "1009.9K",
+   "vol": "1010.2K",
    "url": "https://polymarket.com/event/taichung-mayor-election-winner-20260813125857400"
   },
   "khh": {
    "top": [
     {
      "n": "赖瑞隆",
-     "p": 100.0
+     "p": 99.6
     },
     {
      "n": "柯志恩",
@@ -88,7 +88,7 @@
      "p": 0.1
     }
    ],
-   "vol": "754.3K",
+   "vol": "755.5K",
    "url": "https://polymarket.com/event/kaohsiung-mayor-election-winner-20260813125857600"
   }
  },
@@ -108,14 +108,14 @@
      "p": 1.0
     }
    ],
-   "vol": "5016.8K",
+   "vol": "5019.1K",
    "url": "https://kalshi.com/markets/kxtaipeimayor"
   },
   "ntp": {
    "top": [
     {
      "n": "李四川",
-     "p": 99.0
+     "p": 98.0
     },
     {
      "n": "苏巧慧",
@@ -158,25 +158,25 @@
      "p": 1.0
     }
    ],
-   "vol": "278.7K",
+   "vol": "278.8K",
    "url": "https://kalshi.com/markets/kxkaohsiungmayor"
   },
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 97.0
+     "p": 94.0
     },
     {
      "n": "民进党",
-     "p": 3.0
+     "p": 4.0
     },
     {
      "n": "民众党",
      "p": 2.0
     }
    ],
-   "vol": "99.3K",
+   "vol": "105.8K",
    "url": "https://kalshi.com/markets/kxtaiwanlocal"
   }
  },
