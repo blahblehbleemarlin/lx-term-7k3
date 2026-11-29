@@ -1,22 +1,22 @@
 {
- "ts": "2026-11-29T03:39:14Z",
+ "ts": "2026-11-29T04:42:07Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 98.0
+     "p": 98.4
     },
     {
      "n": "民进党",
-     "p": 1.8
+     "p": 0.9
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1346.1K",
+   "vol": "1348.5K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
@@ -126,25 +126,25 @@
      "p": 1.0
     }
    ],
-   "vol": "288.7K",
+   "vol": "289.6K",
    "url": "https://kalshi.com/markets/kxkaohsiungmayor"
   },
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 97.0
-    },
-    {
-     "n": "民进党",
-     "p": 2.0
+     "p": 99.0
     },
     {
      "n": "民众党",
      "p": 1.0
+    },
+    {
+     "n": "民进党",
+     "p": 1.0
     }
    ],
-   "vol": "112.2K",
+   "vol": "116.1K",
    "url": "https://kalshi.com/markets/kxtaiwanlocal"
   }
  },
