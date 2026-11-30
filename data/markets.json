@@ -1,11 +1,11 @@
 {
- "ts": "2026-11-30T22:22:02Z",
+ "ts": "2026-11-30T23:28:11Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 96.2
+     "p": 96.1
     },
     {
      "n": "民进党",
@@ -16,7 +16,7 @@
      "p": 0.1
     }
    ],
-   "vol": "1440.8K",
+   "vol": "1449.6K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
@@ -144,7 +144,7 @@
      "p": 1.0
     }
    ],
-   "vol": "118.1K",
+   "vol": "118.4K",
    "url": "https://kalshi.com/markets/kxtaiwanlocal"
   }
  },
