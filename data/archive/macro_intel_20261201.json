@@ -1,0 +1,282 @@
+{
+ "generatedAt": "2026-12-01T12:31:13Z",
+ "meta": {
+  "syncDate": "2026-12-01",
+  "note": "检索 2026-11-29 至 2026-12-01（北京/UTC）；ccporg.org 与中纪委网站未能打开，人事补漏改用新华社、中新网、人民网；体温计仅新增 11 月 PMI（无对应指标位，未写入）"
+ },
+ "items": [
+  {
+   "id": "20261201-semi-huanghearing",
+   "date": "2026-12-01",
+   "line": "semi",
+   "title": "黄仁勋本周国会受质询：今日众院闭门宣誓访谈，周四参院银行委公开听证",
+   "explainer": "黄仁勋 12 月 1 日在众院外委会和中国特设委员会接受闭门、宣誓的笔录访谈，12 月 2 日问英伟达总法律顾问，12 月 3 日参院银行委员会公开听证出口管制执行。焦点是英伟达芯片是否经东南亚流入中国，以及他与一名前 Megaspeed 女高管的关系。众院情报委员会主席已把本委员会撤出，阿联社、半岛电视台说是三个委员会，与 NPR、财富的口径不同，以后者为准。参院版 NDAA 已纳入《芯片安全法》、AI Overwatch 等条款，民主党 1 月接掌两院后调查可能拉长。",
+   "noiseLevel": "L4",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
+  },
+  {
+   "id": "20261130-semi-nvcompliance",
+   "date": "2026-11-30",
+   "line": "semi",
+   "title": "英伟达听证前加码合规：新云转售商须核验用户身份与位置",
+   "explainer": "英伟达宣布扩大出口管制合规项目：新云（neo-cloud）转售商必须用工具核验用户身份和所在地；商务部对服务中国客户的全球数据中心的许可规则，英伟达在全球范围执行；同时新设首席合规官等岗位，并表态支持国会限制芯片转移。这是黄仁勋多年反对管制的立场松动，目的是在听证前降温。",
+   "noiseLevel": "L3",
+   "actor": "英伟达",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
+  },
+  {
+   "id": "20261129-semi-hassett",
+   "date": "2026-11-29",
+   "line": "semi",
+   "title": "哈塞特：若先进芯片确已流入中国，将收紧高端芯片出口管制",
+   "explainer": "白宫国家经济委员会主任哈塞特 11 月 29 日接受 CNN 采访时说，如果先进芯片流入中国“属实”就会收紧管制，下一代芯片销售程序也会更严。他没有确认芯片已经流入，并称商务部约一年半前已把此事移交司法部。另据彭博报道，两家中国公司在上海一处与该女高管有关的数据中心安装了 Blackwell 芯片，未经官方证实。",
+   "noiseLevel": "L3",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
+  },
+  {
+   "id": "20261130-semi-gigabyte",
+   "date": "2026-11-30",
+   "line": "semi",
+   "title": "【暗线】技嘉：上海出现的 GB300 机柜序列号指向一家马来西亚买家",
+   "explainer": "一台装有 72 颗 Blackwell 的 GB300 NVL72 机柜出现在上海数据中心的记录里。技嘉说序列号追溯到 2025 年底发给一家身份不明的马来西亚买家，不清楚怎么到了中国。这是经马来西亚转运的具体证据。美国匿名官员称相关女高管与国家安全部有接触，但美国情报界没有正式认定，也没有起诉，北京否认。",
+   "noiseLevel": "L3",
+   "actor": "马来西亚",
+   "move": "counter",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/"
+  },
+  {
+   "id": "20261130-semi-robotexport",
+   "date": "2026-11-30",
+   "line": "semi",
+   "title": "商务部、海关总署公告 2026 年第 63 号：部分腿式机器人相关物项 12 月 29 日起出口管制",
+   "explainer": "北京对重载、耐极端温度、带无线电或卫星通信、高速长航程的腿式机器人整机，以及高扭矩一体化关节、灵巧手、感知导航等软件和技术实施出口许可管理，理由是“军民两用属性明显”。商务部说合规申请会予以许可，并已提前告知有出口管制对话机制的国家。这张反制牌和稀土一样，打在中国领先的硬件上。媒体报道多写成“机器人”，官方口径是“部分腿式机器人相关物项”。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html"
+  },
+  {
+   "id": "20261201-ai-computecrunch",
+   "date": "2026-12-01",
+   "line": "ai",
+   "title": "东南亚算力通道收紧，中国 AI 算力缺口扩大",
+   "explainer": "BIS 远程访问规则 11 月 19 日生效（对马来西亚、新加坡、泰国等地的数据中心设许可要求），东南亚 7 家公司 11 月 25 日被列入实体清单。据亚洲时报汇总，海外数据中心约占中国 AI 算力的 24%（进步研究所估计），瑞银估计 2027–28 年国产 GPU 供给可能比需求少 20–30%。这些是机构估计，不是官方数字。",
+   "noiseLevel": "L3",
+   "direction": "widen",
+   "tags": [],
+   "source": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/"
+  },
+  {
+   "id": "20261201-cn-yehanbing",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "四川原副省长叶寒冰受贿 2.43 亿余元，一审被判死缓",
+   "explainer": "重庆五中院判处四川省政府原副省长、省公安厅原厅长叶寒冰死刑缓期二年执行、剥夺政治权利终身、没收个人全部财产，认定他 2000–2025 年受贿折合 2.43 亿余元。2 亿多元判死缓符合近年对大额受贿“虎”的量刑尺度，政法系统反腐仍在持续。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-01/10740815.shtml"
+  },
+  {
+   "id": "20261129-cn-provsec",
+   "date": "2026-11-29",
+   "line": "cn",
+   "title": "四省新一届省委一次全会：莫高义（云南）、罗文（河北）、赵龙（福建）、王志军（湖南）当选书记",
+   "explainer": "11 月 29 日，云南、河北、福建、湖南的新一届省委第一次全会选出书记，福建同时选出纪委书记史文斌。省级换届逐步完成，为明年二十一大的人事格局打底。湖南一条只核实到人民网标题。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://www.news.cn/politics/20261129/4461b4a549ef4ffc8229049f4a28cf25/c.html"
+  },
+  {
+   "id": "20261201-cn-zhude",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "习近平在纪念朱德诞辰 140 周年座谈会讲话：重申党指挥枪、建军百年目标",
+   "explainer": "七常委全部出席，赵乐际主持。讲话强调“坚持党对人民军队的绝对领导”“如期实现建军一百年奋斗目标”，同时讲“一体推进不敢腐不能腐不想腐”。在军队高层连续被查的背景下，这是再次强调政治忠诚，没有提科技自立和台湾。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261201/b99124cf71aa4c9582722da2b7a5b611/c.html"
+  },
+  {
+   "id": "20261201-cn-qiushi",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "《求是》第 23 期刊发习近平文章：网络生态治理，整治新技术滥用",
+   "explainer": "文章题为《使互联网成为思想引领、道德培育、文化传承的重要阵地》，要求“深入整治技术滥用误用问题”“完善分级分类的新技术新应用安全监管机制”，并点名人工智能等新技术。重点是管内容、管平台和自媒体，AI 被放在安全监管框架里讲，不是讲算力或发展。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+  },
+  {
+   "id": "20261128-tw-beijing",
+   "date": "2026-11-29",
+   "line": "tw",
+   "title": "北京第一反应：国台办称两岸关系不因岛内政局变化而改变，未提“民意”",
+   "explainer": "国台办发言人张晗 11 月 29 日重申一个中国原则和“九二共识”，说两岸关系不会因台湾政局变化而改变。与 2018、2022 年不同，这次没有把选举结果说成“民意”。陆委会称这是“反射性回应”。北京淡化处理民进党县市席位增加。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://focustaiwan.tw/politics/202611300019"
+  },
+  {
+   "id": "20261130-tw-ccgpatrol",
+   "date": "2026-11-30",
+   "line": "tw",
+   "title": "选后两天，中国海警两船巡逻台湾东部海域",
+   "explainer": "台湾海巡侦获两艘中国海警船，分别在绿岛以东 186 海里、兰屿以东 53 海里。中方称是“例行”执法巡查，这是 6 月以来公开宣布的至少第 7 次东部巡逻。台湾海委会称违反国际法，台方官员认为中方在演练海上封锁。",
+   "noiseLevel": "L3",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.asiaone.com/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol"
+  },
+  {
+   "id": "20261130-tw-songtao",
+   "date": "2026-11-30",
+   "line": "tw",
+   "title": "宋涛在北京会见国民党副主席张荣恭，金门县长当选人陈玉珍同行",
+   "explainer": "宋涛称统一大势“不会因台湾岛内政治变化而改变”，愿与国民党等在“九二共识”、反“台独”基础上合作。败选后国共沟通照常进行。沈伯洋称立委身份访陆不受县长报备规定约束是法律漏洞，应补齐（该说法来源为非主流媒体）。",
+   "noiseLevel": "L3",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.chinanews.com.cn/gn/2026/11-30/10740313.shtml"
+  },
+  {
+   "id": "20261130-tw-kmt",
+   "date": "2026-11-30",
+   "line": "tw",
+   "title": "郑丽文取消访英，暂不改组、不辞职",
+   "explainer": "国民党丢台中后，郑丽文取消原定 12 月 1 日起的英国行，决定暂不改组团队，也无意辞职。副主席兼秘书长李乾龙选举当天请辞，暂被慰留，党内有人要求她下台。领导层稳不稳，关系到 2028 年前的蓝营路线和两岸互动。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://world.storm.mg/articles/1186239"
+  },
+  {
+   "id": "20261201-dip-kimjongun",
+   "date": "2026-12-01",
+   "line": "dip",
+   "title": "金正恩国事访问中国，习近平举行欢迎仪式并会谈",
+   "explainer": "12 月 1 日习近平在人民大会堂为金正恩举行欢迎仪式并会谈，距迈阿密 G20（12 月 14–15 日）约两周。北京在与特朗普会面前先巩固对朝关系，半岛议题可能成为中美谈判筹码。会谈内容官方全文还没出来。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-01/10740711.shtml"
+  }
+ ],
+ "formulations": [
+  {
+   "theme": "ai",
+   "doc": "《求是》2026年第23期 习近平《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+   "date": "2026-12-01",
+   "level": 2,
+   "quote": "完善分级分类的新技术新应用安全监管机制",
+   "url": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+  }
+ ],
+ "statements": [
+  {
+   "pid": "xjp",
+   "date": "2026-12-01",
+   "topic": "mil",
+   "quote": "加快把人民军队建成世界一流军队",
+   "source": "纪念朱德同志诞辰140周年座谈会（新华社）",
+   "url": "https://www.news.cn/politics/leaders/20261201/b99124cf71aa4c9582722da2b7a5b611/c.html"
+  },
+  {
+   "pid": "xjp",
+   "date": "2026-12-01",
+   "topic": "ai",
+   "quote": "深入整治技术滥用误用问题",
+   "source": "《求是》2026年第23期（人民网）",
+   "url": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+  }
+ ],
+ "thermoUpdates": [],
+ "pbocUpdates": [
+  {
+   "id": "omo",
+   "value": "隔夜逆回购 1.25%（11-02 起为每日主操作；7 天改数量招标）",
+   "date": "2026-12",
+   "light": "y"
+  },
+  {
+   "id": "lpr1",
+   "value": "3.0%",
+   "date": "截至 2026-11 连续 18 个月不变",
+   "light": "y"
+  },
+  {
+   "id": "lpr5",
+   "value": "3.5%",
+   "date": "截至 2026-11 连续 18 个月不变",
+   "light": "y"
+  },
+  {
+   "id": "m2",
+   "value": "+7.1%",
+   "date": "2026-10",
+   "light": "y"
+  },
+  {
+   "id": "m1",
+   "value": "+4.4%",
+   "date": "2026-10",
+   "light": "y"
+  },
+  {
+   "id": "tsf",
+   "value": "+7.2%",
+   "date": "2026-10",
+   "light": "y"
+  },
+  {
+   "id": "fed",
+   "value": "3.75%–4.00%",
+   "date": "2026-10（12-08/09 议息）",
+   "light": "y"
+  }
+ ],
+ "pbocEvents": [
+  {
+   "d": "2026-11-25",
+   "t": "11 月 MLF 与买断式逆回购合计净回笼 5000 亿",
+   "dir": "neu",
+   "n": "MLF 续作 8000 亿、到期 1 万亿；买断式逆回购净回笼 3000 亿。中长期资金回收，用月末隔夜和 7 天逆回购补短端，属于结构调整而非放松；12 月两项合计到期 1.5 万亿，看是否加量续作。"
+  }
+ ],
+ "tickerUpdates": [],
+ "memberUpdates": [
+  {
+   "id": "yhb",
+   "name": "叶寒冰",
+   "role": "四川省政府原副省长、省公安厅原厅长",
+   "status": "fallen",
+   "fall": "2026-12-01 受贿 2.43 亿余元，一审判处死缓",
+   "cat": "party",
+   "date": "2026-12-01",
+   "note": "重庆五中院一审，死缓、剥夺政治权利终身、没收全部财产；不是中央委员或候补中央委员"
+  }
+ ]
+}
