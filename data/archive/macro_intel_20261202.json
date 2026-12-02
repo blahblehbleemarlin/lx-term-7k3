@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-02T13:30:00Z",
+  "meta": {"syncDate": "2026-12-02", "note": "检索 2026-12-01 至 2026-12-02（北京/UTC）；ccporg.org 权限未获批未能打开，人事补漏改用澎湃转央视、人民网；中纪委网站未能抓取；体温计仅 11 月 PMI（无对应指标位，未写入）；央行窗口内无利率、降准调整"},
+  "items": [
+    {"id":"20261201-semi-huanghouse","date":"2026-12-01","line":"semi","title":"黄仁勋众院闭门宣誓访谈约 12 小时：议员称其承认部分芯片“被转运到中国”","explainer":"黄仁勋 12 月 1 日接受众院外委会和中国特别委员会闭门质询。民主党众议员米克斯声明称黄“宣誓承认部分英伟达芯片已被转运到中国”，穆勒纳尔称他放弃了“走私是假新闻”的说法，马斯特批评其“故意视而不见”；这一“承认”仅来自议员转述，黄的书面开场陈述仍称公司未向其认为会转运的客户出售受限芯片。米克斯还称白宫曾向英伟达募捐舞厅款项、随后放行 H200，属其单方说法，未经证实。国会监督正从企业合规转向追问政府放行决定。","noiseLevel":"L3","actor":"国会","move":"policy","dir":"tighten","loophole":"转运走私","tags":[],"source":"https://www.malaymail.com/news/world/2026/12/02/nvidias-jensen-huang-admits-some-chips-were-diverted-to-china-says-us-lawmaker/245676"},
+    {"id":"20261202-semi-dojsubpoena","date":"2026-12-02","line":"semi","title":"据报道司法部就芯片走私案向英伟达发传票，公司定位为“信息来源而非调查对象”","explainer":"据路透、彭博报道（经 iTech Post 转述，未获司法部公开确认），司法部在多起对华芯片走私调查中向英伟达发出传票索取资料，英伟达被视为证人而非目标；英伟达总法律顾问同日接受众院委员会质询。这意味着 Megaspeed 等转运案的刑事调查在扩大取证，企业内部销售记录将成为关键证据。","noiseLevel":"L2","actor":"司法部","move":"policy","dir":"tighten","loophole":"转运走私","tags":[],"source":"https://www.itechpost.com/articles/237941/20261202/jensen-huang-faces-growing-congressional-hearing-scrutiny-over-nvidia-national-security-controversy.htm"},
+    {"id":"20261202-semi-megaspeedali","date":"2026-12-02","line":"semi","title":"【暗线】据报道 Megaspeed 内部记录涉 133 亿美元受限英伟达硬件交易，含阿里新加坡子公司合同","explainer":"据 Arabian Post 单一信源报道，新加坡 Megaspeed 内部记录显示 2024–2025 年约 133 亿美元涉受限英伟达硬件的合同审批，其中包括与阿里巴巴新加坡子公司的算力协议，并涉及马来西亚子公司的 GB300 订单；报道本身也注明这是合同总额而非实际出货，且未证实芯片进入中国，阿里否认非法转运。另有报道称该公司一名前高管因疑似与国家安全部有关联而受美情报部门关注——未经证实。美司法部与 BIS 已于 11 月 16 日公开确认对 Megaspeed 的刑事调查。","noiseLevel":"L2","actor":"阿里","move":"counter","dir":"bj-acquire","loophole":"子公司","tags":[],"source":"https://thearabianpost.com/megaspeeds-13-3-billion-dealings-include-alibaba-linked-ai-contracts/"},
+    {"id":"20261202-ai-deepinfer","date":"2026-12-02","line":"ai","title":"DeepSeek 开源昇腾生产级推理代码 DeepInfer","explainer":"DeepSeek 开源了在华为昇腾 950 上承载 V4.1 Flash 线上流量的推理代码（算子、通信、内存管理、调度），Apache 2.0 许可，同时支持英伟达 Blackwell。等于给昇腾补上了一块类 CUDA 的成熟软件栈，其他公司可用国产卡部署同等质量的 DeepSeek 模型，降低对英伟达的依赖。","noiseLevel":"L3","direction":"narrow","tags":[],"source":"https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"},
+    {"id":"20261201-tw-statedept","date":"2026-12-01","line":"tw","title":"美国务院：台湾人民须能免于北京恐吓和胁迫行使民主权利","explainer":"针对选后中国海警在台湾东部海域巡逻，美国国务院以未具名发言人声明称北京做法是“蓄意胁迫”，要求北京停止对台军事、外交和经济施压，并反对单方面改变现状；国台办朱凤莲回应称不允许任何人以民主为借口分裂国家。核实差异：路透标题“free from Chinese intimidation”是改写，原话为“free from Beijing's intimidation and coercion”。","noiseLevel":"L3","tags":["us"],"source":"https://focustaiwan.tw/politics/202612020004"},
+    {"id":"20261201-tw-mnd","date":"2026-12-01","line":"tw","title":"台防务部门：暂未见解放军准备大规模演习迹象，正评估福建民船两栖登陆演练","explainer":"台湾防务部门情报官员称目前“没有异常迹象”，但在评估福建大成湾以民船参与的两栖登陆演练。11-30 06:00 至 12-01 06:00 侦获共舰 7 艘、公务船 1 艘、共机 6 架次（4 架次逾越中线）。选后军事压力暂维持常态，民船动员是值得盯的登陆能力信号。","noiseLevel":"L2","tags":["pla"],"source":"https://focustaiwan.tw/politics/202612010012"},
+    {"id":"20261202-cn-shenxiaoming","date":"2026-12-02","line":"cn","title":"湖南省委原书记沈晓明被查","explainer":"十四届全国人大社会建设委员会副主任委员、湖南省委原书记沈晓明涉嫌严重违纪违法，接受中央纪委国家监委审查调查；他 10 月 24 日已被免去湖南省委书记职务。继陈吉宁之后又一名卸任不久的省委书记落马，打虎持续指向现任/新近中央委员层级（通报未写明其中委身份）。","noiseLevel":"L4","tags":[],"source":"https://thepaper.cn/newsDetail_forward_34609436"},
+    {"id":"20261202-cn-wanglixia","date":"2026-12-02","line":"cn","title":"内蒙古原主席王莉霞受贿 1.44 亿余元，一审被判无期","explainer":"大庆市中级人民法院一审以受贿罪判处王莉霞无期徒刑、剥夺政治权利终身、没收个人全部财产；法院认定其有重大立功表现、认罪悔罪，依法从轻。属于既有案件走完司法程序，延续“大额受贿+立功减档”的量刑模式。","noiseLevel":"L2","tags":[],"source":"https://thepaper.cn/newsDetail_forward_34608797"},
+    {"id":"20261201-cn-nmggx","date":"2026-12-01","line":"cn","title":"王伟中、陈刚分别当选内蒙古、广西新一届党委书记","explainer":"内蒙古、广西新一届自治区党委一次全会选举王伟中、陈刚为书记，继云南、河北、福建、湖南之后，省级换届进入书记确认阶段；均为原职连任性质的换届选举，不是新任命。","noiseLevel":"L2","tags":[],"source":"https://cpc.people.com.cn/n1/2026/1201/c64387-40843578.html"},
+    {"id":"20261201-dip-schumer","date":"2026-12-01","line":"dip","title":"参院民主党推选舒默为 2027 年新国会多数党领袖（据 NBC）","explainer":"据 NBC 直播报道标题，参院民主党 12 月 1 日推选舒默为下届多数党领袖（未见计票细节，待核实）。民主党 1 月 3 日接管两院后，黄仁勋/英伟达、白宫放行 H200 及出口管制执行很可能成为监督听证重点，众院外委会、中国特别委员会已在铺垫。","noiseLevel":"L2","tags":[],"source":"https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"}
+  ],
+  "formulations": [],
+  "statements": [
+    {"pid":"whn","date":"2026-11-30","topic":"graft","quote":"坚持以党的政治建设为统领全面推进政协党的各项建设","source":"全国政协第58次主席会议（人民网）","url":"https://cpc.people.com.cn/n1/2026/1201/c64094-40843532.html"}
+  ],
+  "thermoUpdates": [],
+  "pbocUpdates": [],
+  "pbocEvents": [
+    {"d":"2026-12-02","t":"11 月国债买卖净投放 1500 亿，MLF 净回笼 2000 亿","dir":"neu","n":"央行公布 11 月工具投放：公开市场国债买卖净投放 1500 亿、PSL 净投放 1045 亿、MLF 净回笼 2000 亿。用买国债和 PSL 补回中期资金缺口，政策利率（隔夜 1.25%）不变，属数量微调而非降息信号。"}
+  ],
+  "tickerUpdates": [],
+  "memberUpdates": [
+    {"id":"sxm","name":"沈晓明","role":"十四届全国人大社会建设委员会副主任委员、湖南省委原书记","status":"fallen","fall":"2026-12-02 涉嫌严重违纪违法接受审查调查","cat":"party","date":"2026-12-02","note":"10 月 24 日已免去湖南省委书记；官方通报未写明中央委员身份，需另行核对"},
+    {"id":"wlx","name":"王莉霞","role":"内蒙古自治区党委原副书记、政府原主席","status":"fallen","fall":"2026-12-02 受贿 1.44 亿余元一审判处无期徒刑","cat":"party","date":"2026-12-02","note":"大庆中院一审宣判；判决通稿未写明中央委员身份"}
+  ]
+}
