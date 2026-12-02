@@ -1,161 +1,310 @@
 {
  "updated": "2026-12-02",
- "note": "e=1 为预计日期（未见官方确认）。官方确认后改为 e=0。NBS 2027 日历约 12 月下旬公布，届时补齐 2027 年。",
- "sources": {
-  "nbs": "https://www.stats.gov.cn/sj/zxfb/",
-  "pbc": "http://www.pbc.gov.cn/diaochatongjisi/116219/index.html",
-  "mof": "https://gks.mof.gov.cn/tongjishuju/",
-  "cus": "http://www.customs.gov.cn/",
-  "cpca": "http://www.cpcaauto.com/",
-  "cih": "https://www.cih-index.com/"
- },
+ "note": "e=1 为预计日期（未见官方确认）。pg 为该事件所属页（p1–p5、p8）。官方确认后改为 e=0。NBS 2027 日历约 12 月下旬公布。",
  "indicators": [
   {
    "id": "re70n",
    "group": "re",
    "name": "70 城新房价格",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "re70s",
    "group": "re",
    "name": "70 城二手房价格",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "reinv",
    "group": "re",
    "name": "房地产开发投资（累计）",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "restart",
    "group": "re",
    "name": "新开工面积（累计）",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "resale",
    "group": "re",
    "name": "商品房销售额（累计）",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "reinvt",
    "group": "re",
    "name": "商品房待售面积",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "refund",
    "group": "re",
    "name": "开发商到位资金 / 个人按揭",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "retop",
    "group": "re",
    "name": "百强房企销售额（累计）",
    "source": "cih",
-   "fetchability": "中"
+   "fetchability": "中",
+   "type": "status"
   },
   {
    "id": "cpi",
    "group": "px",
    "name": "CPI 同比",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "ppi",
    "group": "px",
    "name": "PPI 同比",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "retail",
    "group": "px",
    "name": "社会消费品零售总额",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "cars",
    "group": "px",
    "name": "乘用车零售（乘联会）",
    "source": "cpca",
-   "fetchability": "中"
+   "fetchability": "中",
+   "type": "number"
   },
   {
    "id": "unemp",
    "group": "job",
    "name": "城镇调查失业率",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "youth",
    "group": "job",
    "name": "16–24 岁失业率（不含在校生）",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "hhloan",
    "group": "job",
    "name": "居民贷款（累计新增）",
    "source": "pbc",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "m1",
    "group": "job",
    "name": "M1 / M2 同比",
    "source": "pbc",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "land",
    "group": "fi",
    "name": "国有土地出让收入（累计）",
    "source": "mof",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "fiscal",
    "group": "fi",
    "name": "一般公共预算收入（累计）",
    "source": "mof",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "export",
    "group": "fi",
    "name": "出口（美元计）",
    "source": "cus",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "rare",
    "group": "fi",
    "name": "稀土出口量",
    "source": "cus",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
   },
   {
    "id": "gdp",
    "group": "fi",
    "name": "GDP 实际增速（季度）",
    "source": "nbs",
-   "fetchability": "高"
+   "fetchability": "高",
+   "type": "number"
+  },
+  {
+   "id": "tiger",
+   "group": "p1",
+   "name": "中管干部被查（“打虎”）",
+   "source": "ccdi",
+   "fetchability": "高",
+   "type": "status"
+  },
+  {
+   "id": "polit",
+   "group": "p1",
+   "name": "政治局在位",
+   "source": "xh",
+   "fetchability": "高",
+   "type": "number"
+  },
+  {
+   "id": "cc",
+   "group": "p1",
+   "name": "二十届中委出席人数",
+   "source": "xh",
+   "fetchability": "中",
+   "type": "number"
+  },
+  {
+   "id": "cewc",
+   "group": "p1",
+   "name": "中央经济工作会议",
+   "source": "xh",
+   "fetchability": "高",
+   "type": "status"
+  },
+  {
+   "id": "truce",
+   "group": "p2",
+   "name": "关税休战 / 50% 关联方规则暂停",
+   "source": "bis",
+   "fetchability": "中",
+   "type": "status"
+  },
+  {
+   "id": "h200",
+   "group": "p2",
+   "name": "英伟达 H200 对华出口",
+   "source": "bis",
+   "fetchability": "中",
+   "type": "status"
+  },
+  {
+   "id": "icimp",
+   "group": "p2",
+   "name": "集成电路进口额（累计）",
+   "source": "cus",
+   "fetchability": "高",
+   "type": "number"
+  },
+  {
+   "id": "rareval",
+   "group": "p2",
+   "name": "稀土出口金额",
+   "source": "cus",
+   "fetchability": "高",
+   "type": "number"
+  },
+  {
+   "id": "aidia",
+   "group": "p3",
+   "name": "中美 AI 安全对话",
+   "source": "mfa",
+   "fetchability": "低",
+   "type": "status"
+  },
+  {
+   "id": "cmpr",
+   "group": "p3",
+   "name": "五角大楼《中国军力报告》",
+   "source": "dod",
+   "fetchability": "中",
+   "type": "status"
+  },
+  {
+   "id": "capex",
+   "group": "p3",
+   "name": "中国大厂下次财报",
+   "source": "公司公告",
+   "fetchability": "高",
+   "type": "status"
+  },
+  {
+   "id": "adiz",
+   "group": "p4",
+   "name": "共机进入台湾 ADIZ（月度）",
+   "source": "mnd",
+   "fetchability": "高",
+   "type": "number"
+  },
+  {
+   "id": "arms",
+   "group": "p4",
+   "name": "约 140 亿美元对台军售",
+   "source": "GMF",
+   "fetchability": "中",
+   "type": "status"
+  },
+  {
+   "id": "recount",
+   "group": "p4",
+   "name": "九合一重新计票",
+   "source": "中选会",
+   "fetchability": "中",
+   "type": "status"
+  },
+  {
+   "id": "g20",
+   "group": "p5",
+   "name": "迈阿密 G20 · 习特第四次会面",
+   "source": "mfa",
+   "fetchability": "高",
+   "type": "status"
+  },
+  {
+   "id": "actplan",
+   "group": "p5",
+   "name": "“建设性战略稳定关系”行动计划",
+   "source": "mfa",
+   "fetchability": "中",
+   "type": "status"
+  },
+  {
+   "id": "congress",
+   "group": "p5",
+   "name": "美国第 120 届国会就职",
+   "source": "美国国会",
+   "fetchability": "高",
+   "type": "status"
   }
  ],
  "events": [
@@ -176,7 +325,10 @@
     "export",
     "rare"
    ],
-   "e": 1
+   "e": 1,
+   "pg": [
+    "p2"
+   ]
   },
   {
    "d": "2026-12-08",
@@ -195,7 +347,33 @@
     "cpi",
     "ppi"
    ],
+   "e": 0,
+   "pg": [
+    "p8"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "t": "14:00 美东",
+   "n": "美联储 FOMC 利率决议（北京时间 12/10 凌晨 3:00）",
+   "ids": [],
+   "pg": [
+    "p8"
+   ],
    "e": 0
+  },
+  {
+   "d": "2026-12-11",
+   "t": "",
+   "n": "中央经济工作会议（预计 12 月中旬）",
+   "ids": [
+    "cewc"
+   ],
+   "pg": [
+    "p1",
+    "p8"
+   ],
+   "e": 1
   },
   {
    "d": "2026-12-12",
@@ -205,7 +383,27 @@
     "hhloan",
     "m1"
    ],
-   "e": 1
+   "e": 1,
+   "pg": [
+    "p8"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "t": "",
+   "n": "迈阿密 G20（12/14–15）· 习特会",
+   "ids": [
+    "g20",
+    "actplan",
+    "truce",
+    "h200",
+    "aidia"
+   ],
+   "pg": [
+    "p2",
+    "p5"
+   ],
+   "e": 0
   },
   {
    "d": "2026-12-15",
@@ -244,11 +442,26 @@
    "e": 1
   },
   {
+   "d": "2026-12-18",
+   "t": "",
+   "n": "云林、花莲重新计票结果（预计）",
+   "ids": [
+    "recount"
+   ],
+   "pg": [
+    "p4"
+   ],
+   "e": 1
+  },
+  {
    "d": "2026-12-21",
    "t": "09:00",
    "n": "LPR 报价（20 日逢周日顺延）",
    "ids": [],
-   "e": 0
+   "e": 0,
+   "pg": [
+    "p8"
+   ]
   },
   {
    "d": "2026-12-25",
@@ -274,11 +487,88 @@
    "e": 1
   },
   {
+   "d": "2026-12-31",
+   "t": "",
+   "n": "五角大楼《中国军力报告》（预计年底前后）",
+   "ids": [
+    "cmpr"
+   ],
+   "pg": [
+    "p3"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-01-02",
+   "t": "",
+   "n": "12 月共机 ADIZ 月度统计（ISW/AEI，预计）",
+   "ids": [
+    "adiz"
+   ],
+   "pg": [
+    "p4"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-01-03",
+   "t": "",
+   "n": "美国新国会就职（民主党控制两院）",
+   "ids": [
+    "congress",
+    "arms"
+   ],
+   "pg": [
+    "p2",
+    "p4",
+    "p5"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2027-01-10",
+   "t": "",
+   "n": "中美关税休战 / 50% 关联方规则暂停到期",
+   "ids": [
+    "truce"
+   ],
+   "pg": [
+    "p2",
+    "p5"
+   ],
+   "e": 0
+  },
+  {
    "d": "2027-01-18",
    "t": "10:00",
    "n": "统计局 · 四季度及全年 GDP",
    "ids": [
     "gdp"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-02-20",
+   "t": "",
+   "n": "阿里、百度季度财报（预计 2 月下旬）",
+   "ids": [
+    "capex"
+   ],
+   "pg": [
+    "p3"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-10-15",
+   "t": "",
+   "n": "二十一大（估计）",
+   "ids": [
+    "polit",
+    "cc"
+   ],
+   "pg": [
+    "p1"
    ],
    "e": 1
   }
