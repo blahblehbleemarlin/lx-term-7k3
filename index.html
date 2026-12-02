@@ -202,7 +202,7 @@ body.boss main svg{filter:grayscale(1)}
 <body>
 <header>
   <div class="topbar">
-    <div class="brand" id="brandTitle">宏观政治 × 全球半导体 情报终端<small id="syncLbl">BASELINE 2026-11-24 · v2 · FULL · 4.21</small></div>
+    <div class="brand" id="brandTitle">宏观政治 × 全球半导体 情报终端<small id="syncLbl">BASELINE 2026-11-24 · v2 · FULL · 4.22</small></div>
     <div class="spacer"></div>
     <div class="tools">
       <button id="btnNote" title="Shift+N">+ 快速记录</button><button id="btnWeekly">◷ 3分钟周报</button><button class="primary" id="btnPrompt">⧉ 复制今日更新指令</button><button id="btnImport">⇪ 导入增量 JSON</button><button class="ghost" id="btnGloss">[? 体制与级别图鉴]</button>
@@ -914,7 +914,7 @@ function mergeIncoming(j){
   });
   (Array.isArray(j.communiqueDiff)?j.communiqueDiff:[]).forEach(function(d){if(d&&d.A!=null&&d.B!=null){addDiff(d);r.diff++;}});
   (j.tickerUpdates||[]).forEach(function(u){if(!u||!u.ticker)return;var T=String(u.ticker).toUpperCase();o.tickers[T]=Object.assign(o.tickers[T]||{},u,{ticker:T});(o.tickerHist[T]=o.tickerHist[T]||[]).push(Object.assign({importedAt:new Date().toISOString()},u));r.tick++;});
-  (j.anchorUpdates||[]).forEach(function(u){if(!u||!u.id)return;o.anch=o.anch||{};var c=o.anch[u.id]||{};for(var kk in u){if(kk!=='id')c[kk]=u[kk];}o.anch[u.id]=c;r.items=(r.items||0)+0;});(j.twDistrict||[]).forEach(function(u){if(!u||!u.city||!u.d)return;o.twdist=o.twdist||{};o.twdist[u.city+'.'+u.d]=u;r.tw=(r.tw||0)+1;});(j.twResults||[]).forEach(function(u){if(!u||!u.id)return;o.twres=o.twres||{};o.twres[u.id]=u;r.tw=(r.tw||0)+1;});
+  (j.trackUpdates||[]).forEach(function(u){if(!u||!u.id)return;o.trk=o.trk||{};var c=o.trk[u.id]||{};for(var kk in u){if(kk!=='id')c[kk]=u[kk];}o.trk[u.id]=c;o.trkAt=j.date||j.generatedAt||today();r.trk=(r.trk||0)+1;});if(Array.isArray(j.calendarEvents)&&j.calendarEvents.length)o.rcal=j.calendarEvents;(j.anchorUpdates||[]).forEach(function(u){if(!u||!u.id)return;o.anch=o.anch||{};var c=o.anch[u.id]||{};for(var kk in u){if(kk!=='id')c[kk]=u[kk];}o.anch[u.id]=c;r.items=(r.items||0)+0;});(j.twDistrict||[]).forEach(function(u){if(!u||!u.city||!u.d)return;o.twdist=o.twdist||{};o.twdist[u.city+'.'+u.d]=u;r.tw=(r.tw||0)+1;});(j.twResults||[]).forEach(function(u){if(!u||!u.id)return;o.twres=o.twres||{};o.twres[u.id]=u;r.tw=(r.tw||0)+1;});
   if(j.twSeats&&typeof j.twSeats==='object')o.twseats=j.twSeats;(j.twNews||[]).forEach(function(u){if(!u||!u.id)return;o.twnews=o.twnews||{};o.twnews[u.id]=u;r.tw=(r.tw||0)+1;});
   (j.twPulse||[]).forEach(function(u){if(!u||!u.id)return;o.twpulse=o.twpulse||{};o.twpulse[u.id]=Object.assign(o.twpulse[u.id]||{},u);});
   (j.formulations||[]).forEach(function(u){if(!u||!u.theme||!u.quote)return;o.fmls=o.fmls||[];if(o.fmls.some(function(x){return x.theme===u.theme&&x.quote===u.quote;}))return;o.fmls.push(u);r.fm=(r.fm||0)+1;});
@@ -943,7 +943,7 @@ function openImport(){
       }catch(e){res.innerHTML='<div class="box"><h4 class="red">✕ 解析失败</h4><p class="mono" style="font-size:12px">'+esc(e.message)+'</p><p class="dim">检查是否为合法 JSON（引号、逗号、括号）。</p></div>';}
     };}});
 }
-function updateSyncLbl(){$('#syncLbl').textContent='BASELINE '+BASELINE+' · SYNC '+(S.lastSync||BASELINE)+' · v2 · FULL 4.21';}
+function updateSyncLbl(){$('#syncLbl').textContent='BASELINE '+BASELINE+' · SYNC '+(S.lastSync||BASELINE)+' · v2 · FULL 4.22';}
 
 /* ---------- 快速记录 ---------- */
 function openQuickNote(edit){
@@ -2322,10 +2322,10 @@ var TH_TILES=[
    '就业压力在年轻人身上最集中，这也是“考公热”、“考研热”的根源（见下方另类指标）。',
    '青年失业率在 7–8 月毕业季的峰值；外卖骑手等平台就业人数。']},
  {id:'cpi',g:'雷区',n:'CPI（同比）',v:'+0.7%',d:'2026-10',lt:'y',sub:'仍远低于 2% 左右的健康水平',
-  parts:['10 月 CPI 同比上涨 0.7%。另有报道称 10 月 PPI 同比 +5.7%，与过去几年持续为负的走势反差很大，<b>本终端暂列为待核</b>：可能与中东局势推高能源价格和“反内卷”限产有关，需看国家统计局原文确认。',
-   'CPI 长期低于 1%，说明终端需求不足。如果 PPI 真的大幅转正、而 CPI 起不来，意味着<b>上游涨价、下游无法转嫁</b>，中游制造企业的利润会被挤压。',
+  parts:['10 月 CPI 同比上涨 0.7%（9 月 0.9%），核心 CPI 0.8%。<b>10 月 PPI 同比 +5.7%，已按国家统计局原文核实</b>，为 52 个月来最高：主要由煤炭、油气、炼油、化工、有色推动（中东局势推高能源价格，叠加“反内卷”限产）。详见上方追踪卡“CPI 同比”“PPI 同比”。',
+   'CPI 长期低于 1%，说明终端需求不足。PPI 大幅转正、而 CPI 起不来，意味着<b>上游涨价、下游无法转嫁</b>，中游制造企业的利润会被挤压。',
    '“输入型涨价 + 内需疲软”是最难受的组合：既不能放手刺激（怕通胀），又不能不刺激（需求太弱）。',
-   '国家统计局 PPI 原文；核心 CPI（剔除食品和能源）。']},
+   '核心 CPI 能否回到 1% 以上；PPI 是否从 5.7% 回落（有预测 11 月约 5.1%）。']},
  {id:'gdp',g:'雷区',n:'GDP 实际增速（三季度同比）',v:'4.5%',d:'2026-Q3',lt:'y',sub:'二季度为 4.3%；IMF 全年预测约 4.5%',
   parts:['三季度 GDP 同比增长 4.5%，略高于二季度的 4.3%。2025 年全年增长 5.0%，精准达成目标。',
    '增长主要靠<b>工业生产和出口</b>：10 月工业增加值 +4.8%，其中高技术制造业 +17.6%。消费和投资都在拖后腿。这就是“K 形”：新经济、外需强；旧经济、内需弱。',
@@ -3467,6 +3467,188 @@ function bindAiExtra(m){
   $$('[data-cnco]',m).forEach(function(el){el.onclick=function(){openCnCo(el.getAttribute('data-cnco'));};});
   var d=$('#aiDep',m);if(d)d.onclick=openDep;}
 /* =========================================================
+   41. 追踪卡（统一格式）+ 发布日历 —— 批次 1：⑦ 体温计
+   字段：最新值 · 上次值(箭头) · 公布日 · 下次公布日 · 好消息方向 · 来源 · 可抓度
+   抽屉：数字 / 历史上算高还是低 / 代表什么 / 最大变动项与盯什么
+   ========================================================= */
+var TKG={re:{n:'房地产',c:'var(--red)'},px:{n:'物价与消费',c:'var(--amber)'},job:{n:'就业与信贷',c:'#8b6fc9'},fi:{n:'地方财政与外需',c:'var(--steel)'}};
+var TKS={nbs:['国家统计局','https://www.stats.gov.cn/sj/zxfb/'],pbc:['中国人民银行','http://www.pbc.gov.cn/diaochatongjisi/116219/index.html'],mof:['财政部','https://gks.mof.gov.cn/tongjishuju/'],cus:['海关总署','http://www.customs.gov.cn/customs/302249/zfxxgk/2799825/302274/index.html'],cpca:['乘联会','http://www.cpcaauto.com/'],cih:['中指研究院','https://www.cih-index.com/']};
+/* g 组 · n 名 · v 最新 · vn/pn 数值(算箭头) · pv 上次 · rd 公布日 · per 数据所属期 · nx 下次公布 · good up/down/mid · s 来源 · cf 可抓度 · p[4] 常识 */
+var TK=[
+ {id:'re70n',g:'re',n:'70 城新房价格',v:'一线环比 0.0%',vn:0,pn:null,pv:'同比：一线 −0.1% / 二线 −2.0% / 三线 −3.6%',rd:'2026-11-16',per:'10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['10 月新房价格：一线城市环比持平，二线 −0.1%，三线 −0.2%；70 城中有 14 个城市环比上涨。同比：一线 −0.1%，二线 −2.0%，三线 −3.6%。<b>上海同比 +2.7%</b>，是少数明显上涨的城市。',
+   '<b>算低。</b>新房价格从 2021 年下半年开始下跌，已连续 40 个月左右同比为负。不过一线城市同比只差 0.1%，已经接近“止跌”；越往三线跌得越深。',
+   '新房价格受限价和开发商促销影响，<b>不如二手房真实</b>。一线接近持平、三四线还在跌，说明楼市在分化：人口流入的大城市先稳，人口流出的小城市还在找底。',
+   '<b>最大变动项：</b>上海（+2.7%）把一线拉住；三线城市是拖累。<br><b>盯：</b>一线同比何时转正；环比上涨城市数能否超过 20 个。']},
+ {id:'re70s',g:'re',n:'70 城二手房价格',v:'一线环比 +0.2%',vn:0.2,pn:-1.1,pv:'去年同期 −1.1%',rd:'2026-11-16',per:'10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['10 月二手房：一线城市环比 +0.2%（上海 +0.5%），二三线都是 −0.3%；7 个城市环比上涨。一线同比 −0.4%，<b>只有上海（+2.2%）和沈阳（持平）没有下跌</b>。',
+   '<b>仍然算低，但跌幅已大幅收窄。</b>对比 2025 年 11 月：一线二手房环比 −1.1%、同比 −5.8%。一年时间，一线从“每月跌 1%”变成“小涨”。',
+   '二手房是成交价，比新房更能反映真实的买卖意愿。<b>一线环比转正是房价见底的最早信号</b>；但需要连续几个月、并向二线扩散才算数。',
+   '<b>最大变动项：</b>上海；二三线仍是普跌。<br><b>盯：</b>一线环比能否连续 3 个月为正；二线环比何时转正；配合看二手房网签面积（1–10 月 +11.4%，以价换量还在继续）。']},
+ {id:'reinv',g:'re',n:'房地产开发投资（累计）',v:'−21.6%',vn:-21.6,pn:-11.1,pv:'年初 −11.1%',rd:'2026-11-15',per:'1–10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['1–10 月全国房地产开发投资 57,215 亿元，同比下降 21.6%。年初时降幅还是 −11.1%，<b>越往后跌得越多</b>。',
+   '<b>历史最差。</b>2022–2024 年每年大约 −10%；2025 年 1–10 月为 −14.7%；今年再加速到 −21.6%。这已是连续第五年负增长。',
+   '房价开始企稳，但开发商没钱、也不敢拿地开工，所以<b>投资比房价晚见底</b>。房地产投资连同上下游（钢铁、水泥、家电、装修）曾占 GDP 约四分之一，它每年少几个百分点，GDP 就要被拖累。',
+   '<b>最大变动项：</b>新开工（−24.4%）和土地购置。<br><b>盯：</b>降幅何时停止扩大；新开工能否先于投资回升。']},
+ {id:'restart',g:'re',n:'新开工面积（累计）',v:'−24.4%',vn:-24.4,pn:-24.9,pv:'1–9 月 −24.9%',rd:'2026-11-15',per:'1–10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['1–10 月房屋新开工面积 37,036 万平方米，同比下降 24.4%，比 1–9 月收窄 0.5 个百分点。',
+   '<b>极低。</b>新开工面积 2019 年前后超过 20 亿平方米/年的高峰，现在全年可能只有高峰时的三分之一左右。',
+   '新开工是<b>未来 1–2 年房地产投资的先行指标</b>。降幅收窄 0.5 个点是小幅好转，还谈不上反转。',
+   '<b>盯：</b>降幅能否收窄到 −20% 以内；土地出让收入（地方财政卡）是否同步止跌——开发商先拿地，才会开工。']},
+ {id:'resale',g:'re',n:'商品房销售额（累计）',v:'−14.3%',vn:-14.3,pn:null,pv:'面积 −13.7%',rd:'2026-11-15',per:'1–10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['1–10 月新建商品房销售面积 61,358 万平方米，同比 −13.7%；销售额 58,550 亿元，同比 −14.3%。',
+   '<b>很低。</b>销售额 2021 年峰值约 18 万亿元；今年全年可能不到峰值的四成。',
+   '销售额是开发商唯一真正的“自己赚的钱”。销售跌、按揭跌，开发商就只能继续收缩，房企债务问题无法靠卖房解决。',
+   '<b>最大变动项：</b>新房被二手房分流（二手房网签面积 +11.4%）。<br><b>盯：</b>百强房企月度销售（中指研究院，月末/月初公布，比统计局快两周）。']},
+ {id:'reinvt',g:'re',n:'商品房待售面积',v:'74,412 万㎡',vn:-1.7,pn:null,pv:'同比 −1.7%，连续 8 个月减少',rd:'2026-11-15',per:'10 月末',nx:'2026-12-15',good:'down',s:'nbs',cf:'高',
+  p:['10 月末商品房待售面积 74,412 万平方米，同比下降 1.7%，已连续 8 个月减少。',
+   '<b>仍然偏高。</b>待售面积 2016 年去库存时一度降到 5 亿平方米附近；现在仍高出不少。另外，这个口径只算<b>已建成未卖</b>的房子，不包括在建、期房和地方收储的存量。',
+   '库存在慢慢消化，是好事；但消化主要靠少开工，而不是多卖房。',
+   '<b>盯：</b>降幅是否持续；地方政府收购存量房做保障房的进度（专项债用于收储的规模）。']},
+ {id:'refund',g:'re',n:'开发商到位资金 / 个人按揭',v:'−21.9% / −22.1%',vn:-21.9,pn:null,pv:'累计同比',rd:'2026-11-15',per:'1–10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['1–10 月房地产开发企业到位资金同比 −21.9%；其中个人按揭贷款 −22.1%。',
+   '<b>很低。</b>按揭贷款大降，与人民银行数据中“居民贷款前 10 月净减少 1.46 万亿元”互相印证。',
+   '按揭下降有两个原因：买房的人少了，以及<b>已经买房的人在提前还贷</b>。9·29 房贷贴息政策就是想扭转后者。',
+   '<b>盯：</b>按揭降幅何时收窄（看贴息政策是否起效）；居民中长期贷款（就业与信贷组）是否转正。']},
+ {id:'retop',g:'re',n:'百强房企销售额（累计）',v:'25,370.6 亿',vn:null,pn:null,pv:'1–10 月；同比降幅收窄 0.9 个点',rd:'2026-10-31',per:'1–10 月',nx:'2026-12-31',good:'up',s:'cih',cf:'中',
+  p:['据中指研究院，1–10 月百强房企销售额 25,370.6 亿元，同比降幅比前 9 个月收窄 0.9 个百分点。11 月数据应在月末/月初发布（待补）。',
+   '<b>很低。</b>头部房企销售额 2021 年高峰时超过 13 万亿元。',
+   '<b>这是比统计局快两周的房地产温度计</b>：统计局 15 日发上个月，中指在月末最后一天就发当月。',
+   '<b>盯：</b>11、12 月是传统冲业绩月，同比能否转正。可抓度“中”：中指数据多通过新闻稿和媒体转载，口径偶尔调整。']},
+ {id:'cpi',g:'px',n:'CPI 同比',v:'+0.7%',vn:0.7,pn:0.9,pv:'9 月 +0.9%',rd:'2026-11-09',per:'10 月',nx:'2026-12-09',good:'mid',s:'nbs',cf:'高',
+  p:['10 月居民消费价格指数（CPI）同比 +0.7%，9 月为 +0.9%；环比持平。核心 CPI（剔除食品和能源）+0.8%。',
+   '<b>历史上算低。</b>2010–2019 年 CPI 平均约 2%，大部分国家的央行把 2% 当作健康目标；中国 2023–2025 年 CPI 大多在 0 附近。0.7% 比前两年好，但仍明显偏低。<br><b>好消息方向：</b>温和回升到 1.5–2% 是好事；回升如果主要靠油价，就不算好消息。',
+   'CPI 低说明<b>老百姓需求不足、商家不敢涨价</b>。这次回升主要是油价推的，不是需求变好；核心 CPI 0.8% 更能说明问题。',
+   '<b>最大变动项（拉动同比）：</b><br>① 汽油 +22.4%，拉高约 0.63 个百分点（中东局势推高油价）<br>② 食品 −2.9%，拉低约 0.49 个点（蔬菜 −16.9%、猪肉 −8.6%）<br>③ 存储卡、平板、电脑、手机分别涨 45%/29%/23%/17%，合计拉高约 0.26 个点（AI 带动存储芯片涨价）<br>④ 服务价格 +0.7%<br><b>盯：</b>核心 CPI 能否回到 1% 以上；猪肉何时止跌。']},
+ {id:'ppi',g:'px',n:'PPI 同比',v:'+5.7%',vn:5.7,pn:5.0,pv:'9 月 +5.0%',rd:'2026-11-09',per:'10 月',nx:'2026-12-09',good:'mid',s:'nbs',cf:'高',
+  p:['10 月工业生产者出厂价格指数（PPI）同比 +5.7%，为 52 个月以来最高；9 月 +5.0%，环比 +0.7%。工业生产者购进价格 +7.9%。（国家统计局原文已核实。）',
+   '<b>历史上算高。</b>上一次这么高是 2022 年年中；2021 年 10 月的高点是 13.5%。而 2022 年 10 月到 2025 年，PPI 连续三年多为负（通缩）。<br><b>好消息方向：</b>温和转正是好事；5% 以上主要靠能源推动，就是<b>成本冲击</b>，不是需求复苏。',
+   '<b>购进价格（+7.9%）涨得比出厂价格（+5.7%）还快</b>，说明中游制造企业的成本上涨转嫁不出去，利润被挤压。PPI 高、CPI 低，就是“上游涨价、下游卖不动”。',
+   '<b>最大变动项：</b><br>① 煤炭开采 +36.6%、石油天然气开采 +35.0%、炼油 +29.9%（原油一项约拉高 2.2 个点）<br>② 化工 +16.4%、有色金属 +16.3%/+18.6%<br>③ 电子 +5.9%<br>上述 9 个行业合计拉高约 6.14 个点；饮料、医药、建材、汽车、电力合计拉低约 0.60 个点。<br><b>盯：</b>有预测 11 月 PPI 回落到 5.1% 左右；油价；“反内卷”限产。注意 2026 年 PPI 已轮换基期（以 2025 年为基期）。']},
+ {id:'retail',g:'px',n:'社会消费品零售总额',v:'+0.4%',vn:0.4,pn:1.1,pv:'9 月 +1.1%',rd:'2026-11-15',per:'10 月',nx:'2026-12-15',good:'up',s:'nbs',cf:'高',
+  p:['10 月社零同比 +0.4%（9 月 +1.1%）；剔除汽车 +2.5%；限额以上单位 −4.9%；餐饮 +0.7%。1–10 月累计 +1.0%；服务零售额 1–10 月 +4.9%。',
+   '<b>历史上极低。</b>疫情前社零每年增长 8–10%；2024 年约 3.5%。0.4% 接近疫情时期的水平。',
+   '<b>汽车是主要拖累</b>（以旧换新补贴退坡，去年基数高）。剔除汽车还有 2.5%，服务消费比商品消费好。',
+   '<b>最大变动项：</b>汽车；限额以上单位（大商场、大品牌）−4.9%。<br><b>盯：</b>乘联会周度零售（比统计局早一周）；明年以旧换新补贴是否延续。']},
+ {id:'cars',g:'px',n:'乘用车零售（乘联会）',v:'11/1–8 −21%',vn:-21,pn:null,pv:'周度同比',rd:'2026-11-12',per:'11 月上旬',nx:'2026-12-08',good:'up',s:'cpca',cf:'中',
+  p:['乘联会：11 月 1–8 日全国乘用车零售同比 −21%。11 月全月数据预计 12 月 8 日前后发布。另：1–10 月汽车出口 973.6 万辆，同比 +49.6%。',
+   '<b>国内很弱、出口很强。</b>国内零售同比两位数下跌在近年少见（以旧换新退坡 + 去年基数高）；出口则创纪录。',
+   '汽车是社零里最大的单项。<b>车市不好，社零就不好。</b>出口强是“内卷外溢”——国内卖不动，就往海外卖，这也是欧洲、墨西哥等加关税的原因。',
+   '<b>盯：</b>11 月全月同比；年底是否出台新的购车补贴。可抓度“中”：乘联会周报多见于官网和媒体转载。']},
+ {id:'unemp',g:'job',n:'城镇调查失业率',v:'5.1%',vn:5.1,pn:null,pv:'—',rd:'2026-11-15',per:'10 月',nx:'2026-12-15',good:'down',s:'nbs',cf:'高',
+  p:['10 月全国城镇调查失业率 5.1%。',
+   '<b>历史正常区间。</b>这个指标近年一直在 5.0–5.3% 之间（疫情最严重时 6.2%），政府目标是“5.5% 左右”。',
+   '总失业率很稳定，<b>但它掩盖了结构问题</b>：青年失业率高、农民工回流农村不计入城镇失业。所以要和青年失业率一起看。',
+   '<b>盯：</b>主要看青年失业率；总失业率超过 5.5% 才算警报。']},
+ {id:'youth',g:'job',n:'16–24 岁失业率（不含在校生）',v:'17.2%',vn:17.2,pn:18.0,pv:'9 月 18.0%',rd:'2026-11-18',per:'10 月',nx:'2026-12-17',good:'down',s:'nbs',cf:'高',
+  p:['10 月 16–24 岁（不含在校生）失业率 17.2%，比 9 月下降 0.8 个点，连续第二个月下降。25–29 岁 7.3%，30–59 岁 3.9%。',
+   '<b>历史上偏高。</b>新口径（2024 年起剔除在校生）的高点在 19% 附近（毕业季 8 月）。每年 7–8 月毕业季最高，之后逐月回落，所以 <b>10 月的下降大部分是季节性</b>。今年 6 月为 14.9%。',
+   '年轻人找不到工作，会影响结婚、生育和消费，也是“躺平”“考公热”的背景。',
+   '<b>盯：</b>和去年同月比，而不是和上个月比；明年 7–8 月毕业季高点是否超过 19%。统计局通常在主数据发布后 2–3 天公布。']},
+ {id:'hhloan',g:'job',n:'居民贷款（累计新增）',v:'−1.46 万亿',vn:-1.46,pn:null,pv:'1–10 月',rd:'2026-11-13',per:'1–10 月',nx:'2026-12-12',good:'up',s:'pbc',cf:'高',
+  p:['人民银行：1–10 月住户贷款减少 1.46 万亿元；同期住户存款增加 8.47 万亿元。据评论，居民中长期贷款（基本就是房贷）出现十多年来首次累计负增长。',
+   '<b>历史上罕见。</b>2021 年居民一年新增贷款接近 8 万亿元；现在是负数，即<b>还的比借的多</b>。',
+   '居民在“去杠杆”：不买房、提前还房贷、钱存银行。这就是所谓“资产负债表衰退”的特征——不是没钱，而是不愿借钱花钱。',
+   '<b>最大变动项：</b>中长期贷款（房贷）。<br><b>盯：</b>居民中长期贷款何时转正；存款增速是否放缓（钱开始流向消费或股市）。']},
+ {id:'m1',g:'job',n:'M1 / M2 同比',v:'4.4% / 7.1%',vn:4.4,pn:null,pv:'社融存量 7.2%',rd:'2026-11-13',per:'10 月',nx:'2026-12-12',good:'up',s:'pbc',cf:'高',
+  p:['10 月末 M2（广义货币）同比 7.1%，M1（狭义货币，主要是企业活期存款）同比 4.4%；社会融资规模存量同比 7.2%。',
+   '<b>M1 中等偏低。</b>2024 年 M1 一度负增长，2025 年后回升。M2 7% 左右是近年常态。',
+   '<b>M2 与 M1 的差（“剪刀差”）越大，说明钱越多地趴在定期存款里，没有在经济里流动。</b>M1 回升意味着企业手头活钱变多、更愿意花。',
+   '<b>盯：</b>M1 能否升到 5% 以上；剪刀差是否继续收窄。']},
+ {id:'land',g:'fi',n:'国有土地出让收入（累计）',v:'18,526 亿 −25.8%',vn:-25.8,pn:null,pv:'政府性基金收入 −15.5%',rd:'2026-11-20',per:'1–10 月',nx:'2026-12-18',good:'up',s:'mof',cf:'高',
+  p:['财政部：1–10 月国有土地使用权出让收入 18,526 亿元，同比下降 25.8%；政府性基金预算收入 29,123 亿元，下降 15.5%。',
+   '<b>历史上极低。</b>土地出让收入 2021 年峰值约 8.7 万亿元；今年全年可能只有峰值的三成左右。',
+   '<b>土地财政是地方政府过去 20 年的钱袋子。</b>卖地收入腰斩，地方就要靠借债（专项债）和中央转移支付过日子，这也是地方欠薪、欠企业账款的根源。',
+   '<b>盯：</b>降幅何时收窄；一线城市土拍溢价率；专项债发行进度。']},
+ {id:'fiscal',g:'fi',n:'一般公共预算收入（累计）',v:'+4.9%',vn:4.9,pn:5.1,pv:'1–9 月 +5.1%',rd:'2026-11-20',per:'1–10 月',nx:'2026-12-18',good:'up',s:'mof',cf:'高',
+  p:['1–10 月全国一般公共预算收入 195,671 亿元，同比 +4.9%（1–9 月 +5.1%）；税收 +6%。其中个人所得税 +22.9%、证券交易印花税 +54.1%。地方本级收入 +2.9%。支出 +1%。',
+   '<b>好于预算。</b>年初预算假设全年增长约 2.2%。',
+   '<b>超收主要靠股市</b>（印花税和与资本市场有关的个税），而不是实体经济。地方本级只增长 2.9%，地方仍然紧张；支出只增长 1%，说明财政花钱偏慢。',
+   '<b>最大变动项：</b>印花税 +54.1%、个税 +22.9%。<br><b>盯：</b>股市降温后超收能否持续；支出增速（12 月通常集中花钱）。']},
+ {id:'export',g:'fi',n:'出口（美元计）',v:'+35.2%',vn:35.2,pn:null,pv:'人民币计 +28.7%',rd:'2026-11-10',per:'10 月',nx:'2026-12-08',good:'up',s:'cus',cf:'高',
+  p:['海关总署：10 月出口按美元计同比 +35.2%（人民币计 +28.7%），其中对美出口 +32.9%。1–10 月出口 +17.6%、进口 +23.6%；对东盟贸易 +24.2%，对美 +6.3%。集成电路和存储芯片出口翻倍。',
+   '<b>历史上极高。</b>一是基数低（2025 年 10 月出口同比下降约 1%）；二是芯片、存储涨价，金额被推高。',
+   '外需是今年中国经济“一条腿走路”的那条腿。<b>出口强掩盖了内需弱</b>；但 1/10 中美关税休战到期是最大的风险点。',
+   '<b>最大变动项：</b>集成电路与存储；汽车出口（+49.6%）。<br><b>盯：</b>11 月低基数效应是否延续；对美出口；关税休战是否续期。海关 12 月发布日待官方确认（通常 7–9 日）。']},
+ {id:'rare',g:'fi',n:'稀土出口量',v:'4,386 吨',vn:1,pn:null,pv:'同比 +1%；1–10 月 −8.7%',rd:'2026-11-10',per:'10 月',nx:'2026-12-08',good:'mid',s:'cus',cf:'高',
+  p:['10 月稀土出口 4,386 吨，同比 +1%；1–10 月累计 48,097 吨，同比 −8.7%。',
+   '<b>中等。</b>月度出口量受出口许可审批节奏影响，波动很大。',
+   '<b>稀土是北京手里最有效的反制工具。</b>出口量就是“北京放松还是收紧”的最直接信号（详见 ② 芯片博弈）。对中国来说，出口多不一定是“好消息”，所以好消息方向标为“看立场”。',
+   '<b>盯：</b>对美出口量；永磁体出口；商务部许可审批速度。']},
+ {id:'gdp',g:'fi',n:'GDP 实际增速（季度）',v:'+4.5%',vn:4.5,pn:4.3,pv:'二季度 +4.3%',rd:'2026-10-20',per:'三季度',nx:'2027-01-18',good:'up',s:'nbs',cf:'高',
+  p:['三季度 GDP 同比 +4.5%（二季度 4.3%，一季度 5.0%）；前三季度 +4.6%。今年目标为 4.5–5%。',
+   '<b>接近目标下沿。</b>疫情前（2015–2019）GDP 每年增长 6–7%。',
+   '实际增速还行，但<b>名义增速更低</b>（物价偏低），而企业利润、财政收入、居民收入都是名义的，所以体感比数字差。PPI 转正后这个差距在缩小。',
+   '<b>盯：</b>四季度和全年数据（预计 2027 年 1 月中旬发布）；中央经济工作会议定的 2027 年目标。']}
+];
+/* 发布日历（data/calendar.json 为准；e=1 表示预计日期，未见官方确认） */
+var RCAL=[
+ {d:'2026-12-01',t:'',n:'中指 · 11 月百强房企销售',ids:['retop'],e:1},
+ {d:'2026-12-08',t:'',n:'海关 · 11 月进出口（含稀土）',ids:['export','rare'],e:1},
+ {d:'2026-12-08',t:'',n:'乘联会 · 11 月乘用车零售',ids:['cars'],e:1},
+ {d:'2026-12-09',t:'09:30',n:'统计局 · 11 月 CPI / PPI',ids:['cpi','ppi'],e:0},
+ {d:'2026-12-12',t:'',n:'人民银行 · 11 月金融数据（10–15 日之间）',ids:['hhloan','m1'],e:1},
+ {d:'2026-12-15',t:'10:00',n:'统计局 · 11 月国民经济运行（社零、投资、房地产、70 城、失业率）',ids:['re70n','re70s','reinv','restart','resale','reinvt','refund','retail','unemp'],e:0},
+ {d:'2026-12-17',t:'',n:'统计局 · 分年龄组失业率',ids:['youth'],e:1},
+ {d:'2026-12-18',t:'',n:'财政部 · 1–11 月财政收支',ids:['land','fiscal'],e:1},
+ {d:'2026-12-21',t:'09:00',n:'LPR 报价（20 日逢周日顺延）',ids:[],e:0},
+ {d:'2026-12-25',t:'',n:'统计局 · 2027 年发布日历（预计年底前公布）',ids:[],e:1},
+ {d:'2026-12-31',t:'09:30',n:'统计局 · 12 月 PMI',ids:[],e:0},
+ {d:'2026-12-31',t:'',n:'中指 · 12 月百强房企销售',ids:['retop'],e:1},
+ {d:'2027-01-18',t:'10:00',n:'统计局 · 四季度及全年 GDP',ids:['gdp'],e:1}
+];
+function tkGet(t){var u=((S.overlay.trk||{})[t.id])||{};var r={};for(var k in t)r[k]=t[k];for(var kk in u)r[kk]=u[kk];return r;}
+function tkCal(){var c=S.overlay.rcal;return (Array.isArray(c)&&c.length)?c:RCAL;}
+function tkArrow(t){
+  if(t.vn==null||t.pn==null||t.vn===t.pn)return '<span class="dim">—</span>';
+  var up=t.vn>t.pn,good=t.good==='mid'?null:((t.good==='up')===up);
+  var c=good==null?'var(--dim)':good?'var(--green)':'var(--red)';
+  return '<b style="color:'+c+'">'+(up?'▲':'▼')+'</b>';
+}
+function tkDays(d){var a=new Date(today()+'T00:00:00'),b=new Date(d+'T00:00:00');return Math.round((b-a)/864e5);}
+function tkWeekHTML(){
+  var cal=tkCal().filter(function(e){var n=tkDays(e.d);return n>=-1&&n<=7;});
+  var h='<div class="box" style="margin:0 0 10px"><h4 style="margin:0 0 6px">本周会公布什么 <span class="dim" style="font-weight:400;font-size:11.5px">（昨天至未来 7 天 · 虚线框 = 预计日期，未见官方确认）</span></h4>';
+  if(!cal.length)h+='<div class="dim" style="font-size:12px">未来 7 天没有排定的发布。下一次：'+esc((tkCal().filter(function(e){return tkDays(e.d)>7;})[0]||{}).d||'—')+'</div>';
+  else h+='<div style="display:flex;flex-wrap:wrap;gap:6px">'+cal.map(function(e){var n=tkDays(e.d),lab=n===0?'今天':n===-1?'昨天':n===1?'明天':(n+' 天后');
+    return '<div class="pc" style="margin:0;padding:6px 9px;min-width:170px;flex:1;border-left-color:'+(n<=0?'var(--amber)':'var(--steel)')+(e.e?';border-style:dashed':'')+'"><div style="font-size:11px" class="dim">'+esc(e.d.slice(5))+(e.t?' '+esc(e.t):'')+' · <b>'+lab+'</b></div><div style="font-size:12.5px">'+esc(e.n)+'</div></div>';}).join('')+'</div>';
+  return h+'</div>';
+}
+function tkCardHTML(t){
+  t=tkGet(t);var g=TKG[t.g],s=TKS[t.s]||['',''];
+  var gd={up:'越高越好',down:'越低越好',mid:'看位置'}[t.good];
+  var nd=tkDays(t.nx),soon=nd>=0&&nd<=7;
+  return '<div class="pc dd" data-tk="'+t.id+'" style="border-left-color:'+g.c+'"><div style="display:flex;justify-content:space-between;gap:6px"><span style="font-size:12px" class="dim">'+esc(t.n)+'</span><span class="chip" title="可抓度：自动更新时能否稳定抓到">'+esc(t.cf)+'</span></div>'+
+   '<div style="font-size:17px;font-weight:700;margin:3px 0">'+esc(t.v)+' '+tkArrow(t)+'</div>'+
+   '<div style="font-size:11.5px" class="dim">上次/对照：'+esc(t.pv)+'</div>'+
+   '<div style="font-size:11px;margin-top:4px" class="dim">'+esc(t.per)+' · 公布 '+esc(t.rd.slice(5))+' · 下次 <b style="'+(soon?'color:var(--amber)':'')+'">'+esc(t.nx.slice(5))+'</b> · '+gd+' · '+esc(s[0])+'</div></div>';
+}
+function trackHTML(){
+  var h='<section class="panel"><div class="panel-head"><h2>追踪卡 · 批次 1：房地产 / 物价消费 / 就业信贷 / 地方财政与外需</h2><span class="sub">点卡片 → 常识抽屉：历史上算高还是低、代表什么、最大变动项 · 箭头颜色：绿 = 往好的方向，红 = 往坏的方向，灰 = 看位置</span></div>';
+  h+='<div data-tkwk>'+tkWeekHTML()+'</div>';
+  Object.keys(TKG).forEach(function(k){var g=TKG[k];var list=TK.filter(function(t){return t.g===k;});
+    h+='<h3 style="margin:10px 0 6px;color:'+g.c+'">'+esc(g.n)+' <span class="dim" style="font-size:11.5px;font-weight:400">'+list.length+' 张</span></h3><div class="mx" style="grid-template-columns:repeat(auto-fill,minmax(215px,1fr))">'+list.map(tkCardHTML).join('')+'</div>';});
+  var lu=S.overlay.trkAt;
+  h+='<div class="note">可抓度：<b>高</b> = 官方网站固定栏目、格式稳定；<b>中</b> = 依赖新闻稿或媒体转载。自动更新按日历只抓当天公布的指标'+(lu?'；最近一次自动更新：'+esc(lu):'')+'。数据均为官方原文或其新闻稿，评论性判断已标注。</div></section>';
+  return h;
+}
+function openTk(id){
+  var t=TK.filter(function(x){return x.id===id;})[0];if(!t)return;t=tkGet(t);var s=TKS[t.s]||['',''];
+  var nxt=tkCal().filter(function(e){return e.ids.indexOf(id)>=0&&tkDays(e.d)>=0;})[0];
+  openDeep({kick:'TRACKER · '+TKG[t.g].n+' · '+t.per,title:t.n+'：'+t.v,accent:t.g==='re'?'red':t.g==='px'?'amber':'steel',
+   labels:['最新数字','历史上算高还是低','代表什么','最大变动项 · 盯什么'],parts:t.p,
+   meta:'<div style="font-size:12px;margin-bottom:6px">公布 '+esc(t.rd)+' · 下次 '+esc(nxt?nxt.d+(nxt.e?'（预计）':'')+(nxt.t?' '+nxt.t:''):t.nx)+' · 好消息方向：'+{up:'越高越好',down:'越低越好',mid:'看位置（见第二栏）'}[t.good]+' · 来源：<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a> · 可抓度 '+esc(t.cf)+(t.note?'<br><b>最新备注：</b>'+esc(t.note):'')+'</div>'});
+}
+var tkCalPulled=0;
+function bindTrack(m){
+  $$('[data-tk]',m).forEach(function(el){el.onclick=el.ondblclick=function(){openTk(el.getAttribute('data-tk'));};});
+  if(/^https?:/.test(location.protocol)&&!tkCalPulled){tkCalPulled=1;
+    fetch('data/calendar.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
+      if(j&&Array.isArray(j.events)&&j.events.length){S.overlay.rcal=j.events;save();var b=$('[data-tkwk]',m);if(b){if(b)b.outerHTML='<div data-tkwk>'+tkWeekHTML()+'</div>';}}
+    }).catch(function(){});}
+}
+
+/* =========================================================
    10. 路由 / 渲染 / 事件
    ========================================================= */
 function setTab(k){if(S.ui.tab!==k){S.ui.tab=k;save();renderMain();}$$('#tabs button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-tab')===k);});}
@@ -3487,7 +3669,7 @@ function renderMain(){
   else if(k==='m4'){m.innerHTML=calHTML()+nightHTML()+simHTML()+twHTML()+electionHTML()+twmHTML()+twplHTML()+twMidHTML()+twpHTML()+twsHTML()+twhHTML()+twjpPeopleHTML()+kcardsHTML()+renderM4();bindM4(m);bindNight(m);bindSim(m);bindTW(m);bindElection(m);bindTwm(m);bindTwpl(m);bindTwMid(m);bindTwp(m);bindTws(m);bindTwh(m);bindTWJP(m);$$('[data-k]',m).forEach(function(el){el.onclick=function(){openKCard(el.getAttribute('data-k'));};});post(m);}
   else if(k==='m5'){m.innerHTML=renderM5();bindM5(m);bindSummit(m);post(m);}
   else if(k==='m6'){m.innerHTML=renderM6();bindM6(m);post(m);renderM6List();}
-  else if(k==='m7'){m.innerHTML=thHTML();bindTh(m);post(m);}
+  else if(k==='m7'){m.innerHTML=trackHTML()+thHTML();bindTh(m);bindTrack(m);post(m);}
   else if(k==='m8'){m.innerHTML=pbHTML();bindPb(m);post(m);}
   else{m.innerHTML=renderPH(k);post(m);}
 }

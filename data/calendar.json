@@ -1,0 +1,286 @@
+{
+ "updated": "2026-12-02",
+ "note": "e=1 为预计日期（未见官方确认）。官方确认后改为 e=0。NBS 2027 日历约 12 月下旬公布，届时补齐 2027 年。",
+ "sources": {
+  "nbs": "https://www.stats.gov.cn/sj/zxfb/",
+  "pbc": "http://www.pbc.gov.cn/diaochatongjisi/116219/index.html",
+  "mof": "https://gks.mof.gov.cn/tongjishuju/",
+  "cus": "http://www.customs.gov.cn/",
+  "cpca": "http://www.cpcaauto.com/",
+  "cih": "https://www.cih-index.com/"
+ },
+ "indicators": [
+  {
+   "id": "re70n",
+   "group": "re",
+   "name": "70 城新房价格",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "re70s",
+   "group": "re",
+   "name": "70 城二手房价格",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "reinv",
+   "group": "re",
+   "name": "房地产开发投资（累计）",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "restart",
+   "group": "re",
+   "name": "新开工面积（累计）",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "resale",
+   "group": "re",
+   "name": "商品房销售额（累计）",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "reinvt",
+   "group": "re",
+   "name": "商品房待售面积",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "refund",
+   "group": "re",
+   "name": "开发商到位资金 / 个人按揭",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "retop",
+   "group": "re",
+   "name": "百强房企销售额（累计）",
+   "source": "cih",
+   "fetchability": "中"
+  },
+  {
+   "id": "cpi",
+   "group": "px",
+   "name": "CPI 同比",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "ppi",
+   "group": "px",
+   "name": "PPI 同比",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "retail",
+   "group": "px",
+   "name": "社会消费品零售总额",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "cars",
+   "group": "px",
+   "name": "乘用车零售（乘联会）",
+   "source": "cpca",
+   "fetchability": "中"
+  },
+  {
+   "id": "unemp",
+   "group": "job",
+   "name": "城镇调查失业率",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "youth",
+   "group": "job",
+   "name": "16–24 岁失业率（不含在校生）",
+   "source": "nbs",
+   "fetchability": "高"
+  },
+  {
+   "id": "hhloan",
+   "group": "job",
+   "name": "居民贷款（累计新增）",
+   "source": "pbc",
+   "fetchability": "高"
+  },
+  {
+   "id": "m1",
+   "group": "job",
+   "name": "M1 / M2 同比",
+   "source": "pbc",
+   "fetchability": "高"
+  },
+  {
+   "id": "land",
+   "group": "fi",
+   "name": "国有土地出让收入（累计）",
+   "source": "mof",
+   "fetchability": "高"
+  },
+  {
+   "id": "fiscal",
+   "group": "fi",
+   "name": "一般公共预算收入（累计）",
+   "source": "mof",
+   "fetchability": "高"
+  },
+  {
+   "id": "export",
+   "group": "fi",
+   "name": "出口（美元计）",
+   "source": "cus",
+   "fetchability": "高"
+  },
+  {
+   "id": "rare",
+   "group": "fi",
+   "name": "稀土出口量",
+   "source": "cus",
+   "fetchability": "高"
+  },
+  {
+   "id": "gdp",
+   "group": "fi",
+   "name": "GDP 实际增速（季度）",
+   "source": "nbs",
+   "fetchability": "高"
+  }
+ ],
+ "events": [
+  {
+   "d": "2026-12-01",
+   "t": "",
+   "n": "中指 · 11 月百强房企销售",
+   "ids": [
+    "retop"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-08",
+   "t": "",
+   "n": "海关 · 11 月进出口（含稀土）",
+   "ids": [
+    "export",
+    "rare"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-08",
+   "t": "",
+   "n": "乘联会 · 11 月乘用车零售",
+   "ids": [
+    "cars"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-09",
+   "t": "09:30",
+   "n": "统计局 · 11 月 CPI / PPI",
+   "ids": [
+    "cpi",
+    "ppi"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2026-12-12",
+   "t": "",
+   "n": "人民银行 · 11 月金融数据（10–15 日之间）",
+   "ids": [
+    "hhloan",
+    "m1"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-15",
+   "t": "10:00",
+   "n": "统计局 · 11 月国民经济运行（社零、投资、房地产、70 城、失业率）",
+   "ids": [
+    "re70n",
+    "re70s",
+    "reinv",
+    "restart",
+    "resale",
+    "reinvt",
+    "refund",
+    "retail",
+    "unemp"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2026-12-17",
+   "t": "",
+   "n": "统计局 · 分年龄组失业率",
+   "ids": [
+    "youth"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-18",
+   "t": "",
+   "n": "财政部 · 1–11 月财政收支",
+   "ids": [
+    "land",
+    "fiscal"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-21",
+   "t": "09:00",
+   "n": "LPR 报价（20 日逢周日顺延）",
+   "ids": [],
+   "e": 0
+  },
+  {
+   "d": "2026-12-25",
+   "t": "",
+   "n": "统计局 · 2027 年发布日历（预计年底前公布）",
+   "ids": [],
+   "e": 1
+  },
+  {
+   "d": "2026-12-31",
+   "t": "09:30",
+   "n": "统计局 · 12 月 PMI",
+   "ids": [],
+   "e": 0
+  },
+  {
+   "d": "2026-12-31",
+   "t": "",
+   "n": "中指 · 12 月百强房企销售",
+   "ids": [
+    "retop"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-01-18",
+   "t": "10:00",
+   "n": "统计局 · 四季度及全年 GDP",
+   "ids": [
+    "gdp"
+   ],
+   "e": 1
+  }
+ ]
+}
