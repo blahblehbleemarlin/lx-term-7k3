@@ -202,7 +202,7 @@ body.boss main svg{filter:grayscale(1)}
 <body>
 <header>
   <div class="topbar">
-    <div class="brand" id="brandTitle">宏观政治 × 全球半导体 情报终端<small id="syncLbl">BASELINE 2026-11-24 · v2 · FULL · 4.20</small></div>
+    <div class="brand" id="brandTitle">宏观政治 × 全球半导体 情报终端<small id="syncLbl">BASELINE 2026-11-24 · v2 · FULL · 4.21</small></div>
     <div class="spacer"></div>
     <div class="tools">
       <button id="btnNote" title="Shift+N">+ 快速记录</button><button id="btnWeekly">◷ 3分钟周报</button><button class="primary" id="btnPrompt">⧉ 复制今日更新指令</button><button id="btnImport">⇪ 导入增量 JSON</button><button class="ghost" id="btnGloss">[? 体制与级别图鉴]</button>
@@ -914,7 +914,7 @@ function mergeIncoming(j){
   });
   (Array.isArray(j.communiqueDiff)?j.communiqueDiff:[]).forEach(function(d){if(d&&d.A!=null&&d.B!=null){addDiff(d);r.diff++;}});
   (j.tickerUpdates||[]).forEach(function(u){if(!u||!u.ticker)return;var T=String(u.ticker).toUpperCase();o.tickers[T]=Object.assign(o.tickers[T]||{},u,{ticker:T});(o.tickerHist[T]=o.tickerHist[T]||[]).push(Object.assign({importedAt:new Date().toISOString()},u));r.tick++;});
-  (j.twDistrict||[]).forEach(function(u){if(!u||!u.city||!u.d)return;o.twdist=o.twdist||{};o.twdist[u.city+'.'+u.d]=u;r.tw=(r.tw||0)+1;});(j.twResults||[]).forEach(function(u){if(!u||!u.id)return;o.twres=o.twres||{};o.twres[u.id]=u;r.tw=(r.tw||0)+1;});
+  (j.anchorUpdates||[]).forEach(function(u){if(!u||!u.id)return;o.anch=o.anch||{};var c=o.anch[u.id]||{};for(var kk in u){if(kk!=='id')c[kk]=u[kk];}o.anch[u.id]=c;r.items=(r.items||0)+0;});(j.twDistrict||[]).forEach(function(u){if(!u||!u.city||!u.d)return;o.twdist=o.twdist||{};o.twdist[u.city+'.'+u.d]=u;r.tw=(r.tw||0)+1;});(j.twResults||[]).forEach(function(u){if(!u||!u.id)return;o.twres=o.twres||{};o.twres[u.id]=u;r.tw=(r.tw||0)+1;});
   if(j.twSeats&&typeof j.twSeats==='object')o.twseats=j.twSeats;(j.twNews||[]).forEach(function(u){if(!u||!u.id)return;o.twnews=o.twnews||{};o.twnews[u.id]=u;r.tw=(r.tw||0)+1;});
   (j.twPulse||[]).forEach(function(u){if(!u||!u.id)return;o.twpulse=o.twpulse||{};o.twpulse[u.id]=Object.assign(o.twpulse[u.id]||{},u);});
   (j.formulations||[]).forEach(function(u){if(!u||!u.theme||!u.quote)return;o.fmls=o.fmls||[];if(o.fmls.some(function(x){return x.theme===u.theme&&x.quote===u.quote;}))return;o.fmls.push(u);r.fm=(r.fm||0)+1;});
@@ -943,7 +943,7 @@ function openImport(){
       }catch(e){res.innerHTML='<div class="box"><h4 class="red">✕ 解析失败</h4><p class="mono" style="font-size:12px">'+esc(e.message)+'</p><p class="dim">检查是否为合法 JSON（引号、逗号、括号）。</p></div>';}
     };}});
 }
-function updateSyncLbl(){$('#syncLbl').textContent='BASELINE '+BASELINE+' · SYNC '+(S.lastSync||BASELINE)+' · v2 · FULL 4.20';}
+function updateSyncLbl(){$('#syncLbl').textContent='BASELINE '+BASELINE+' · SYNC '+(S.lastSync||BASELINE)+' · v2 · FULL 4.21';}
 
 /* ---------- 快速记录 ---------- */
 function openQuickNote(edit){
@@ -1111,9 +1111,10 @@ function renderM3(){
   h+='<section class="panel"><div class="panel-head"><h2>快变量 · L1–L4 降噪流</h2><span class="sub">L1 在导入时已自动丢弃</span><div class="right"><span class="chip btn'+(S.ui.noiseHideL2?' on':'')+'" id="hideL2">只看 L3/L4</span></div></div>'+
    '<div style="font-size:12px;margin-bottom:8px"><span class="chip">L2 情绪催化</span><span class="chip amber">L3 硬验证</span><span class="chip red">L4 范式级</span></div>'+
    (ai.length?'<div class="feed">'+ai.map(function(i){return '<div class="fi" data-it="'+esc(i.id)+'"><div class="dt">'+esc(i.date)+'</div><div><span class="chip'+(i.noiseLevel==='L4'?' red':i.noiseLevel==='L3'?' amber':'')+'">'+i.noiseLevel+'</span><span class="chip steel">'+({widen:'↔ 差距拉大',narrow:'→← 差距缩小',neutral:'中性'}[i.direction]||'方向未标')+'</span> <span class="nm">'+esc(i.title)+'</span><div class="ds">'+esc(i.explainer)+'</div></div></div>';}).join('')+'</div>':'<div class="ph" style="padding:16px">暂无 ai 线情报。每日导入后自动出现在此。</div>')+
-   '<h3 style="margin-top:12px">四大“不撒谎”验证信源锚点</h3><ul style="margin:0;padding-left:18px;font-size:13px"><li>三大运营商（移动/电信/联通）AI 服务器集采招标：国产占比、规模、交付</li><li>大厂 CapEx 与大基金三期投向</li><li>设备商合同负债与存货（订单的先行指标）</li><li>TechInsights / SemiAnalysis 物理拆解（制程、良率、HBM 来源）</li></ul></section>';
+   anchCardsHTML()+'</section>';
   h+=scoreHTML();
   h+='</div></div>';
+  h+=aiExtraHTML();
   h+='<section class="panel"><div class="panel-head"><h2>美股券商可买的中国 AI / 算力代理池</h2><span class="sub">定性定位，不含价格；不构成投资建议</span></div><div class="mx" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">'+PROXIES.map(function(p){return '<div class="pc" style="border-left-color:var(--steel);cursor:default"><div class="n mono">'+p.t+' <span style="font-family:var(--sans);font-weight:400;font-size:12px" class="muted">'+p.n+'</span></div><div class="r" style="margin-top:4px">'+p.d+'</div><div class="st dim">风险：'+p.r+'</div></div>';}).join('')+'</div>'+
    '<div class="box meat" style="margin-top:12px"><h4>⛔ OFAC NS-CMIC 涉军清单 · 合规红线</h4><ul>'+
    '<li><b>规则：</b>依据第 13959 号行政令（经 2021 年第 14032 号行政令修订），<b>美国人</b>（公民、绿卡持有人、美国税务居民、美国实体）不得买卖被列入 OFAC <b>NS-CMIC 清单</b>的中国企业公开交易证券，也包括其衍生品和为其提供投资敞口的证券。</li>'+
@@ -2144,7 +2145,7 @@ var SCORE6=[
       '荣鼎咨询：中国 AI 基建资本开支 2026 年预计翻倍到约 9320 亿元（约 1390 亿美元），规模只有美国的 15–20%。',
       '阿里、腾讯、百度 2026 年上半年合计自由现金流为 −160 亿元；腾讯单季自由现金流首次转负。字节跳动把 2026 年资本开支计划上调到 2000 亿元。',
       '斯坦福 2026 AI Index：中国以约 1/23 的投入几乎追平了模型性能差距。'],
-  rd:'<b>绝对差距在拉大，效率差距在缩小。</b>中国大厂用更小的利润底盘撑着更激进的开支，靠配股和银行贷款续命；美国大厂靠高利润主业输血。真正的问题是：谁的 AI 收入先覆盖折旧。',
+  rd:'<b>绝对差距在拉大，效率差距在缩小。</b>中国大厂用更小的利润底盘撑着更激进的开支，2026 年开始用配股（阿里约 800 亿港元）、发债（腾讯）和银团贷款（字节约 296 亿美元）补充弹药——账上现金仍不少，更像趁窗口锁定资金，不是“续命”；美国大厂靠高利润主业输血。真正的问题是：谁的 AI 收入先覆盖折旧（见下方“AI 回本追踪”）。',
   hard:'阿里云 AI 收入增速；腾讯、百度的自由现金流能否转正。'},
  {k:'power',n:'电力与基建',def:8,tr:'widen',
   ev:['见本页“中美数据中心成本与交付对比”：美国并网排队普遍超过 4 年，变压器交付 68–113 周；中国土建成本不到美国一半，审批快、绿电充裕。',
@@ -2154,19 +2155,31 @@ var SCORE6=[
 ];
 var TRN={widen:{n:'↔ 拉大',c:'var(--red)'},narrow:{n:'→← 缩小',c:'var(--steel)'},mixed:{n:'⇵ 分歧',c:'var(--amber)'}};
 function scoreOf(d){var o=S.overlay.score||{};return o[d.k]==null?d.def:+o[d.k];}
+
+var SCORE6_FQ={
+ model:['事件驱动（新旗舰模型）· 第三方评测按月','2026-05（CAISI 评估）','下一个中美旗舰模型发布'],
+ fab:['季度（中芯财报）· 拆解半年到一年','2026-11-12（中芯 Q3）','约 2027-02（中芯 Q4）'],
+ hbm:['季度（长鑫财报）· HBM 量产属事件','2026-10-30（长鑫 Q3）','长鑫年报 / HBM3E 量产消息'],
+ eco:['事件（集采、0day 适配）· 每周检查','2026-11-21（移动二批超节点集采）','二批中标公示'],
+ capex:['季度（财报）','2026-11-19（阿里）/ 11-18（腾讯）/ 11-16（百度）','约 2027-02～03（Q4 财报）'],
+ power:['月度（能源局用电量）· 年度（LBNL 并网排队）','2026-10-21（9 月用电）','约每月 20 日']};
+var SCORE6_EX={
+ hbm:'<b>什么是万卡集群？</b>把一万张以上的 AI 加速卡（GPU 或昇腾）连起来，当作一台机器训练大模型。难点不在卡多，在“连”：卡和卡之间要不停交换数据，网络慢一点，整个集群都要等；一万张卡里每天总会坏几张，训练不能因此停；用电和散热相当于一座小工厂。所以算力不是“卡数 × 单卡性能”，<b>实际利用率</b>才是门槛。<br><br><b>什么是超节点？</b>业界共识是：多个计算节点通过高效互联紧密连接、能跨节点统一编址内存、逻辑上像“一台计算机”的系统。国产单卡弱，就靠超节点把很多卡绑在一起补。中国移动 2026 年两批超节点集采合计约 7.3 万卡。<br><br><b>为什么 HBM 是关键？</b>AI 卡要和内存高速交换数据，HBM 是叠起来的高带宽内存。没有足够的 HBM，芯片做出来也“装不满”。',
+ eco:'<b>CUDA 和 CANN 的迁移成本怎么衡量？</b>没有官方数字，只能用四个代理指标逼近：<br>① <b>市场用钱投票</b>（最硬，可抓）：集采里两种生态各自的金额。2025-08 中国移动推理服务器集采，CANN 约 34 亿元、类 CUDA 约 17 亿元；2026 年的超节点集采直接指定 CANN。<br>② <b>适配覆盖率</b>（可抓）：新开源模型发布当天（0day）能不能在昇腾上跑。华为官方推理样例库 2026 年 7–8 月记录了 Kimi K3、混元 Hy3、百灵 V3 等模型的 0day 支持。<br>③ <b>性能折损</b>（重要但难抓）：同一模型在英伟达和昇腾上的实际算力利用率差多少，只在论文和厂商发布会里零散出现。<br>④ <b>人力成本</b>（只能定性）：移植一个模型要多少人多少天。华为 2026-08 推出 CANN PyPTO 算子编程框架，目标就是缩短复杂算子的交付周期。<br><br>读法：①和②越来越好，说明迁移成本已经“可以接受”；③是剩下的隐性税。',
+ capex:'<b>折旧逻辑一句话：</b>买机器的钱一次付清（现金流），利润表却按 5–6 年分摊（折旧）。所以要分开问：AI 扣掉折旧赚不赚钱（利润尺子），和经营现金流补不补得上买新机器的钱（现金尺子）。详细见下方“AI 回本追踪”面板。'};
 function scoreHTML(){
   var avg=SCORE6.reduce(function(a,d){return a+scoreOf(d);},0)/SCORE6.length;
   var h='<section class="panel"><div class="panel-head"><h2 class="steel">六维基本面差距打分卡</h2><span class="sub">中国相对美国 0–10 分（5 = 持平，越高越接近或领先）· 默认分为基于下列公开证据的示意值，拖动滑块改成你的判断（自动保存）· 点维度名看证据</span><div class="right"><button class="ghost" id="scReset">恢复默认</button></div></div>';
   h+='<div style="display:flex;align-items:center;gap:14px;margin-bottom:10px"><div class="mono" style="font-size:28px;color:var(--steel);white-space:nowrap;flex:none">'+avg.toFixed(1)+'<span class="dim" style="font-size:13px"> / 10</span></div><div class="muted" style="font-size:12.5px">综合（等权）：'+(avg<4?'整体仍明显落后，只有电力一维领先':avg<5?'接近但仍落后':'已接近持平或领先')+'。读法：<b>“模型分”和“底座分”分化</b>——上层模型快速追赶，下层制程、HBM、资本循环拖后腿。</div></div>';
-  h+='<table class="t"><tr><th style="width:150px">维度</th><th>中国 ← 0 · · · 5 持平 · · · 10 → </th><th style="width:60px">分值</th><th style="width:80px">趋势</th></tr>'+SCORE6.map(function(d){var v=scoreOf(d),T=TRN[d.tr];
-    return '<tr><td><a href="#" data-sc="'+d.k+'"><b>'+d.n+'</b> ⤢</a></td><td><div style="position:relative;height:14px;background:var(--bg3);border-radius:7px;margin:4px 0"><div style="position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--tx3)"></div><div style="width:'+(v*10)+'%;height:100%;border-radius:7px;background:'+(v>=5?'var(--red)':'var(--steel)')+'"></div></div><input type="range" min="0" max="10" step="1" value="'+v+'" data-scv="'+d.k+'" style="width:100%"></td><td class="mono" style="font-size:16px">'+v+'</td><td><span class="chip" style="border-color:'+T.c+';color:'+T.c+'">'+T.n+'</span></td></tr>';}).join('')+'</table>';
+  h+='<table class="t"><tr><th style="width:150px">维度</th><th>中国 ← 0 · · · 5 持平 · · · 10 → </th><th style="width:60px">分值</th><th style="width:80px">趋势</th><th style="width:170px">更新频率 · 上次</th></tr>'+SCORE6.map(function(d){var v=scoreOf(d),T=TRN[d.tr];
+    return '<tr><td><a href="#" data-sc="'+d.k+'"><b>'+d.n+'</b> ⤢</a></td><td><div style="position:relative;height:14px;background:var(--bg3);border-radius:7px;margin:4px 0"><div style="position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--tx3)"></div><div style="width:'+(v*10)+'%;height:100%;border-radius:7px;background:'+(v>=5?'var(--red)':'var(--steel)')+'"></div></div><input type="range" min="0" max="10" step="1" value="'+v+'" data-scv="'+d.k+'" style="width:100%"></td><td class="mono" style="font-size:16px">'+v+'</td><td><span class="chip" style="border-color:'+T.c+';color:'+T.c+'">'+T.n+'</span></td><td class="dim" style="font-size:11px">'+(SCORE6_FQ[d.k]?esc(SCORE6_FQ[d.k][0])+'<br>上次：'+esc(SCORE6_FQ[d.k][1]):'')+'</td></tr>';}).join('')+'</table>';
   h+='<div class="note">所有数字来自公开报道与机构评估（Epoch AI、CAISI、斯坦福 AI Index、穆迪、荣鼎、TrendForce 等），各家口径不同、互有冲突，已在证据里并列呈现。打分是分析判断，不是测量值。</div></section>';
   return h;
 }
 function openScore(k){
   var d=SCORE6.filter(function(x){return x.k===k;})[0];if(!d)return;
-  openDeep({kick:'AI SCORECARD · 六维',title:d.n+'（当前 '+scoreOf(d)+' / 10）',accent:'steel',labels:['公开证据','怎么读','','“不撒谎”的验证指标'],
-   parts:['<ul style="margin:0;padding-left:18px">'+d.ev.map(function(x){return '<li style="margin-bottom:6px">'+x+'</li>';}).join('')+'</ul>',d.rd,'',d.hard]});
+  openDeep({kick:'AI SCORECARD · 六维',title:d.n+'（当前 '+scoreOf(d)+' / 10）',accent:'steel',labels:['公开证据','怎么读',SCORE6_EX[d.k]?'概念讲解':'','“不撒谎”的验证指标 · 更新节奏'],
+   parts:['<ul style="margin:0;padding-left:18px">'+d.ev.map(function(x){return '<li style="margin-bottom:6px">'+x+'</li>';}).join('')+'</ul>',d.rd,SCORE6_EX[d.k]||'',d.hard+(SCORE6_FQ[d.k]?'<div class="dim" style="margin-top:8px;font-size:12px">更新频率：'+esc(SCORE6_FQ[d.k][0])+'<br>上次更新：'+esc(SCORE6_FQ[d.k][1])+'<br>下次预计：'+esc(SCORE6_FQ[d.k][2])+'</div>':'')]});
 }
 function bindScore(m){
   $$('[data-sc]',m).forEach(function(a){a.onclick=function(e){e.preventDefault();openScore(a.getAttribute('data-sc'));};});
@@ -3373,6 +3386,86 @@ function calHTML(){
   h+='<li><b>投票率高不等于对绿营有利</b>：台北 72.1%、新北 64.3% 都创了近年新高，蓝营照样赢。年龄模型里“多出来的票全是年轻人”的情境没有发生。</li>';
   h+='</ol><div class="dim" style="font-size:11px;margin-top:6px">下次可以调整的设定：民调误差默认值从 6 点提高到 7–8 点（台中误差达 15 点）；双北封关民调先往蓝营修正约 3–4 点；中时、TVBS 给较高权重；薄盘（例如成交量只有约 1.2 万美元的“沈 ≥4”盘）的价格不当作“市场共识”。</div></div></section>';
   return h;}
+/* ---- 模块③ 增补：四大锚点 / AI 回本 / 国内厂商名片 / 电力约束（4.21）---- */
+function anV(id,f,def){var o=(S.overlay.anch||{})[id];return o&&o[f]!=null&&o[f]!==''?o[f]:def;}
+var ANCH=[
+ {id:'tender',n:'① 运营商 AI 集采',fq:'事件驱动（招标、中标公示）· 每周检查',diff:'容易',
+  what:'中国移动、电信、联通集中采购 AI 服务器和“超节点”，招标公告和中标结果都公开，写明金额、卡数、中标厂商和技术路线（CUDA 类还是昇腾 CANN）。',
+  why:'这是运营商用真金白银下单，金额和份额写在公开公示里，造假的代价很高。',
+  good:'国产（CANN）份额上升、单批卡数变大、单卡价格下降 = 国产算力被大规模接受；交付延期或改标 = 供给跟不上。',
+  v:'中国移动第二批超节点集采 52,160 卡（2026-11 启动，按第一批单价推算约 300 亿元）',d:'2026-11-21',
+  rows:[['2025-08','中国移动推理服务器','类 CUDA 4 个标包约 17 亿元 vs CANN 2 个标包约 34 亿元（CANN 约占 2/3）'],['2026-03','中国移动超节点 6,208 卡','明确指定华为 CANN 生态，三大运营商首次集团级超节点集采'],['2026-06','中国电信高性能服务器 4 万台 · 约 115 亿元','标包 1 第一候选华鲲振宇 81.49 亿元（候选均为昇腾整机伙伴）；标包 2 第一候选中兴 32.87 亿元'],['2026-10','中国移动超节点一批 20,480 卡','五家中标，报价 115.99–117.02 亿元，平均单卡约 57 万元，交货期 30 天'],['2026-11','中国移动超节点二批 52,160 卡','计划选 6–7 家，金额未公布；中标公示是下一个观察点']],
+  gap:'实际交付很少公开，只能从中标厂商（如大华股份、华鲲振宇）的公告和财报侧面看。'},
+ {id:'capex',n:'② 大厂 CapEx 与大基金三期',fq:'CapEx 按季度（财报）· 大基金不定期（工商变更、被投公司公告）',diff:'CapEx 容易 / 大基金难',
+  what:'资本开支是公司真正花出去买 GPU、建机房的钱；大基金三期是国家级半导体产业基金，看它投向哪个环节。',
+  why:'CapEx 写在经审计的现金流量表里；大基金的出资要做工商登记，被投的上市公司必须公告。',
+  good:'CapEx 持续上升且 AI 收入同步加速 = 健康扩张；CapEx 上升但自由现金流长期为负、靠外部融资 = 压力在累积（见下方“AI 回本追踪”）。',
+  v:'腾讯 Q3 资本开支 814 亿元（+527%）· 阿里 9 月季度 505 亿元 · 百度 Q3 73 亿元',d:'2026-11-19',
+  rows:[['2026-Q3','腾讯','资本开支 814.33 亿元，同比 +527%；前三季度 1,661.53 亿元'],['2026-09 季','阿里','资本开支 504.77 亿元（6 月季度 676.78 亿元）；三年 3,800 亿元计划截至 6 月底已投约 1,900 亿元'],['2026-Q3','百度','资本开支约 73 亿元，是经营现金流的约 2.8 倍'],['2025-09 起','大基金三期 · 已知投向','拓荆键科（≤4.5 亿元，键合设备）、安捷利美维（载板）、天遂芯愿（3 亿元）、沈阳正芯（富创精密关联，零部件）、南通晶体与长飞石英（材料）'],['2026-10','大基金三期 · 士兰集华','经华芯鼎新增资 9 亿元，用于厦门 12 英寸高端模拟产线，分三期实缴']],
+  gap:'大基金三期没有定期披露，只能看到一部分，而且只能从工商变更和被投公司公告拼出来。'},
+ {id:'equip',n:'③ 设备商合同负债与存货',fq:'季度（A 股季报）',diff:'容易',
+  what:'客户订设备时先付预付款，记在“合同负债”；已发出但客户还没验收的机台记在“存货”（发出商品）。',
+  why:'这是晶圆厂真金白银的预付款和已经发出的机器，通常比收入早 2–4 个季度反映景气。',
+  good:'三把尺子要一起看：合同负债看“存量订单厚度”，存货看“在途交付”，新签订单看“增量”。三者同向上 = 真景气；合同负债下降但存货和新签订单上升 = 订单在加速转成收入，不是变差。',
+  v:'北方华创合同负债 53.01 亿元（较年初 +23.5%）· 存货 338.99 亿元（+18.4%）',d:'2026-10-29',
+  rows:[['北方华创','合同负债 53.01 亿元（同比 +12.7%，较年初 +23.5%）；存货 338.99 亿元','Q3 营收只增 1.3%，公司称个别物料供应紧张拖慢交付——是供给问题，不是需求问题'],['中微公司','合同负债 22.64 亿元（较年初 −25.6%）；存货 71.70 → 90.84 亿元','公司称 2026 年新签订单创历史新高，合同负债下降是交付和验收加快'],['拓荆科技','合同负债 45.18 亿元（较年初 −6.9%）','要和存货、新签订单一起看']],
+  gap:'只有季度数据；新签订单多数靠公司在投资者交流里口头披露，不是标准化数字。'},
+ {id:'teardown',n:'④ 物理拆解（TechInsights / SemiAnalysis）',fq:'事件驱动（新芯片、新手机上市后）· 半年到一年一次大结论',diff:'难（完整报告付费）',
+  what:'把芯片切开量尺寸，看真实的制程节点、晶体管密度、内存（HBM）来自谁。',
+  why:'物理测量不会说谎，厂商宣传什么节点都没用，切开就知道。',
+  good:'国产先进节点密度提升、出现国产 HBM、良率改善的迹象 = 差距缩小；仍依赖外国晶圆或库存 HBM = 卡脖子还在。',
+  v:'麒麟 9030 确认为中芯 N+3（DUV），但不适合大型数据中心 AI 芯片',d:'2026-06',
+  rows:[['2026-03','TechInsights','确认麒麟 9030 用中芯 N+3、靠 DUV 制造；结论：能做手机芯片，但限制使其不适合大型数据中心 AI 芯片'],['2026-06','SemiAnalysis 新拆解实验室 STEEL','首个对象就是麒麟 9030：没有 EUV 也做出了比台积电 N6 更高的密度'],['2026','Epoch AI（非拆解，供给模型）','HBM 是华为产量的约束；若只用国产 HBM，到 2028 年华为算力产出约为英伟达的 1%']],
+  gap:'适合当“事件日志”，不适合当定期指标；我只能看到公开摘要。'}
+];
+var AIPAY=[
+ {k:'ali',n:'阿里',q:'2026-09 季',ai:'AI 云与算力收入 609.73 亿元（+53%）',seg:'云分部经调整 EBITA 88.38 亿元，利润率 14.5% ✓',capex:'504.77 亿元',ocf:'—',fcf:'−344.72 亿元',fin:'2026-08 配售新股净筹约 797 亿港元（回港上市后首次）',cover:'是（分部层面已扣折旧仍盈利）',cash:'否',
+  note:'阿里云的利润已经扣除了机器折旧，所以“AI 收入覆盖折旧”在云分部层面已经成立；但集团还在大规模买新机器，加上 AI 应用（千问）亏损 105 亿元，所以现金流仍为负。管理层称算力投入约三年回本。'},
+ {k:'tc',n:'腾讯',q:'2026-Q3',ai:'不单独披露 AI 收入',seg:'剔除新 AI 产品后经营利润 833 亿元，含 AI 后 681 亿元 → AI 产品单季拖累约 152 亿元 ✗',capex:'814.33 亿元（付款 651 亿元）',ocf:'26 亿元',fcf:'−691 亿元（剔除算力预付款后为 +169 亿元）',fin:'2026-06 发 24.5 亿美元债 + 150 亿元点心债；10 月再发 260 亿元点心债',cover:'否（AI 产品仍在拉低利润）',cash:'否（连续两季为负）',
+  note:'腾讯的主业仍然很赚钱（剔除 AI 后利润 +8%），负现金流主要来自一次性的大额算力预付款。管理层说现金资本开支已在峰值附近，2028 年财务趋势会明显改善。'},
+ {k:'bd',n:'百度',q:'2026-Q3',ai:'AI 云基础设施收入 82 亿元（+94%）',seg:'不单独披露分部利润；集团经调整 EBITDA 同比 −49%',capex:'约 73 亿元',ocf:'约 28 亿元',fcf:'约 −46 亿元',fin:'—',cover:'未知（未披露）',cash:'否',
+  note:'三家里最紧张：广告收入 −22%（119 亿元），AI 云增长还补不上广告流失的利润。注意口径：不同来源算出的经营现金流从 13 亿到 28 亿元不等（是否含爱奇艺），所以终端固定用公司新闻稿口径。'}
+];
+var CNCO=[
+ {k:'smic',n:'中芯国际',t:'代工',what:'中国最大的晶圆代工厂，替别人生产芯片（包括华为麒麟、昇腾）。',rank:'全球代工营收前三的级别；Q3 收入 31.9 亿美元（+33.9%），中国客户约占 91%',stuck:'没有 EUV 光刻机，先进节点靠 DUV 多重曝光：能做，但成本高、产能有限（目前到 N+3）',watch:'产能利用率（Q3 约 97%）、毛利率（29.9%）、资本开支',fq:'季度财报（下次约 2027-02）'},
+ {k:'hh',n:'华虹',t:'代工',what:'特色工艺代工：功率器件、MCU、电源管理、闪存，和 AI 服务器配套芯片相关。',rank:'Q3 收入 9.871 亿美元（并入华力微后，+19.9%），创新高',stuck:'成熟制程，靠量价；先进逻辑不是它的战场',watch:'季度收入指引（Q4 指引 10.8–10.9 亿美元）、毛利率（Q3 24.6%）',fq:'季度财报'},
+ {k:'cxmt',n:'长鑫科技',t:'存储 DRAM',what:'中国最大的 DRAM（内存）厂，2026 年 7 月科创板上市（688825）。',rank:'按产能、出货、销售额为全球第四的 DRAM 厂；Q3 收入 1,187 亿元、毛利率 89.5%',stuck:'HBM（AI 卡用的高带宽内存）：仍在 HBM3 阶段，头部厂已到 HBM4；当前暴利主要来自存储涨价周期，不全是技术突破',watch:'HBM 出货与良率、毛利率（涨价周期何时结束）',fq:'季度财报'},
+ {k:'ymtc',n:'长江存储',t:'存储 NAND',what:'中国最大的 NAND（闪存）厂，自研 Xtacking 架构。',rank:'2026Q2 全球 NAND 位元出货份额 14%，排第三（Counterpoint）；按营收排第五',stuck:'设备受管制；企业级 SSD 占比还在提升（营收份额落后于出货份额）',watch:'出货与营收份额差距、IPO 进度（2026-08 已辅导验收）',fq:'第三方季度数据；上市后改看财报'},
+ {k:'ascend',n:'华为昇腾',t:'AI 算力芯片',what:'华为的 AI 加速卡（910C、950 系列）和 CANN 软件生态。',rank:'国产 AI 卡的绝对主力；据报道 2026 年 AI 芯片收入约 120 亿美元',stuck:'HBM 供给和单卡性能；先进制程依赖中芯',watch:'运营商集采里 CANN 的份额、950 系列出货、超节点交付',fq:'华为未上市：年报 / 半年报（只有集团数字）+ 集采事件'},
+ {k:'cam',n:'寒武纪',t:'AI 算力芯片',what:'国产 AI 推理芯片设计公司（思元系列）。',rank:'前三季度收入 95.26 亿元（+106.8%），净利 37.15 亿元',stuck:'客户集中、依赖代工产能',watch:'全年收入能否达到股权激励目标 135 亿元（Q4 需约 39.7 亿元）',fq:'季度财报'},
+ {k:'hygon',n:'海光信息',t:'CPU / DCU',what:'国产 x86 服务器 CPU 和 DCU 加速卡。',rank:'前三季度收入 149.55 亿元（+57.6%），净利 28.47 亿元',stuck:'x86 授权来源和制程',watch:'季度收入增速、DCU 占比',fq:'季度财报'},
+ {k:'naura',n:'北方华创',t:'半导体设备',what:'平台型设备商：刻蚀、薄膜沉积、热处理、清洗、离子注入等。',rank:'据报道 2025 年营收约 51 亿美元，全球设备商第七，唯一进前十的中国企业',stuck:'个别物料供应紧张拖慢交付；毛利率因新品验证而下降',watch:'合同负债（53.01 亿元）与存货（338.99 亿元）',fq:'季度财报'},
+ {k:'amec',n:'中微公司',t:'半导体设备',what:'刻蚀设备为主，扩展到薄膜、CMP、量检测。',rank:'前三季度收入 103.26 亿元（+28.1%）；超过 9,300 个反应台量产',stuck:'利润里有大量投资收益（约 19.4 亿元），要看扣非（16.23 亿元）',watch:'新签订单表述、存货（90.84 亿元）',fq:'季度财报'},
+ {k:'piotech',n:'拓荆科技',t:'半导体设备',what:'薄膜沉积设备（PECVD、ALD）和三维集成键合设备。',rank:'国内薄膜沉积龙头；大基金三期入股其子公司拓荆键科',stuck:'利润受公允价值变动影响大',watch:'合同负债（45.18 亿元）',fq:'季度财报'}
+];
+var PWR={cn:{t:'中国：电不缺，缺的是“电在西部、算力在东部”',rows:[['互联网数据服务用电量（能源局月度）','2026 年 9 月 98 亿千瓦时，同比 +35.4%；1–9 月 793 亿千瓦时，+41.6%','月度（约每月 20 日）'],['全国发电装机','41.3 亿千瓦，同比 +11.2%；最大负荷 15.57 亿千瓦创新高','季度'],['运营商算力园区','中国移动今年开工 3 个吉瓦级园区，预计交付 1.5 GW','事件']],good:'数据服务用电保持 30% 以上增长 = 算力真的在上线；东西部输电和“东数西算”节点利用率是下一层约束。'},
+ us:{t:'美国：瓶颈在并网排队和电网老旧',rows:[['并网排队（LBNL Queued Up）','2025 年底约 2,060 GW 的发电和储能在排队（发电 1,312 GW + 储能约 749 GW）','年度（约每年中）'],['排队时间','2025 年建成项目从申请到投运的中位时间超过 5 年','年度'],['PJM 负荷预测','2024–2030 年峰值负荷增加 32 GW，其中约 30 GW 来自数据中心','年度']],good:'排队时间缩短、新签并网协议增加（CAISO、ERCOT 2025 年各超过 30 GW）= 约束在缓解；燃气项目激增说明数据中心在找“最快能接上的电”。'},
+ read:'中美口径不同（中国是用电量，美国是排队容量），不能直接比总数。比的是：各自的约束是什么，在变好还是变坏。'};
+function anchCardsHTML(){return '<h3 style="margin-top:12px">四大“不撒谎”验证锚点 <span class="dim" style="font-size:11px;font-weight:400">点卡片看“是什么 / 为什么不撒谎 / 往哪边变是好消息 / 历史数据”</span></h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px">'+ANCH.map(function(a){return '<div class="box" data-anch="'+a.id+'" style="cursor:pointer;margin:0"><h4 style="margin:0 0 4px">'+a.n+' ⤢</h4><div style="font-size:12.5px">'+esc(anV(a.id,'v',a.v))+'</div><div class="dim" style="font-size:11px;margin-top:4px">上次：'+esc(anV(a.id,'d',a.d))+' · '+esc(a.fq)+' · 难度：'+a.diff+'</div></div>';}).join('')+'</div>';}
+function openAnch(id){var a=ANCH.filter(function(x){return x.id===id;})[0];if(!a)return;var o=(S.overlay.anch||{})[id];
+  var tbl='<table class="t" style="font-size:12px">'+a.rows.map(function(r){return '<tr>'+r.map(function(c,i){return '<td'+(i===0?' class="mono" style="white-space:nowrap"':'')+'>'+esc(c)+'</td>';}).join('')+'</tr>';}).join('')+'</table>';
+  if(o&&o.n)tbl='<div class="note amber" style="margin-bottom:8px">最新（'+esc(o.d||'')+'）：'+esc(o.v||'')+'——'+esc(o.n)+'</div>'+tbl;
+  openDeep({kick:'不撒谎锚点',title:a.n,accent:'amber',labels:['是什么','为什么不撒谎','往哪边变是好消息','历史数据 · 更新频率'],parts:[esc(a.what),esc(a.why),esc(a.good),tbl+'<p class="dim" style="font-size:12px;margin-top:8px">更新频率：'+esc(a.fq)+'。追踪难点：'+esc(a.gap)+'</p>']});}
+function aiPayHTML(){
+  var h='<section class="panel"><div class="panel-head"><h2 class="steel">AI 回本追踪 · 谁的 AI 收入先覆盖折旧</h2><span class="sub">每季度更新（财报后）· 点“折旧逻辑”看 5 分钟讲解</span><div class="right"><button class="ghost" id="aiDep">折旧逻辑 ⤢</button></div></div>';
+  h+='<div class="note" style="margin-bottom:8px">两把尺子要分开看：<b>① 利润尺子</b>——AI 业务扣掉机器折旧以后赚不赚钱；<b>② 现金尺子</b>——自由现金流（经营现金流 − 资本开支）是不是正的。快速扩张期常见“①已过、②未过”，因为新买机器的钱一次付清，折旧却分 5–6 年摊。</div>';
+  h+='<table class="t" style="font-size:12px"><tr><th>公司</th><th>季度</th><th>AI / 云收入</th><th>① 利润尺子</th><th>资本开支</th><th>自由现金流</th><th>外部融资</th></tr>'+AIPAY.map(function(c){return '<tr><td><a href="#" data-aipay="'+c.k+'"><b>'+c.n+'</b> ⤢</a></td><td class="mono">'+esc(anV('pay-'+c.k,'q',c.q))+'</td><td>'+esc(anV('pay-'+c.k,'ai',c.ai))+'</td><td>'+esc(anV('pay-'+c.k,'seg',c.seg))+'</td><td class="mono">'+esc(anV('pay-'+c.k,'capex',c.capex))+'</td><td class="mono" style="color:#e05a5a">'+esc(anV('pay-'+c.k,'fcf',c.fcf))+'</td><td class="dim">'+esc(c.fin)+'</td></tr>';}).join('')+'</table>';
+  h+='<div class="note" style="margin-top:8px">对照美国：微软、谷歌、亚马逊、Meta 的主业利润高，经营现金流基本能覆盖资本开支；中国大厂利润底盘小，2026 年开始用<b>配股（阿里）、发债（腾讯）、银团贷款（字节约 296 亿美元）</b>补充弹药。这更像“趁融资窗口提前锁定资金”（也为了境外美元需求），不是“没钱续命”——例如阿里 2025 年 9 月底现金及流动投资约 5,739 亿元。</div></section>';
+  return h;}
+function openAiPay(k){var c=AIPAY.filter(function(x){return x.k===k;})[0];if(!c)return;
+  openDeep({kick:'AI 回本追踪',title:c.n+'（'+c.q+'）',accent:'steel',labels:['数字','① 利润尺子过了吗','② 现金尺子过了吗','怎么读'],parts:['<table class="t" style="font-size:12px"><tr><td>AI / 云收入</td><td>'+esc(c.ai)+'</td></tr><tr><td>资本开支</td><td>'+esc(c.capex)+'</td></tr><tr><td>经营现金流</td><td>'+esc(c.ocf)+'</td></tr><tr><td>自由现金流</td><td>'+esc(c.fcf)+'</td></tr><tr><td>外部融资</td><td>'+esc(c.fin)+'</td></tr></table>',esc(c.cover)+'<br><span class="dim">'+esc(c.seg)+'</span>',esc(c.cash),esc(c.note)]});}
+function openDep(){openDrawer({kick:'AI 回本 · 概念',title:'折旧逻辑：为什么“花得多”不等于“亏得多”',accent:'steel',html:'<p><b>1. 买机器的钱怎么记账。</b>大厂花 100 亿元买 GPU、建机房，现金当季就付出去了（现金流量表上是资本开支），但利润表不会一次扣 100 亿元，而是按使用年限分摊，比如 5 年每年扣 20 亿元，这就是<b>折旧</b>。</p><p><b>2. 所以有两个问题。</b>利润问题：AI 每年带来的收入，扣掉每年的折旧和电费、人工，还赚不赚钱？现金问题：今年付出去的买机器钱，经营现金流补不补得上？</p><p><b>3. 扩张期两个答案常常不一样。</b>如果每年都在买比去年更多的机器，资本开支会一直大于折旧，现金流就会是负的，即使每台机器本身都赚钱。阿里云现在就是这样：分部利润（已扣折旧）是正的，集团自由现金流是负的。</p><p><b>4. 怎么判断“回本”。</b>摩根大通给阿里的算法：每投 100 元，成熟期资本回报率约 20%，设备按 5 年直线折旧，大约 2.95 年回本。阿里 CEO 说约三年，可能缩短到两年。真正要看的三个数：AI 收入增速、AI 业务的利润率、自由现金流什么时候转正。</p><p><b>5. 风险在哪里。</b>如果 AI 收入增长慢于新机器的折旧增长，利润率就会被压下去；如果芯片价格明年大跌（腾讯管理层预期 2028 年设备价格会大幅下降），今天高价买的机器折旧更重、竞争力更弱。</p><p class="dim">我的估算方法：公司不会单独披露 AI 设备折旧，可以用过去几个季度的资本开支按 5–6 年分摊来估。这只是近似值。</p>'});}
+function cnCoHTML(){return '<section class="panel"><div class="panel-head"><h2>国内半导体厂商名片</h2><span class="sub">每家五行：做什么 / 排第几 / 卡在哪 / 看哪个数字 / 多久更新 · 点卡片展开</span></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px">'+CNCO.map(function(c){return '<div class="box" data-cnco="'+c.k+'" style="cursor:pointer;margin:0"><div class="dim" style="font-size:11px">'+esc(c.t)+'</div><h4 style="margin:2px 0 4px">'+esc(c.n)+' ⤢</h4><div style="font-size:12px">'+esc(anV('co-'+c.k,'rank',c.rank))+'</div></div>';}).join('')+'</div><div class="note" style="margin-top:8px">读法：代工（中芯、华虹）看产能利用率；存储（长鑫、长江）看份额和 HBM；算力芯片（昇腾、寒武纪、海光）看收入增速和集采份额；设备（北方华创、中微、拓荆）看合同负债和存货。存储这一轮的暴利主要来自全球涨价周期，不要直接当作技术追平。</div></section>';}
+function openCnCo(k){var c=CNCO.filter(function(x){return x.k===k;})[0];if(!c)return;var o=(S.overlay.anch||{})['co-'+k];
+  openDeep({kick:'厂商名片 · '+c.t,title:c.n,accent:'steel',labels:['做什么','全球排第几 / 最新数字','卡在哪里','看哪个数字 · 多久更新'],parts:[esc(c.what),esc(anV('co-'+k,'rank',c.rank))+(o&&o.n?'<div class="note amber" style="margin-top:6px">'+esc(o.d||'')+'：'+esc(o.n)+'</div>':''),esc(c.stuck),esc(c.watch)+'<br><span class="dim">'+esc(c.fq)+'</span>']});}
+function pwrHTML(){function side(s){return '<div class="box" style="margin:0"><h4 style="margin:0 0 6px">'+esc(s.t)+'</h4><table class="t" style="font-size:12px"><tr><th>指标</th><th>最新</th><th>频率</th></tr>'+s.rows.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+esc(r[0].indexOf('互联网数据服务')===0?anV('pwr-cn','v',r[1]):r[1])+'</td><td class="dim">'+esc(r[2])+'</td></tr>';}).join('')+'</table><div class="dim" style="font-size:11.5px;margin-top:6px">往哪边变是好消息：'+esc(s.good)+'</div></div>';}
+  return '<section class="panel"><div class="panel-head"><h2>电力与基建 · 比约束，不比总数</h2><span class="sub">中国按月（能源局）· 美国按年（LBNL 并网排队）</span></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px">'+side(PWR.cn)+side(PWR.us)+'</div><div class="note" style="margin-top:8px">'+esc(PWR.read)+'</div></section>';}
+function aiExtraHTML(){return '<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:0">'+aiPayHTML()+cnCoHTML()+pwrHTML()+'</div>';}
+function bindAiExtra(m){
+  $$('[data-anch]',m).forEach(function(el){el.onclick=function(){openAnch(el.getAttribute('data-anch'));};});
+  $$('[data-aipay]',m).forEach(function(el){el.onclick=function(e){e.preventDefault();openAiPay(el.getAttribute('data-aipay'));};});
+  $$('[data-cnco]',m).forEach(function(el){el.onclick=function(){openCnCo(el.getAttribute('data-cnco'));};});
+  var d=$('#aiDep',m);if(d)d.onclick=openDep;}
 /* =========================================================
    10. 路由 / 渲染 / 事件
    ========================================================= */
@@ -3390,7 +3483,7 @@ function renderMain(){
     $('#wReset').onclick=function(){S.weights=Object.assign({},DEFAULT_W);save();$$('input[data-w]',m).forEach(function(i){i.value=S.weights[i.getAttribute('data-w')];});renderRadar();renderKPI();toast('已恢复默认权重 25/25/15/15/10/10');};
     post(m);renderFeed();renderDiff();renderRadar();
   }else if(k==='m2'){m.innerHTML=renderM2()+dcMapHTML()+cnTeamHTML();bindWires(m);bindM2(m);bindCnTeam(m);bindDcMap(m);post(m);}
-  else if(k==='m3'){m.innerHTML=renderM3()+nukeHTML()+aisHTML()+econHTML();var af=$('#aisFear',m);if(af)af.onclick=openFear;bindWires(m);bindM3(m);bindScore(m);bindEcon(m);var nb=$('#nukeOpen',m);if(nb)nb.onclick=openNuke;post(m);}
+  else if(k==='m3'){m.innerHTML=renderM3()+nukeHTML()+aisHTML()+econHTML();var af=$('#aisFear',m);if(af)af.onclick=openFear;bindWires(m);bindM3(m);bindScore(m);bindAiExtra(m);bindEcon(m);var nb=$('#nukeOpen',m);if(nb)nb.onclick=openNuke;post(m);}
   else if(k==='m4'){m.innerHTML=calHTML()+nightHTML()+simHTML()+twHTML()+electionHTML()+twmHTML()+twplHTML()+twMidHTML()+twpHTML()+twsHTML()+twhHTML()+twjpPeopleHTML()+kcardsHTML()+renderM4();bindM4(m);bindNight(m);bindSim(m);bindTW(m);bindElection(m);bindTwm(m);bindTwpl(m);bindTwMid(m);bindTwp(m);bindTws(m);bindTwh(m);bindTWJP(m);$$('[data-k]',m).forEach(function(el){el.onclick=function(){openKCard(el.getAttribute('data-k'));};});post(m);}
   else if(k==='m5'){m.innerHTML=renderM5();bindM5(m);bindSummit(m);post(m);}
   else if(k==='m6'){m.innerHTML=renderM6();bindM6(m);post(m);renderM6List();}
