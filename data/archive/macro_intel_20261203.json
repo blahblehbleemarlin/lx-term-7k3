@@ -1,0 +1,67 @@
+{
+ "generatedAt": "2026-12-03T12:45:00Z",
+ "meta": {
+  "syncDate": "2026-12-03",
+  "note": "检索 2026-12-02 至 2026-12-03 12:40 UTC；黄仁勋参院银行委公开听证定于美东 12-03 10:00（UTC 15:00），本次同步时尚未举行，留待明日；ccporg.org 与 bis.gov FAQ 原文抓取未获权限，未能核实；体温计、央行窗口内无新数据或新动作"
+ },
+ "items": [
+  {
+   "id": "20261202-semi-dojmegaspeed",
+   "date": "2026-12-02",
+   "line": "semi",
+   "title": "【暗线】司法部加紧推进 Megaspeed 走私案，可能数周内起诉相关人员",
+   "explainer": "据 CNN 援引匿名知情人士，检方正加紧推动对新加坡 Megaspeed 相关人员的起诉，指其把英伟达芯片转给“与中国国家有关联的公司”，其一名前高管被怀疑与中国情报部门有联系；报道未提国家安全部，目前也没有新的起诉书。司法部长布兰奇公开表示黄仁勋本人没有刑事责任。若起诉书落地并写明国家背景，将是“暗线获取”首次进入司法文件。",
+   "noiseLevel": "L3",
+   "actor": "司法部",
+   "move": "policy",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.yahoo.com/news/us/articles/justice-department-intensifies-criminal-probe-181321671.html"
+  },
+  {
+   "id": "20261202-ai-budgetshift",
+   "date": "2026-12-02",
+   "line": "ai",
+   "title": "据路透：腾讯、阿里、字节考虑把 2027 年英伟达预算转向国产芯片",
+   "explainer": "路透援引四名匿名知情人士称，美方 11 月收紧海外数据中心远程算力规则后，腾讯考虑把原计划至少 300 亿元的英伟达采购预算最多一半转给华为、寒武纪、燧原等，阿里 20 吉瓦数据中心目标可能下调；各公司未回应，未经证实。另据转述，BIS 12 月 1 日发布的指引要求已在提供此类服务的运营方在 2027-02-17 前取得授权（BIS 原文本次未能打开核实）。短期是中国大厂算力缺口扩大，长期是国产卡和 CANN 生态被动加速。",
+   "noiseLevel": "L3",
+   "direction": "widen",
+   "tags": [],
+   "source": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+  },
+  {
+   "id": "20261201-semi-mofcomadvisory",
+   "date": "2026-12-01",
+   "line": "semi",
+   "title": "商务部驳斥美国务院、国土安全部、贸易代表办公室联合发布的“中国商业风险提示”",
+   "explainer": "美东时间 11 月 30 日，美国三部门就中国今年出台的部分法律法规发布商业风险提示，提醒企业在华经营风险。商务部发言人 12 月 1 日称这是对中国营商环境的“污蔑抹黑”，依法合规企业“完全不用担心”，并敦促美方停止单边限制措施。这是迈阿密 G20 前的口水战，暂无实际反制动作。",
+   "noiseLevel": "L2",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.thepaper.cn/newsDetail_forward_34602798"
+  },
+  {
+   "id": "20261202-tw-kmtchair",
+   "date": "2026-12-02",
+   "line": "tw",
+   "title": "郑丽文为地方选举失利道歉，表示将带领国民党走到 2028",
+   "explainer": "据中央社，国民党主席郑丽文 12 月 2 日为选举受挫道歉，但表态继续领导政党迎战 2028；同日国民党与民众党在嘉义市补选启动合作。她不辞职意味着蓝营的两岸路线短期不变，国共沟通渠道照常。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://focustaiwan.tw/society/202612020001"
+  }
+ ],
+ "formulations": [],
+ "statements": [],
+ "thermoUpdates": [],
+ "pbocUpdates": [],
+ "pbocEvents": [],
+ "tickerUpdates": [],
+ "memberUpdates": []
+}
