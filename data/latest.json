@@ -443,6 +443,98 @@
     "tw"
    ],
    "source": "https://focustaiwan.tw/society/202612020001"
+  },
+  {
+   "id": "20261203-semi-huangsenate",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "黄仁勋参院银行委公开听证：承认含英伟达芯片的系统曾被走私入华，但否认明知",
+   "explainer": "黄仁勋作为唯一证人出席“出口管制监督”听证逾三小时，承认供应链下游存在“泄漏”、含英伟达芯片的系统曾被转运到中国，但坚称公司未明知向转运方销售；他承认 Megaspeed 早在 2025 年 6 月就被法务总长列入“禁止发货”名单，并承诺向委员会提交新加坡、马来西亚等东南亚销售与出货明细。沃伦称其此前“无转运”说法不实、若有犯罪应被起诉，并提出委员会可表决公开出口许可证；“Megaspeed 购入逾 46 亿美元芯片”系沃伦的说法，与此前路透所称内部记录 133 亿美元交易口径不同，均未经官方文件证实。部分媒体标题写“承认走私”，正文则是“否认知情、归咎下游”，两者有出入。",
+   "noiseLevel": "L4",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+  },
+  {
+   "id": "20261203-semi-spylink",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "【暗线】听证追问一名据报道与中国情报有关的前 Megaspeed 高管",
+   "explainer": "议员追问黄仁勋与一名据报道与中国情报机构有关联的前 Megaspeed 高管的往来（该人曾求职英伟达对华政府关系岗位，未获聘），肯尼迪参议员问黄是否是中国情报机构的“首要目标”。黄称不认为对方是情报人员、未向其透露敏感信息、也从未获美国政府就此人做简报。情报关联目前只是媒体报道，未见司法部起诉书或实体清单提及国家安全部，未经证实。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
+  },
+  {
+   "id": "20261203-semi-nvfleet",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "英伟达在听证中亮出合规新措施：董事会国安委员会 + 芯片定位核验技术",
+   "explainer": "黄仁勋开场陈述称已设新的合规岗位、董事会层面的国家安全与出口管制委员会，并推出“Fleet Intelligence”技术核验芯片身份与位置、组建全球情报团队盯防转运。这与国会正推动的《芯片安全法》（要求出口芯片具备位置核验）方向一致，英伟达等于先行自我加码以缓和立法压力；但法务总长与黄仁勋对“谁负责合规”说法不一，被众院议员批评“没人真正负责”。",
+   "noiseLevel": "L3",
+   "actor": "英伟达",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
+  },
+  {
+   "id": "20261203-semi-lutnicksubpoena",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "参院银行委酝酿对卢特尼克发传票；据 CBS 报道其可能曾干预走私调查，未经证实",
+   "explainer": "听证中蒂利斯参议员多次要求就传唤商务部长卢特尼克的传票进行表决，主席斯科特则表示卢特尼克可能拖到下届国会；卢特尼克的听证此前已排期。据 CBS 报道，卢特尼克可能曾阻挠对英伟达芯片走私的调查，此为单一媒体报道、未经证实。若 1 月民主党掌控两院，对商务部出口管制执行的监督会更强。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
+  },
+  {
+   "id": "20261203-semi-mfahuang",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "外交部回应“黄仁勋承认芯片运到中国”：立场一贯",
+   "explainer": "外交部发言人毛宁在例行记者会上被问及黄仁勋承认部分芯片被运到中国时说“具体情况我不了解”，并称中方对美国对华芯片出口管制的立场是一贯的。北京回避走私细节、维持反对管制的既有口径，没有新的反制动作。",
+   "noiseLevel": "L2",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261203_12072584.shtml"
+  },
+  {
+   "id": "20261204-ai-ifpcompute",
+   "date": "2026-12-04",
+   "line": "ai",
+   "title": "智库估算：中国约 23% AI 算力来自海外，东南亚通道收紧后 2027 新增算力或减半",
+   "explainer": "据 ABC 引述美国智库进步研究所（IFP）估算，中国到 2026 年底自产算力约相当于 170 万张 H100，2027 年再增约 130 万张，而美国 2027 年新增量是其 50 倍以上；中国约 23% 的 AI 算力来自海外租用，其中约 75% 在东南亚。IFP 认为美国商务部对东南亚等地的新许可要求可能让中国 2027 年新增算力减半。数字为智库估算，非官方数据。",
+   "noiseLevel": "L3",
+   "direction": "widen",
+   "tags": [],
+   "source": "https://www.abc.net.au/news/2026-12-04/china-ai-nvidia-compute-power-us-chip-export-controls/107457862"
+  },
+  {
+   "id": "20261203-ai-deepseekulanqab",
+   "date": "2026-12-03",
+   "line": "ai",
+   "title": "据微博单一信源：DeepSeek 拟在乌兰察布建吉瓦级算力中心、用逾 16 万张昇腾卡",
+   "explainer": "Wccftech 援引一条微博称，DeepSeek 正在内蒙古乌兰察布规划吉瓦级数据中心，计划部署 16 万张以上华为昇腾加速卡，投产或拖到 2027–2028 年。信源只是一条未署名的社交媒体帖子，DeepSeek 与华为均未证实；若属实，说明头部模型公司在把训练与推理整体迁到国产算力上，与本周 DeepSeek 开源昇腾推理代码相呼应。",
+   "noiseLevel": "L2",
+   "direction": "narrow",
+   "tags": [],
+   "source": "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/"
   }
  ],
  "twNews": [
@@ -868,8 +960,8 @@
   }
  ],
  "meta": {
-  "syncDate": "2026-12-03",
-  "note": "检索 2026-12-02 至 2026-12-03 12:40 UTC；黄仁勋参院银行委公开听证定于美东 12-03 10:00（UTC 15:00），本次同步时尚未举行，留待明日；ccporg.org 与 bis.gov FAQ 原文抓取未获权限，未能核实；体温计、央行窗口内无新数据或新动作"
+  "syncDate": "2026-12-04",
+  "note": "检索 2026-12-03 至 2026-12-04（UTC）；补记 12-03 黄仁勋参院银行委公开听证；ccporg.org 抓取未获权限，人事补漏跳过；CNBC 直播页与 Digitimes 无法访问，改用参院银行委少数党官网、Engadget、KOMO 交叉核对；体温计、央行工具箱窗口内无新数据或新动作；台海、峰会线无 L2 以上新动态"
  },
  "memberUpdates": [
   {
@@ -941,7 +1033,7 @@
  ],
  "thermoUpdates": [],
  "tickerUpdates": [],
- "generatedAt": "2026-12-03T12:45:00Z",
+ "generatedAt": "2026-12-04T12:25:17Z",
  "pbocUpdates": [
   {
    "id": "omo",
