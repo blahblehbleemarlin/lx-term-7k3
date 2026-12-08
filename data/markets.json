@@ -1,22 +1,22 @@
 {
- "ts": "2026-12-08T12:25:43Z",
+ "ts": "2026-12-08T13:45:28Z",
  "pm": {
   "party": {
    "top": [
     {
      "n": "国民党",
-     "p": 92.5
+     "p": 92.8
     },
     {
      "n": "民进党",
-     "p": 7.4
+     "p": 6.2
     },
     {
      "n": "民众党",
      "p": 0.1
     }
    ],
-   "vol": "1680.8K",
+   "vol": "1680.9K",
    "url": "https://polymarket.com/event/2026-taiwanese-local-elections-party-winner"
   },
   "tpe": {
