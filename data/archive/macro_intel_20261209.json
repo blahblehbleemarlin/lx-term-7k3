@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-09T12:30:00Z",
+  "meta": {"syncDate": "2026-12-09", "note": "周三，检索 2026-12-08 至 2026-12-09（24 小时），接续同日 02:49Z 的同步只补增量。ccporg.org、外交部 12-07 记者会、CNN/CBC/华盛顿邮报/韩联社页面本次抓取未获权限或失败，跳过；台海线仅例行架次未单列；11 月金融数据、70 城房价、社零等尚未发布；美联储 12 月议息结果未出；未见新的常委讲话原文与新文件提法"},
+  "items": [
+    {"id":"20261208-semi-megaspeedindict","date":"2026-12-08","line":"semi","title":"【暗线】司法部公开追加起诉书：一名中国电子公司 CEO 被控代 Megaspeed 把英伟达 AI 服务器转运入华","explainer":"这是 3 月那起约 25 亿美元超微服务器转运案的新版起诉书，新增被告是一家中国电子公司的 CEO，据称人在中国、未被羁押；法庭文件称其公司与 Megaspeed 及中国军方有关联，起诉书称 Megaspeed 名为云服务、实为转运渠道。目前报道只提到“中国军方”关联，未提到国家安全部；起诉书也未点名或指控那位被报道有情报背景的前 Megaspeed 高管，北京方面称间谍说法“毫无根据”。","noiseLevel":"L4","actor":"司法部","move":"policy","dir":"bj-acquire","loophole":"转运走私","tags":[],"source":"https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"},
+    {"id":"20261208-semi-nvhouseintel","date":"2026-12-08","line":"semi","title":"据报道黄仁勋本周四将出席众院情报委员会闭门听证，英伟达季报展延期限 12 月 9 日到期","explainer":"继 12 月 3 日参院公开听证后，国会监督转入情报委员会闭门环节，焦点可能是 Megaspeed 与情报关联问题。英伟达已披露内控存在重大缺陷、需在 12 月 9 日前补交季报。以上据 Decrypt 援引彭博报道，听证安排未经官方公告证实。","noiseLevel":"L2","actor":"国会","move":"policy","dir":"tighten","loophole":"","tags":[],"source":"https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang"}
+  ],
+  "formulations": [],
+  "statements": [],
+  "thermoUpdates": [],
+  "pbocUpdates": [],
+  "pbocEvents": [],
+  "tickerUpdates": [],
+  "memberUpdates": []
+}

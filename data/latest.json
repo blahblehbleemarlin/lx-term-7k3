@@ -1,1691 +1,1719 @@
 {
-  "items": [
-    {
-      "id": "20261128-tw-election",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "九合一：国民党 11 席、民进党 10 席，六都蓝绿各三",
-      "explainer": "国民党守住台北、新北、桃园，民进党翻下台中、守住台南高雄，并以 173 票险胜云林，全台县市长从 5 席增至 10 席（云林、花莲将验票）。民进党在县市数上大幅进步，国民党守住双北首都圈，蓝白在 2028 仍有合作基础；两岸学者普遍认为对两岸关系的直接影响有限。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.opendata.vip/tool/election2026"
-    },
-    {
-      "id": "20261128-tw-referendum",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "废除非核家园公投（第 22 案）通过",
-      "explainer": "同意票远多于不同意票，并跨过四分之一投票权人门槛（媒体引中选会为 5,000,959 票，与终端原记 4,887,133 不同，以中选会审定为准）；中选会 21 时数字同意约 712 万、不同意约 438 万。行政院表示尊重，但仍强调“核安无虞、核废有解、社会共识”原则。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw",
-        "energy"
-      ],
-      "source": "https://udn.com/news/story/7238/9907986"
-    },
-    {
-      "id": "20261128-tw-beijing",
-      "date": "2026-11-29",
-      "line": "tw",
-      "title": "北京第一反应：国台办称两岸关系不因岛内政局变化而改变，未提“民意”",
-      "explainer": "国台办发言人张晗 11 月 29 日重申一个中国原则和“九二共识”，说两岸关系不会因台湾政局变化而改变。与 2018、2022 年不同，这次没有把选举结果说成“民意”。陆委会称这是“反射性回应”。北京淡化处理民进党县市席位增加。",
-      "noiseLevel": "L2",
-      "tags": [
-        "pla"
-      ],
-      "source": "https://focustaiwan.tw/politics/202611300019"
-    },
-    {
-      "id": "20261128-tw-resign",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "国民党新竹县、彰化县党部主委请辞",
-      "explainer": "郑丽文透露新竹县长杨文科（兼新竹县党部主委）与彰化县党部主委萧景田已请辞；另有报道称台北市党部主委戴锡钦将请辞。国民党称将彻底检讨并投入立委补选。",
-      "noiseLevel": "L3",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.cna.com.tw/news/aipl/202611280222.aspx"
-    },
-    {
-      "id": "20261128-tw-voteshare",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "县市长总得票：民进党约 48.0%、国民党约 46.9%（暂定）",
-      "explainer": "本终端以中选会 22:30 暂定票数加总 22 县市长得票：民进党约 602 万票（48.0%）、国民党约 587 万票（46.9%），民进党总票数小幅超过国民党，与 2022 年国民党明显领先相比是大幅改变；正式数字待中选会审定。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.opendata.vip/tool/election2026"
-    },
-    {
-      "id": "20261128-tw-council",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "民众党议员约 30 席，达成 28 席目标",
-      "explainer": "黄国昌称民众党拿下约 30 席县市议员（上届 14 席），并将在 6 个县市成立党团，台北 6 区全数当选；小党联盟“台湾前进”是否拿到席次待确认；各党议员总席次待中选会公布。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://udn.com/news/story/125080/9908203"
-    },
-    {
-      "id": "20261128-tw-turnout",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "投票率：台北 72.1%、新北 64.3%、全国约 65%",
-      "explainer": "台北投票率约 72.1%（2022 为 67.7%），与 TVBS 选前约 72% 的估计一致；新北约 64.3%（2022 约 55.6%），高于 TVBS 估计的约 62%；全国县市长投票率约 65.0%（中选会暂定）。年轻人投票数据待确认。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.opendata.vip/tool/election2026"
-    },
-    {
-      "id": "20261128-tw-kalshi",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "台北“沈伯洋胜选差距 ≥4”：按开票结果为 No",
-      "explainer": "沈伯洋减蒋万安为 −8.03 个百分点（664,586 − 781,312，除以含小党的有效票 1,454,408），沈伯洋落败，该盘按开票结果应结算为 No；正式结算以中选会审定为准。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.opendata.vip/tool/election2026"
-    },
-    {
-      "id": "20261128-tw-ogasawara",
-      "date": "2026-11-28",
-      "line": "tw",
-      "title": "按小笠原欣幸标准：不算民进党“大赢”",
-      "explainer": "民进党县市长净增 5 席（超过“增 3–4 县市”条件），但没有拿下新北，按小笠原“增 3–4 县市并拿下新北 = 大赢”的标准不算大赢；沈伯洋 45.69% 远高于李应元 2002 年的台北低点，“李应元防线”守住；台北天玉里蒋 2,565 比沈 2,370，与全市方向一致。",
-      "noiseLevel": "L4",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.knews.com.tw/news/A6AD1876499F2F4BDCAF8F9BCABBD3E9"
-    },
-    {
-      "id": "20261201-semi-huanghearing",
-      "date": "2026-12-01",
-      "line": "semi",
-      "title": "黄仁勋本周国会受质询：今日众院闭门宣誓访谈，周四参院银行委公开听证",
-      "explainer": "黄仁勋 12 月 1 日在众院外委会和中国特设委员会接受闭门、宣誓的笔录访谈，12 月 2 日问英伟达总法律顾问，12 月 3 日参院银行委员会公开听证出口管制执行。焦点是英伟达芯片是否经东南亚流入中国，以及他与一名前 Megaspeed 女高管的关系。众院情报委员会主席已把本委员会撤出，阿联社、半岛电视台说是三个委员会，与 NPR、财富的口径不同，以后者为准。参院版 NDAA 已纳入《芯片安全法》、AI Overwatch 等条款，民主党 1 月接掌两院后调查可能拉长。",
-      "noiseLevel": "L4",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
-    },
-    {
-      "id": "20261130-semi-nvcompliance",
-      "date": "2026-11-30",
-      "line": "semi",
-      "title": "英伟达听证前加码合规：新云转售商须核验用户身份与位置",
-      "explainer": "英伟达宣布扩大出口管制合规项目：新云（neo-cloud）转售商必须用工具核验用户身份和所在地；商务部对服务中国客户的全球数据中心的许可规则，英伟达在全球范围执行；同时新设首席合规官等岗位，并表态支持国会限制芯片转移。这是黄仁勋多年反对管制的立场松动，目的是在听证前降温。",
-      "noiseLevel": "L3",
-      "actor": "英伟达",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "云租用",
-      "tags": [],
-      "source": "https://aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
-    },
-    {
-      "id": "20261129-semi-hassett",
-      "date": "2026-11-29",
-      "line": "semi",
-      "title": "哈塞特：若先进芯片确已流入中国，将收紧高端芯片出口管制",
-      "explainer": "白宫国家经济委员会主任哈塞特 11 月 29 日接受 CNN 采访时说，如果先进芯片流入中国“属实”就会收紧管制，下一代芯片销售程序也会更严。他没有确认芯片已经流入，并称商务部约一年半前已把此事移交司法部。另据彭博报道，两家中国公司在上海一处与该女高管有关的数据中心安装了 Blackwell 芯片，未经官方证实。",
-      "noiseLevel": "L3",
-      "actor": "白宫",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
-    },
-    {
-      "id": "20261130-semi-gigabyte",
-      "date": "2026-11-30",
-      "line": "semi",
-      "title": "【暗线】技嘉：上海出现的 GB300 机柜序列号指向一家马来西亚买家",
-      "explainer": "一台装有 72 颗 Blackwell 的 GB300 NVL72 机柜出现在上海数据中心的记录里。技嘉说序列号追溯到 2025 年底发给一家身份不明的马来西亚买家，不清楚怎么到了中国。这是经马来西亚转运的具体证据。美国匿名官员称相关女高管与国家安全部有接触，但美国情报界没有正式认定，也没有起诉，北京否认。",
-      "noiseLevel": "L3",
-      "actor": "马来西亚",
-      "move": "counter",
-      "dir": "bj-acquire",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/"
-    },
-    {
-      "id": "20261130-semi-robotexport",
-      "date": "2026-11-30",
-      "line": "semi",
-      "title": "商务部、海关总署公告 2026 年第 63 号：部分腿式机器人相关物项 12 月 29 日起出口管制",
-      "explainer": "北京对重载、耐极端温度、带无线电或卫星通信、高速长航程的腿式机器人整机，以及高扭矩一体化关节、灵巧手、感知导航等软件和技术实施出口许可管理，理由是“军民两用属性明显”。商务部说合规申请会予以许可，并已提前告知有出口管制对话机制的国家。这张反制牌和稀土一样，打在中国领先的硬件上。媒体报道多写成“机器人”，官方口径是“部分腿式机器人相关物项”。",
-      "noiseLevel": "L3",
-      "actor": "北京",
-      "move": "counter",
-      "dir": "bj-block",
-      "loophole": "",
-      "tags": [],
-      "source": "https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html"
-    },
-    {
-      "id": "20261201-ai-computecrunch",
-      "date": "2026-12-01",
-      "line": "ai",
-      "title": "东南亚算力通道收紧，中国 AI 算力缺口扩大",
-      "explainer": "BIS 远程访问规则 11 月 19 日生效（对马来西亚、新加坡、泰国等地的数据中心设许可要求），东南亚 7 家公司 11 月 25 日被列入实体清单。据亚洲时报汇总，海外数据中心约占中国 AI 算力的 24%（进步研究所估计），瑞银估计 2027–28 年国产 GPU 供给可能比需求少 20–30%。这些是机构估计，不是官方数字。",
-      "noiseLevel": "L3",
-      "direction": "widen",
-      "tags": [],
-      "source": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/"
-    },
-    {
-      "id": "20261201-cn-yehanbing",
-      "date": "2026-12-01",
-      "line": "cn",
-      "title": "四川原副省长叶寒冰受贿 2.43 亿余元，一审被判死缓",
-      "explainer": "重庆五中院判处四川省政府原副省长、省公安厅原厅长叶寒冰死刑缓期二年执行、剥夺政治权利终身、没收个人全部财产，认定他 2000–2025 年受贿折合 2.43 亿余元。2 亿多元判死缓符合近年对大额受贿“虎”的量刑尺度，政法系统反腐仍在持续。",
-      "noiseLevel": "L3",
-      "tags": [],
-      "source": "https://www.chinanews.com.cn/gn/2026/12-01/10740815.shtml"
-    },
-    {
-      "id": "20261129-cn-provsec",
-      "date": "2026-11-29",
-      "line": "cn",
-      "title": "四省新一届省委一次全会：莫高义（云南）、罗文（河北）、赵龙（福建）、王志军（湖南）当选书记",
-      "explainer": "11 月 29 日，云南、河北、福建、湖南的新一届省委第一次全会选出书记，福建同时选出纪委书记史文斌。省级换届逐步完成，为明年二十一大的人事格局打底。湖南一条只核实到人民网标题。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "https://www.news.cn/politics/20261129/4461b4a549ef4ffc8229049f4a28cf25/c.html"
-    },
-    {
-      "id": "20261201-cn-zhude",
-      "date": "2026-12-01",
-      "line": "cn",
-      "title": "习近平在纪念朱德诞辰 140 周年座谈会讲话：重申党指挥枪、建军百年目标",
-      "explainer": "七常委全部出席，赵乐际主持。讲话强调“坚持党对人民军队的绝对领导”“如期实现建军一百年奋斗目标”，同时讲“一体推进不敢腐不能腐不想腐”。在军队高层连续被查的背景下，这是再次强调政治忠诚，没有提科技自立和台湾。",
-      "noiseLevel": "L3",
-      "tags": [],
-      "source": "https://www.news.cn/politics/leaders/20261201/b99124cf71aa4c9582722da2b7a5b611/c.html"
-    },
-    {
-      "id": "20261201-cn-qiushi",
-      "date": "2026-12-01",
-      "line": "cn",
-      "title": "《求是》第 23 期刊发习近平文章：网络生态治理，整治新技术滥用",
-      "explainer": "文章题为《使互联网成为思想引领、道德培育、文化传承的重要阵地》，要求“深入整治技术滥用误用问题”“完善分级分类的新技术新应用安全监管机制”，并点名人工智能等新技术。重点是管内容、管平台和自媒体，AI 被放在安全监管框架里讲，不是讲算力或发展。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
-    },
-    {
-      "id": "20261130-tw-ccgpatrol",
-      "date": "2026-11-30",
-      "line": "tw",
-      "title": "选后两天，中国海警两船巡逻台湾东部海域",
-      "explainer": "台湾海巡侦获两艘中国海警船，分别在绿岛以东 186 海里、兰屿以东 53 海里。中方称是“例行”执法巡查，这是 6 月以来公开宣布的至少第 7 次东部巡逻。台湾海委会称违反国际法，台方官员认为中方在演练海上封锁。",
-      "noiseLevel": "L3",
-      "tags": [
-        "pla"
-      ],
-      "source": "https://www.asiaone.com/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol"
-    },
-    {
-      "id": "20261130-tw-songtao",
-      "date": "2026-11-30",
-      "line": "tw",
-      "title": "宋涛在北京会见国民党副主席张荣恭，金门县长当选人陈玉珍同行",
-      "explainer": "宋涛称统一大势“不会因台湾岛内政治变化而改变”，愿与国民党等在“九二共识”、反“台独”基础上合作。败选后国共沟通照常进行。沈伯洋称立委身份访陆不受县长报备规定约束是法律漏洞，应补齐（该说法来源为非主流媒体）。",
-      "noiseLevel": "L3",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://www.chinanews.com.cn/gn/2026/11-30/10740313.shtml"
-    },
-    {
-      "id": "20261130-tw-kmt",
-      "date": "2026-11-30",
-      "line": "tw",
-      "title": "郑丽文取消访英，暂不改组、不辞职",
-      "explainer": "国民党丢台中后，郑丽文取消原定 12 月 1 日起的英国行，决定暂不改组团队，也无意辞职。副主席兼秘书长李乾龙选举当天请辞，暂被慰留，党内有人要求她下台。领导层稳不稳，关系到 2028 年前的蓝营路线和两岸互动。",
-      "noiseLevel": "L2",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://world.storm.mg/articles/1186239"
-    },
-    {
-      "id": "20261201-dip-kimjongun",
-      "date": "2026-12-01",
-      "line": "dip",
-      "title": "金正恩国事访问中国，习近平举行欢迎仪式并会谈",
-      "explainer": "12 月 1 日习近平在人民大会堂为金正恩举行欢迎仪式并会谈，距迈阿密 G20（12 月 14–15 日）约两周。北京在与特朗普会面前先巩固对朝关系，半岛议题可能成为中美谈判筹码。会谈内容官方全文还没出来。",
-      "noiseLevel": "L3",
-      "tags": [],
-      "source": "https://www.chinanews.com.cn/gn/2026/12-01/10740711.shtml"
-    },
-    {
-      "id": "20261201-semi-huanghouse",
-      "date": "2026-12-01",
-      "line": "semi",
-      "title": "黄仁勋众院闭门宣誓访谈约 12 小时：议员称其承认部分芯片“被转运到中国”",
-      "explainer": "黄仁勋 12 月 1 日接受众院外委会和中国特别委员会闭门质询。民主党众议员米克斯声明称黄“宣誓承认部分英伟达芯片已被转运到中国”，穆勒纳尔称他放弃了“走私是假新闻”的说法，马斯特批评其“故意视而不见”；这一“承认”仅来自议员转述，黄的书面开场陈述仍称公司未向其认为会转运的客户出售受限芯片。米克斯还称白宫曾向英伟达募捐舞厅款项、随后放行 H200，属其单方说法，未经证实。国会监督正从企业合规转向追问政府放行决定。",
-      "noiseLevel": "L3",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://www.malaymail.com/news/world/2026/12/02/nvidias-jensen-huang-admits-some-chips-were-diverted-to-china-says-us-lawmaker/245676"
-    },
-    {
-      "id": "20261202-semi-dojsubpoena",
-      "date": "2026-12-02",
-      "line": "semi",
-      "title": "据报道司法部就芯片走私案向英伟达发传票，公司定位为“信息来源而非调查对象”",
-      "explainer": "据路透、彭博报道（经 iTech Post 转述，未获司法部公开确认），司法部在多起对华芯片走私调查中向英伟达发出传票索取资料，英伟达被视为证人而非目标；英伟达总法律顾问同日接受众院委员会质询。这意味着 Megaspeed 等转运案的刑事调查在扩大取证，企业内部销售记录将成为关键证据。",
-      "noiseLevel": "L2",
-      "actor": "司法部",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://www.itechpost.com/articles/237941/20261202/jensen-huang-faces-growing-congressional-hearing-scrutiny-over-nvidia-national-security-controversy.htm"
-    },
-    {
-      "id": "20261202-semi-megaspeedali",
-      "date": "2026-12-02",
-      "line": "semi",
-      "title": "【暗线】据报道 Megaspeed 内部记录涉 133 亿美元受限英伟达硬件交易，含阿里新加坡子公司合同",
-      "explainer": "据 Arabian Post 单一信源报道，新加坡 Megaspeed 内部记录显示 2024–2025 年约 133 亿美元涉受限英伟达硬件的合同审批，其中包括与阿里巴巴新加坡子公司的算力协议，并涉及马来西亚子公司的 GB300 订单；报道本身也注明这是合同总额而非实际出货，且未证实芯片进入中国，阿里否认非法转运。另有报道称该公司一名前高管因疑似与国家安全部有关联而受美情报部门关注——未经证实。美司法部与 BIS 已于 11 月 16 日公开确认对 Megaspeed 的刑事调查。",
-      "noiseLevel": "L2",
-      "actor": "阿里",
-      "move": "counter",
-      "dir": "bj-acquire",
-      "loophole": "子公司",
-      "tags": [],
-      "source": "https://thearabianpost.com/megaspeeds-13-3-billion-dealings-include-alibaba-linked-ai-contracts/"
-    },
-    {
-      "id": "20261202-ai-deepinfer",
-      "date": "2026-12-02",
-      "line": "ai",
-      "title": "DeepSeek 开源昇腾生产级推理代码 DeepInfer",
-      "explainer": "DeepSeek 开源了在华为昇腾 950 上承载 V4.1 Flash 线上流量的推理代码（算子、通信、内存管理、调度），Apache 2.0 许可，同时支持英伟达 Blackwell。等于给昇腾补上了一块类 CUDA 的成熟软件栈，其他公司可用国产卡部署同等质量的 DeepSeek 模型，降低对英伟达的依赖。",
-      "noiseLevel": "L3",
-      "direction": "narrow",
-      "tags": [],
-      "source": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
-    },
-    {
-      "id": "20261201-tw-statedept",
-      "date": "2026-12-01",
-      "line": "tw",
-      "title": "美国务院：台湾人民须能免于北京恐吓和胁迫行使民主权利",
-      "explainer": "针对选后中国海警在台湾东部海域巡逻，美国国务院以未具名发言人声明称北京做法是“蓄意胁迫”，要求北京停止对台军事、外交和经济施压，并反对单方面改变现状；国台办朱凤莲回应称不允许任何人以民主为借口分裂国家。核实差异：路透标题“free from Chinese intimidation”是改写，原话为“free from Beijing's intimidation and coercion”。",
-      "noiseLevel": "L3",
-      "tags": [
-        "us"
-      ],
-      "source": "https://focustaiwan.tw/politics/202612020004"
-    },
-    {
-      "id": "20261201-tw-mnd",
-      "date": "2026-12-01",
-      "line": "tw",
-      "title": "台防务部门：暂未见解放军准备大规模演习迹象，正评估福建民船两栖登陆演练",
-      "explainer": "台湾防务部门情报官员称目前“没有异常迹象”，但在评估福建大成湾以民船参与的两栖登陆演练。11-30 06:00 至 12-01 06:00 侦获共舰 7 艘、公务船 1 艘、共机 6 架次（4 架次逾越中线）。选后军事压力暂维持常态，民船动员是值得盯的登陆能力信号。",
-      "noiseLevel": "L2",
-      "tags": [
-        "pla"
-      ],
-      "source": "https://focustaiwan.tw/politics/202612010012"
-    },
-    {
-      "id": "20261202-cn-shenxiaoming",
-      "date": "2026-12-02",
-      "line": "cn",
-      "title": "湖南省委原书记沈晓明被查",
-      "explainer": "十四届全国人大社会建设委员会副主任委员、湖南省委原书记沈晓明涉嫌严重违纪违法，接受中央纪委国家监委审查调查；他 10 月 24 日已被免去湖南省委书记职务。继陈吉宁之后又一名卸任不久的省委书记落马，打虎持续指向现任/新近中央委员层级（通报未写明其中委身份）。",
-      "noiseLevel": "L4",
-      "tags": [],
-      "source": "https://thepaper.cn/newsDetail_forward_34609436"
-    },
-    {
-      "id": "20261202-cn-wanglixia",
-      "date": "2026-12-02",
-      "line": "cn",
-      "title": "内蒙古原主席王莉霞受贿 1.44 亿余元，一审被判无期",
-      "explainer": "大庆市中级人民法院一审以受贿罪判处王莉霞无期徒刑、剥夺政治权利终身、没收个人全部财产；法院认定其有重大立功表现、认罪悔罪，依法从轻。属于既有案件走完司法程序，延续“大额受贿+立功减档”的量刑模式。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "https://thepaper.cn/newsDetail_forward_34608797"
-    },
-    {
-      "id": "20261201-cn-nmggx",
-      "date": "2026-12-01",
-      "line": "cn",
-      "title": "王伟中、陈刚分别当选内蒙古、广西新一届党委书记",
-      "explainer": "内蒙古、广西新一届自治区党委一次全会选举王伟中、陈刚为书记，继云南、河北、福建、湖南之后，省级换届进入书记确认阶段；均为原职连任性质的换届选举，不是新任命。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "https://cpc.people.com.cn/n1/2026/1201/c64387-40843578.html"
-    },
-    {
-      "id": "20261201-dip-schumer",
-      "date": "2026-12-01",
-      "line": "dip",
-      "title": "参院民主党推选舒默为 2027 年新国会多数党领袖（据 NBC）",
-      "explainer": "据 NBC 直播报道标题，参院民主党 12 月 1 日推选舒默为下届多数党领袖（未见计票细节，待核实）。民主党 1 月 3 日接管两院后，黄仁勋/英伟达、白宫放行 H200 及出口管制执行很可能成为监督听证重点，众院外委会、中国特别委员会已在铺垫。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"
-    },
-    {
-      "id": "20261202-semi-dojmegaspeed",
-      "date": "2026-12-02",
-      "line": "semi",
-      "title": "【暗线】司法部加紧推进 Megaspeed 走私案，可能数周内起诉相关人员",
-      "explainer": "据 CNN 援引匿名知情人士，检方正加紧推动对新加坡 Megaspeed 相关人员的起诉，指其把英伟达芯片转给“与中国国家有关联的公司”，其一名前高管被怀疑与中国情报部门有联系；报道未提国家安全部，目前也没有新的起诉书。司法部长布兰奇公开表示黄仁勋本人没有刑事责任。若起诉书落地并写明国家背景，将是“暗线获取”首次进入司法文件。",
-      "noiseLevel": "L3",
-      "actor": "司法部",
-      "move": "policy",
-      "dir": "bj-acquire",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://www.yahoo.com/news/us/articles/justice-department-intensifies-criminal-probe-181321671.html"
-    },
-    {
-      "id": "20261202-ai-budgetshift",
-      "date": "2026-12-02",
-      "line": "ai",
-      "title": "据路透：腾讯、阿里、字节考虑把 2027 年英伟达预算转向国产芯片",
-      "explainer": "路透援引四名匿名知情人士称，美方 11 月收紧海外数据中心远程算力规则后，腾讯考虑把原计划至少 300 亿元的英伟达采购预算最多一半转给华为、寒武纪、燧原等，阿里 20 吉瓦数据中心目标可能下调；各公司未回应，未经证实。另据转述，BIS 12 月 1 日发布的指引要求已在提供此类服务的运营方在 2027-02-17 前取得授权（BIS 原文本次未能打开核实）。短期是中国大厂算力缺口扩大，长期是国产卡和 CANN 生态被动加速。",
-      "noiseLevel": "L3",
-      "direction": "widen",
-      "tags": [],
-      "source": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
-    },
-    {
-      "id": "20261201-semi-mofcomadvisory",
-      "date": "2026-12-01",
-      "line": "semi",
-      "title": "商务部驳斥美国务院、国土安全部、贸易代表办公室联合发布的“中国商业风险提示”",
-      "explainer": "美东时间 11 月 30 日，美国三部门就中国今年出台的部分法律法规发布商业风险提示，提醒企业在华经营风险。商务部发言人 12 月 1 日称这是对中国营商环境的“污蔑抹黑”，依法合规企业“完全不用担心”，并敦促美方停止单边限制措施。这是迈阿密 G20 前的口水战，暂无实际反制动作。",
-      "noiseLevel": "L2",
-      "actor": "北京",
-      "move": "counter",
-      "dir": "bj-block",
-      "loophole": "",
-      "tags": [],
-      "source": "https://www.thepaper.cn/newsDetail_forward_34602798"
-    },
-    {
-      "id": "20261202-tw-kmtchair",
-      "date": "2026-12-02",
-      "line": "tw",
-      "title": "郑丽文为地方选举失利道歉，表示将带领国民党走到 2028",
-      "explainer": "据中央社，国民党主席郑丽文 12 月 2 日为选举受挫道歉，但表态继续领导政党迎战 2028；同日国民党与民众党在嘉义市补选启动合作。她不辞职意味着蓝营的两岸路线短期不变，国共沟通渠道照常。",
-      "noiseLevel": "L2",
-      "tags": [
-        "tw"
-      ],
-      "source": "https://focustaiwan.tw/society/202612020001"
-    },
-    {
-      "id": "20261203-semi-huangsenate",
-      "date": "2026-12-03",
-      "line": "semi",
-      "title": "黄仁勋参院银行委公开听证：承认含英伟达芯片的系统曾被走私入华，但否认明知",
-      "explainer": "黄仁勋作为唯一证人出席“出口管制监督”听证逾三小时，承认供应链下游存在“泄漏”、含英伟达芯片的系统曾被转运到中国，但坚称公司未明知向转运方销售；他承认 Megaspeed 早在 2025 年 6 月就被法务总长列入“禁止发货”名单，并承诺向委员会提交新加坡、马来西亚等东南亚销售与出货明细。沃伦称其此前“无转运”说法不实、若有犯罪应被起诉，并提出委员会可表决公开出口许可证；“Megaspeed 购入逾 46 亿美元芯片”系沃伦的说法，与此前路透所称内部记录 133 亿美元交易口径不同，均未经官方文件证实。部分媒体标题写“承认走私”，正文则是“否认知情、归咎下游”，两者有出入。",
-      "noiseLevel": "L4",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
-    },
-    {
-      "id": "20261203-semi-spylink",
-      "date": "2026-12-03",
-      "line": "semi",
-      "title": "【暗线】听证追问一名据报道与中国情报有关的前 Megaspeed 高管",
-      "explainer": "议员追问黄仁勋与一名据报道与中国情报机构有关联的前 Megaspeed 高管的往来（该人曾求职英伟达对华政府关系岗位，未获聘），肯尼迪参议员问黄是否是中国情报机构的“首要目标”。黄称不认为对方是情报人员、未向其透露敏感信息、也从未获美国政府就此人做简报。情报关联目前只是媒体报道，未见司法部起诉书或实体清单提及国家安全部，未经证实。",
-      "noiseLevel": "L3",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "bj-acquire",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
-    },
-    {
-      "id": "20261203-semi-nvfleet",
-      "date": "2026-12-03",
-      "line": "semi",
-      "title": "英伟达在听证中亮出合规新措施：董事会国安委员会 + 芯片定位核验技术",
-      "explainer": "黄仁勋开场陈述称已设新的合规岗位、董事会层面的国家安全与出口管制委员会，并推出“Fleet Intelligence”技术核验芯片身份与位置、组建全球情报团队盯防转运。这与国会正推动的《芯片安全法》（要求出口芯片具备位置核验）方向一致，英伟达等于先行自我加码以缓和立法压力；但法务总长与黄仁勋对“谁负责合规”说法不一，被众院议员批评“没人真正负责”。",
-      "noiseLevel": "L3",
-      "actor": "英伟达",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
-    },
-    {
-      "id": "20261203-semi-lutnicksubpoena",
-      "date": "2026-12-03",
-      "line": "semi",
-      "title": "参院银行委酝酿对卢特尼克发传票；据 CBS 报道其可能曾干预走私调查，未经证实",
-      "explainer": "听证中蒂利斯参议员多次要求就传唤商务部长卢特尼克的传票进行表决，主席斯科特则表示卢特尼克可能拖到下届国会；卢特尼克的听证此前已排期。据 CBS 报道，卢特尼克可能曾阻挠对英伟达芯片走私的调查，此为单一媒体报道、未经证实。若 1 月民主党掌控两院，对商务部出口管制执行的监督会更强。",
-      "noiseLevel": "L3",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "",
-      "tags": [],
-      "source": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
-    },
-    {
-      "id": "20261203-semi-mfahuang",
-      "date": "2026-12-03",
-      "line": "semi",
-      "title": "外交部回应“黄仁勋承认芯片运到中国”：立场一贯",
-      "explainer": "外交部发言人毛宁在例行记者会上被问及黄仁勋承认部分芯片被运到中国时说“具体情况我不了解”，并称中方对美国对华芯片出口管制的立场是一贯的。北京回避走私细节、维持反对管制的既有口径，没有新的反制动作。",
-      "noiseLevel": "L2",
-      "actor": "北京",
-      "move": "counter",
-      "dir": "bj-block",
-      "loophole": "",
-      "tags": [],
-      "source": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261203_12072584.shtml"
-    },
-    {
-      "id": "20261204-ai-ifpcompute",
-      "date": "2026-12-04",
-      "line": "ai",
-      "title": "智库估算：中国约 23% AI 算力来自海外，东南亚通道收紧后 2027 新增算力或减半",
-      "explainer": "据 ABC 引述美国智库进步研究所（IFP）估算，中国到 2026 年底自产算力约相当于 170 万张 H100，2027 年再增约 130 万张，而美国 2027 年新增量是其 50 倍以上；中国约 23% 的 AI 算力来自海外租用，其中约 75% 在东南亚。IFP 认为美国商务部对东南亚等地的新许可要求可能让中国 2027 年新增算力减半。数字为智库估算，非官方数据。",
-      "noiseLevel": "L3",
-      "direction": "widen",
-      "tags": [],
-      "source": "https://www.abc.net.au/news/2026-12-04/china-ai-nvidia-compute-power-us-chip-export-controls/107457862"
-    },
-    {
-      "id": "20261203-ai-deepseekulanqab",
-      "date": "2026-12-03",
-      "line": "ai",
-      "title": "据微博单一信源：DeepSeek 拟在乌兰察布建吉瓦级算力中心、用逾 16 万张昇腾卡",
-      "explainer": "Wccftech 援引一条微博称，DeepSeek 正在内蒙古乌兰察布规划吉瓦级数据中心，计划部署 16 万张以上华为昇腾加速卡，投产或拖到 2027–2028 年。信源只是一条未署名的社交媒体帖子，DeepSeek 与华为均未证实；若属实，说明头部模型公司在把训练与推理整体迁到国产算力上，与本周 DeepSeek 开源昇腾推理代码相呼应。",
-      "noiseLevel": "L2",
-      "direction": "narrow",
-      "tags": [],
-      "source": "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/"
-    },
-    {
-      "id": "20261204-semi-nvnt10q",
-      "date": "2026-12-04",
-      "line": "semi",
-      "title": "英伟达延迟提交季报：董事会独立调查涵盖黄仁勋与前 Megaspeed 高管关系及出口管制违规",
-      "explainer": "英伟达向 SEC 递交 NT 10-Q（12-04 由 CFO 克雷斯签署），称董事会 11-08 起委托外部律师调查黄仁勋与一名前 Megaspeed 高管的关系、前全球现场业务执行副总裁 Ajay Puri 与超微一名前销售负责人的关系，以及是否违反出口管制规则；公司承认“高层未树立恰当基调”的重大内控缺陷，并撤回对上年内控有效性结论的依赖，还在复查台湾境内受管制产品的出货。这是英伟达首次在监管文件中把走私争议写成公司治理问题。核对：部分媒体称 Puri 为“前销售主管”，文件原文职务是全球现场业务执行副总裁。",
-      "noiseLevel": "L4",
-      "actor": "英伟达",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
-    },
-    {
-      "id": "20261206-semi-blanche",
-      "date": "2026-12-06",
-      "line": "semi",
-      "title": "司法部长布兰奇：未发现英伟达或黄仁勋犯罪，调查聚焦下游转运；一年半已起诉 17 人",
-      "explainer": "布兰奇 12-06 接受 CBS《面对国家》和 NBC《与媒体见面》采访，称目前没有证据显示黄仁勋或英伟达犯罪，但“若发现英伟达任何人犯罪都会起诉”，也否认司法部在调查卢特尼克延迟把 Megaspeed 列入实体清单一事。被问到前 Megaspeed 高管是否为中国情报人员，他答“据我所知不是”，但未排除。核对差异：据 Newsweek 转述，“17 人”指过去一年半所有出口管制违规起诉；另一保守派网站写成“6 宗芯片走私案共 17 名被告”，两种口径不一，以前者为准。",
-      "noiseLevel": "L3",
-      "actor": "司法部",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "转运走私",
-      "tags": [],
-      "source": "https://www.newsbeep.com/838277/"
-    },
-    {
-      "id": "20261206-semi-kennedy",
-      "date": "2026-12-06",
-      "line": "semi",
-      "title": "共和党参议员肯尼迪：国会或剥夺卢特尼克的出口管制权，转交贝森特或鲁比奥",
-      "explainer": "肯尼迪在 CNN 称“卢特尼克有些事需要解释”，若解释不了，国会可能把出口管制权从商务部移交财政部或国务院；蒂利斯称卢特尼克“该走人”，民主党范霍伦表示会考虑卡商务部拨款（他明年 1 月可能主掌商务拨款小组）。卢特尼克定于 12-17 出席参院银行委。两党同时施压，意味着新国会开局后 BIS 执法体制本身可能被改。尚无正式法案。",
-      "noiseLevel": "L3",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "",
-      "tags": [],
-      "source": "https://www.newsbeep.com/838277/"
-    },
-    {
-      "id": "20261204-semi-mfa",
-      "date": "2026-12-04",
-      "line": "semi",
-      "title": "外交部回应黄仁勋“中共威胁美国国安”言论：反对把经贸科技问题泛安全化",
-      "explainer": "路透就黄仁勋在国会称中共威胁美国国家安全、同时主张继续对华出售旧款芯片提问，发言人郭嘉昆称中方“反对以意识形态划线，将经贸科技问题政治化、泛安全化”，同日还批评“滥用出口管制”“构筑科技铁幕”。仍是既有口径，没有新的反制措施。",
-      "noiseLevel": "L2",
-      "actor": "北京",
-      "move": "counter",
-      "dir": "bj-block",
-      "loophole": "",
-      "tags": [],
-      "source": "https://www.fmprc.gov.cn/web/fyrbt_673021/202612/t20261204_12073436.shtml"
-    },
-    {
-      "id": "20261207-cn-politburo",
-      "date": "2026-12-07",
-      "line": "cn",
-      "title": "政治局会议部署 2027 年经济工作；二十届中纪委七次全会定于 1 月 11–13 日",
-      "explainer": "习近平主持政治局会议，延续“稳中求进”、更加积极有效的财政政策和适度宽松的货币政策，要求“努力稳住房地产市场”，并听取中纪委 2027 年反腐工作汇报，强调“把反腐败向纵深推进”、做好换届纪律。通稿没有出现“人工智能”和国防军队的表述。这为本月中央经济工作会议定调，也意味着 2027 年反腐节奏不变、并与二十一大换届挂钩。",
-      "noiseLevel": "L3",
-      "tags": [],
-      "source": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
-    },
-    {
-      "id": "20261206-cn-mengqingfeng",
-      "date": "2026-12-06",
-      "line": "cn",
-      "title": "公安部原副部长孟庆丰被查",
-      "explainer": "中纪委国家监委 12-06 通报，公安部原党委委员、副部长孟庆丰涉嫌严重违纪违法接受审查调查。他曾任公安部经侦局（证券犯罪侦查局）局长，2020 年前后卸任，离职数年后被查，属“退休不免责”。是否为中央委员或候补未见官方通稿写明。",
-      "noiseLevel": "L3",
-      "tags": [],
-      "source": "https://www.bjnews.com.cn/detail/1796544645129079.html"
-    },
-    {
-      "id": "20261204-cn-dangwai",
-      "date": "2026-12-04",
-      "line": "cn",
-      "title": "习近平主持党外人士座谈会，就 2027 年经济工作征求意见",
-      "explainer": "新华社 12-07 报道，中共中央 12-04 在中南海召开党外人士座谈会，习近平称经济“总体平稳、稳中有进”，要求各民主党派围绕“十五五”、新质生产力和全国统一大市场建言，并提到做好“政治交接”。这是中央经济工作会议前的固定程序，说明会议即将召开。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "https://politics.gmw.cn/2026-12/07/content_39142718.htm"
-    },
-    {
-      "id": "20261204-tw-armsale",
-      "date": "2026-12-04",
-      "line": "tw",
-      "title": "特朗普谈 140 亿美元对台军售：“我们会做决定”，未给时间表",
-      "explainer": "特朗普 12-04 在里根总统图书馆被记者追问何时批准约 140 亿美元对台军售，只说“我们会做决定”。这笔军售在 5 月北京峰会后已拖了半年多，特朗普承认曾与习近平谈过对台军售；G20 迈阿密峰会前继续悬置，台北未见正式回应。",
-      "noiseLevel": "L3",
-      "tags": [
-        "us"
-      ],
-      "source": "https://focustaiwan.tw/politics/202612050004"
-    },
-    {
-      "id": "20261207-dip-tusk",
-      "date": "2026-12-07",
-      "line": "dip",
-      "title": "波兰总理图斯克 12 月 7–9 日访华，德国外长同日来华举行战略对话",
-      "explainer": "外交部宣布波兰总理图斯克正式访华、习近平将会见；德国外长瓦德富尔 12-07 访华并举行第九轮中德外交与安全战略对话。G20 迈阿密峰会前一周北京密集接待欧洲国家，意在稳住对欧关系、对冲中美议程。",
-      "noiseLevel": "L2",
-      "tags": [],
-      "source": "https://www.fmprc.gov.cn/web/fyrbt_673021/202612/t20261204_12073436.shtml"
-    },
-    {
-      "id": "20261208-semi-teter",
-      "date": "2026-12-08",
-      "line": "semi",
-      "title": "英伟达总法律顾问国会证词公布：2020 年为过中国并购审查做出“非公开”承诺",
-      "explainer": "众议院公布英伟达总法律顾问蒂姆·特特的闭门证词笔录：为让中国监管机构批准收购迈络思（Mellanox），英伟达同意把迈络思工程团队留在以色列，以免中国客户断供；他称该条款“非公开，但不对国会保密”。此前路透报道他还在闭门问询中说，阿里、字节（腾讯、百度或也在内）曾就商务部拟议的对华售芯“护栏”条件提供反馈。外委会主席马斯特、中国特设委员会主席穆勒纳尔称英伟达是否具备基本出口管制合规体系存在“真实疑问”；黄仁勋预计本周四赴众院情报委闭门作证，卢特尼克 12 月 17 日出席参院银行委。",
-      "noiseLevel": "L3",
-      "actor": "国会",
-      "move": "policy",
-      "dir": "tighten",
-      "loophole": "",
-      "tags": [],
-      "source": "https://krmg.com/2026/12/08/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/"
-    },
-    {
-      "id": "20261208-tw-bennetcurtis",
-      "date": "2026-12-08",
-      "line": "tw",
-      "title": "两党参议员联名催国防部、国务院放行 140 亿美元对台军售及 13 亿援台资金",
-      "explainer": "民主党参议员贝内特与共和党参议员柯蒂斯 12 月 7 日致函赫格塞斯和鲁比奥，要求启用 3 亿美元对外军事融资、10 亿美元“台湾安全合作倡议”资金，并向国会通知约 140 亿美元对台军售；信中称迟迟不办“削弱第一岛链的拒止威慑”。这说明军售被当作对华谈判筹码的担忧已跨党派，1 月新国会开张后压力会更大。五角大楼和国务院未回应（据 Semafor 报道，经 Wisevoter 转述）。",
-      "noiseLevel": "L3",
-      "tags": [
-        "us"
-      ],
-      "source": "https://wisevoter.com/world/us/2026/12/08/senators-urge-release-taiwan-weapons-funds"
-    }
-  ],
-  "twNews": [
-    {
-      "id": "r-tao-tw",
-      "d": "11-29",
-      "src": "联合报",
-      "k": "all",
-      "t": "国台办回应选举：重申一中与九二共识",
-      "g": "国台办发言人张晗称“注意到了有关情况”，称和平、发展、交流、合作是岛内主流民意；并说无论岛内政治格局怎么变，都挡不住统一大势，将坚决打击台独、反对外部势力干涉。陆委会则呼吁北京务实面对选举结果。",
-      "u": "https://udn.com/news/story/7331/9908668"
-    },
-    {
-      "id": "r-yunlin-recount",
-      "d": "11-29",
-      "src": "NOWNEWS",
-      "k": "all",
-      "t": "云林只差 173 票，张嘉郡声请验票",
-      "g": "刘建国以 178,357 票对 178,184 票险胜，另有 8 千多张无效票。张嘉郡凌晨向雲林地院声请重新计票，法院已查封 638 个投开票所约 35.6 万张选票，最快 30 日起验票，20 天内完成。",
-      "u": "https://www.nownews.com/news/6896663"
-    },
-    {
-      "id": "r-kmt-review",
-      "d": "11-29",
-      "src": "东网",
-      "k": "all",
-      "t": "郑丽文：彻底检讨，批司法介入；赴英与中常会撞期惹议",
-      "g": "国民党失 1 都 5 县市。郑丽文称将对全台选区彻底检讨，并批评本次是民主化以来司法介入最粗暴的一次，点名宜兰、彰化、新竹；对台中败选未提。她 12/2 赴英与选后首次中常会撞期，被质疑逃避检讨。",
-      "u": "https://hk.on.cc/hk/bkn/cnt/news/20261129/bkn-20261129090013619-1129_00822_001.html"
-    },
-    {
-      "id": "r-reuters",
-      "d": "11-28",
-      "src": "路透（经 NTD 转载）",
-      "k": "all",
-      "t": "民进党输台北但全台县市长增至至少 9 席",
-      "g": "路透指民进党县市长从 2022 年的 5 席增至至少 9 席，夺回台中，六都蓝绿各三。蒋万安连任台北，沈伯洋认输并称民主值得信任；选前一天解放军 33 架次军机、8 艘舰艇绕台。",
-      "u": "https://www.ntd.com/taiwans-ruling-party-concedes-taipei-mayoral-race-but-makes-gains-in-local-elections_1187937.html"
-    },
-    {
-      "id": "r-aljazeera",
-      "d": "11-28",
-      "src": "半岛电视台",
-      "k": "tpe",
-      "t": "国民党蒋万安连任台北市长",
-      "g": "半岛电视台报道蒋万安击败遭北京点名批评的沈伯洋连任，并提到国民党主席郑丽文 4 月曾与习近平会面，选举被视为 2028 前哨。",
-      "u": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
-    },
-    {
-      "id": "r-chinatimes",
-      "d": "11-28",
-      "src": "中国时报",
-      "k": "ref",
-      "t": "中时自评封关民调最贴近双北结果",
-      "g": "中时称其台北封关蒋+7（实际+8.03）、新北李+3.6（实际+2.96）与结果高度吻合；同时点名信民协会（戴立安）台北沈+14.8、新北苏+13.1 严重失准、低估国民党。属媒体自评，需自行判断。",
-      "u": "https://www.chinatimes.com/realtimenews/20261128004196-260407"
-    },
-    {
-      "id": "r-setn",
-      "d": "11-28",
-      "src": "三立新闻网",
-      "k": "ref",
-      "t": "学者：选前民调为何测不到真实意向",
-      "g": "三位政治学者认为不少民调带宣传目的，加上“沉默螺旋”转向（如今是蓝营支持者较不愿表态）、诈骗导致人际信任下降、接电话率低，使民调失准，方法需技术调整。",
-      "u": "https://www.setn.com/news/1946543"
-    },
-    {
-      "id": "r-ltn-poll",
-      "d": "11-28",
-      "src": "自由时报",
-      "k": "tpe",
-      "t": "传戴立安未公布的台北封关民调已转为蒋领先",
-      "g": "评论员张禹宣称戴立安私下透露未公布的台北封关民调已是蒋领先 3–8 个百分点，并归因于光电、索罗斯等议题发酵；属二手说法，未经证实。",
-      "u": "https://news.ltn.com.tw/news/politics/breakingnews/5656941"
-    },
-    {
-      "id": "r-knews",
-      "d": "11-28",
-      "src": "知新闻",
-      "k": "tpe",
-      "t": "台北投票率破 7 成，蒋万安赢 10 个行政区",
-      "g": "台北市长投票率约 72.1%、居全台之冠；沈伯洋只在士林、大同领先，文山区蒋领先逾 21 个百分点；分析认为绿营在台北仍难突破约 45% 的天花板。",
-      "u": "https://www.knews.com.tw/news/A6AD1876499F2F4BDCAF8F9BCABBD3E9"
-    },
-    {
-      "id": "r-udn-shen",
-      "d": "11-28",
-      "src": "联合报",
-      "k": "tpe",
-      "t": "沈伯洋 45.69% 未破陈水扁纪录，仍是民进党台北次佳",
-      "g": "联合报指沈伯洋得票率 45.69%，未超过陈水扁 1994 年 45.91% 的纪录，但为民进党台北市长史上次佳；投票率 72.14%。",
-      "u": "https://udn.com/news/story/125078/9908281"
-    },
-    {
-      "id": "r-udn-tpp",
-      "d": "11-28",
-      "src": "联合报",
-      "k": "all",
-      "t": "民众党议员席次翻倍至约 30 席",
-      "g": "黄国昌称民众党拿下约 30 席县市议员（上届 14 席），将在台北、新北、台中、新竹市、新竹县、彰化 6 地成立党团；台北 6 区全数当选，成为议会关键少数。",
-      "u": "https://udn.com/news/story/125080/9908203"
-    },
-    {
-      "id": "r-cna-kmt",
-      "d": "11-28",
-      "src": "中央社",
-      "k": "all",
-      "t": "郑丽文：彻底检讨，续战立委补选",
-      "g": "郑丽文称失利不只是司法介入所致，地方整合与团结是必须面对的课题；新竹县长杨文科（县党部主委）与彰化县党部主委萧景田已请辞党职。",
-      "u": "https://www.cna.com.tw/news/aipl/202611280222.aspx"
-    },
-    {
-      "id": "r-cna-xs",
-      "d": "11-28",
-      "src": "中央社",
-      "k": "all",
-      "t": "分析：选举结果对两岸关系影响有限",
-      "g": "学者王智盛预期北京态度相对温和、军事压力克制，并延续“惠台”与精准统战；黄奎博认为两岸政策仍由赖清德主导，预期赖会降低对抗。",
-      "u": "https://www.cna.com.tw/news/acn/202611280159.aspx"
-    },
-    {
-      "id": "r-ltn-6",
-      "d": "11-28",
-      "src": "自由时报",
-      "k": "all",
-      "t": "国民党丢台中，六都蓝绿各半",
-      "g": "自由时报整理中选会 21:30 数字：国民党守住台北、新北、桃园，但丢掉台中；民进党守住台南、高雄；花莲差距仅数百票。",
-      "u": "https://news.ltn.com.tw/news/politics/breakingnews/5656768"
-    },
-    {
-      "id": "r-ref",
-      "d": "11-28",
-      "src": "联合报",
-      "k": "ref",
-      "t": "废除非核家园公投通过",
-      "g": "联合报 19:55 中选会数字同意 541 万、不同意 339 万，同意票已超过四分之一门槛（报道称 5,000,959 票），双门槛达成；行政院表示尊重结果。",
-      "u": "https://udn.com/news/story/7238/9907986"
-    },
-    {
-      "id": "r-txg-udn",
-      "d": "11-29",
-      "src": "联合报",
-      "k": "txg",
-      "t": "台中翻绿：何欣纯个人特质加灵活选战",
-      "g": "何欣纯起步落后，借 9 月起的“洋流”效应、亲民形象和青年政策（青年局、改革敬老爱心卡）蚕食江启臣的领先；江启臣倚重蓝营基本盘和卢秀燕、选战偏防守，后期对何夫婿官司的攻击没能扭转局面。",
-      "u": "https://udn.com/news/story/124652/9908439"
-    },
-    {
-      "id": "r-txg-ett",
-      "d": "11-28",
-      "src": "ETtoday",
-      "k": "txg",
-      "t": "江启臣“一度大赢 15%”到落败：三大原因",
-      "g": "中兴大学李长晏认为：洋流经社群扩散进都会区；何欣纯扫街、江启臣靠社团，江阵营过度乐观、察觉太晚；卢秀燕任期末的非洲猪瘟、食安等争议，以及她北上为蒋万安助选，都拖累了江。",
-      "u": "https://www.ettoday.net/news/20261128/3280120.htm"
-    },
-    {
-      "id": "r-txg-nextapple",
-      "d": "11-28",
-      "src": "壹苹新闻网",
-      "k": "txg",
-      "t": "“摇摆州”中间选民发威，何欣纯逆转",
-      "g": "学者指何欣纯 2025 年 10 月被提名时民调落后约 25 个百分点；她当了 24 年立委、地方实力扎实，加上沈伯洋两度到台中带动年轻与中间选民；江启臣主打“接棒卢秀燕”，市政细节不足。",
-      "u": "https://news.nextapple.com/politics/20261128/623F7082007BD2E6F608ADA21599B504"
-    },
-    {
-      "id": "r-ntp-knews",
-      "d": "11-29",
-      "src": "知新闻",
-      "k": "ntp",
-      "t": "李四川胜选：侯友宜是关键助力，洋流降温",
-      "g": "廖达琪认为侯友宜亲任竞选总部主委、动员基层是关键；蒋万安造势的“空气票”转化有限；苏巧慧方面年轻人实际投票率偏低、洋流后期降温，中央议题也在最后阶段干扰。",
-      "u": "https://www.knews.com.tw/news/66DBCE54C1D6B86835EA25F364253434"
-    },
-    {
-      "id": "r-ntp-newtalk",
-      "d": "11-28",
-      "src": "新头壳",
-      "k": "ntp",
-      "t": "苏巧慧创绿营新北最佳成绩仍落败",
-      "g": "苏巧慧输约 6.5 万票，但票数是 2010 年升格以来民进党在新北最好的成绩、超过蔡英文 2010 年；她只在板桥小赢约 1 个百分点，三重、芦洲、新庄领先不到 10 个百分点，国民党在中和、永和、新店大赢两位数；老福法未副署、普发两万投票等中央议题被认为是拖累。",
-      "u": "https://newtalk.tw/news/view/2026-11-28/1074387"
-    },
-    {
-      "id": "r-ntp-ett",
-      "d": "11-28",
-      "src": "ETtoday",
-      "k": "ntp",
-      "t": "蓝营负面战、老福法成最后稻草",
-      "g": "苏巧慧耕耘约 900 天、以“水獭妈妈”形象争取中间选民，后期借到洋流，但国民党强力负面攻击、侯友宜最后阶段催出蓝营基本盘、父亲苏贞昌和姐姐投资案争议，加上行政院不副署老人福利法，使她无法终结国民党 21 年执政。",
-      "u": "https://www.ettoday.net/news/20261128/3280101.htm"
-    },
-    {
-      "id": "r-yun-cna",
-      "d": "11-29",
-      "src": "中央社",
-      "k": "all",
-      "t": "云林刘建国险胜 173 票，张嘉郡将声请验票",
-      "g": "中选会最终数据：刘建国 178,357 票（49.21%）、张嘉郡 178,184 票（49.16%）。张嘉郡称内部统计不同、废票多，将依选罢法声请验票。",
-      "u": "https://www.cna.com.tw/news/aipl/202611290010.aspx"
-    }
-  ],
-  "twResults": [
-    {
-      "id": "tpe",
-      "winner": "蔣萬安",
-      "party": "kmt",
-      "share": "53.72%",
-      "note": "连任，781,312 比沈伯洋 664,586，领先约 11.7 万票（8.03 个百分点）；比 TVBS 封关（+2）、ETtoday（+6.1）都赢得更多，中时封关（+7）最接近；盘口蒋约 55% 方向正确。"
-    },
-    {
-      "id": "ntp",
-      "winner": "李四川",
-      "party": "kmt",
-      "share": "51.21%",
-      "note": "守住新北，1,120,555 比苏巧慧 1,055,630，差 2.96 个百分点；TVBS 封关苏+0.6、镜新闻苏+14.9 方向都错；盘口苏 63–66% 落空，中时封关李+3.6 最接近。"
-    },
-    {
-      "id": "tao",
-      "winner": "張善政",
-      "party": "kmt",
-      "share": "55.68%",
-      "note": "连任，领先民进党黄世杰约 13.2 万票。"
-    },
-    {
-      "id": "txg",
-      "winner": "何欣純",
-      "party": "dpp",
-      "share": "50.68%",
-      "note": "民进党翻盘拿下台中，776,310 比江启臣 741,231，差约 3.5 万票（2.29 个百分点）；盘口江约 76% 落空，是本次最大爆冷。"
-    },
-    {
-      "id": "tnn",
-      "winner": "陳亭妃",
-      "party": "dpp",
-      "share": "52.49%",
-      "note": "民进党守住台南，领先谢龙介约 7.7 万票（7.8 个百分点）；台南首位女市长，盘口约 92% 方向正确。"
-    },
-    {
-      "id": "khh",
-      "winner": "賴瑞隆",
-      "party": "dpp",
-      "share": "52.90%",
-      "note": "民进党守住高雄，领先柯志恩约 10.4 万票（7.1 个百分点）；那份柯 46.1 比赖 44.6 的网络问卷方向错，盘口赖约 80% 方向正确。"
-    },
-    {
-      "id": "cyi",
-      "winner": "王美惠",
-      "party": "dpp",
-      "share": "53.28%",
-      "note": "民进党从国民党手中翻盘嘉义市，领先蓝白共推的民众党张启楷约 1.4 万票（11 个百分点），蓝白合未奏效。"
-    },
-    {
-      "id": "chw",
-      "winner": "陳素月",
-      "party": "dpp",
-      "share": "46.33%",
-      "note": "民进党翻盘彰化，三人混战中领先国民党魏平政约 3.5 万票（5.5 个百分点），无党籍邱建富 11.5%；中选会数字暂定（99% 开出）。"
-    },
-    {
-      "id": "hsc",
-      "winner": "高虹安",
-      "party": "tpp",
-      "share": "57.44%",
-      "note": "连任，领先民进党庄竞程约 4 万票（17.7 个百分点）；她 2022 年以民众党当选，本次以无党籍参选、获蓝白支持（为免误标“翻”按 tpp 记）。"
-    },
-    {
-      "id": "基隆市",
-      "winner": "謝國樑",
-      "party": "kmt",
-      "share": "51.26%",
-      "note": "连任，领先民进党童子玮约 7,100 票（3.65 个百分点）。"
-    },
-    {
-      "id": "新竹縣",
-      "winner": "鄭朝方",
-      "party": "dpp",
-      "share": "56.86%",
-      "note": "民进党翻盘新竹县，领先国民党徐欣莹约 4.6 万票；蓝白此前在新竹县分裂；数字暂定（95.5% 开出）。"
-    },
-    {
-      "id": "苗栗縣",
-      "winner": "鍾東錦",
-      "party": "kmt",
-      "share": "62.21%",
-      "note": "连任，领先民进党陈品安约 6.9 万票。"
-    },
-    {
-      "id": "南投縣",
-      "winner": "許淑華",
-      "party": "kmt",
-      "share": "62.53%",
-      "note": "连任，领先民进党温世政约 6.8 万票；数字暂定。"
-    },
-    {
-      "id": "雲林縣",
-      "winner": "劉建國",
-      "party": "dpp",
-      "share": "约 49.9%",
-      "note": "民进党翻盘云林：178,357 比张嘉郡 178,184，仅差 173 票（全台最接近）；张嘉郡 11/29 凌晨声请验票，法院查封 638 个票匦，20 天内完成重新计票。"
-    },
-    {
-      "id": "嘉義縣",
-      "winner": "蔡易餘",
-      "party": "dpp",
-      "share": "55.88%",
-      "note": "民进党守住嘉义县，领先国民党礼让的“在野大联盟”无党籍吴品叡约 3.1 万票（11.8 个百分点）。"
-    },
-    {
-      "id": "屏東縣",
-      "winner": "周春米",
-      "party": "dpp",
-      "share": "61.46%",
-      "note": "连任，领先国民党苏清泉约 10.1 万票。"
-    },
-    {
-      "id": "宜蘭縣",
-      "winner": "林國漳",
-      "party": "dpp",
-      "share": "53.74%",
-      "note": "民进党翻盘宜兰，领先国民党吴宗宪约 2.3 万票（9.4 个百分点）。"
-    },
-    {
-      "id": "花蓮縣",
-      "winner": "游淑貞",
-      "party": "kmt",
-      "share": "37.66%",
-      "note": "国民党游淑贞领先无党籍张峻约 357 票（暂定），张峻声请验票，结果待法院重新计票。"
-    },
-    {
-      "id": "台東縣",
-      "winner": "吳秀華",
-      "party": "kmt",
-      "share": "61.39%",
-      "note": "国民党守住台东，领先民进党陈莹约 2.8 万票；数字暂定。"
-    },
-    {
-      "id": "澎湖縣",
-      "winner": "陳振中",
-      "party": "kmt",
-      "share": "42.24%",
-      "note": "国民党从民进党手中翻盘澎湖，多人混战中领先民进党吴淑瑾约 5,600 票。"
-    },
-    {
-      "id": "金門縣",
-      "winner": "陳玉珍",
-      "party": "kmt",
-      "share": "63.50%",
-      "note": "国民党拿下金门（2022 为无党籍执政），大幅领先无党籍李文良。"
-    },
-    {
-      "id": "連江縣",
-      "winner": "王忠銘",
-      "party": "kmt",
-      "share": "58.33%",
-      "note": "连任，领先无党籍曹尔元 1,283 票。"
-    }
-  ],
-  "twSeats": {
-    "kmt": 11,
-    "dpp": 10,
-    "tpp": 1,
-    "ind": 0
+ "items": [
+  {
+   "id": "20261128-tw-election",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "九合一：国民党 11 席、民进党 10 席，六都蓝绿各三",
+   "explainer": "国民党守住台北、新北、桃园，民进党翻下台中、守住台南高雄，并以 173 票险胜云林，全台县市长从 5 席增至 10 席（云林、花莲将验票）。民进党在县市数上大幅进步，国民党守住双北首都圈，蓝白在 2028 仍有合作基础；两岸学者普遍认为对两岸关系的直接影响有限。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.opendata.vip/tool/election2026"
   },
-  "twPulse": [
-    {
-      "id": "loc",
-      "value": "国民党 11 · 民进党 10 · 无党籍 1（高虹安）",
-      "date": "2026-11",
-      "note": "对比 2022（国民党 14、民进党 5）：民进党翻转台中、新竹县、彰化、嘉义市、云林、宜兰，丢澎湖，席次翻倍；国民党守住北北桃。云林（173 票）、花莲（约 357 票）都在验票。"
-    }
-  ],
-  "twDistrict": [
-    {
-      "city": "tpe",
-      "d": "all",
-      "a": 781312,
-      "b": 664586,
-      "t": 1454408
-    },
-    {
-      "city": "tpe",
-      "d": "bt",
-      "a": 148443,
-      "b": 148383
-    },
-    {
-      "city": "tpe",
-      "d": "nh",
-      "a": 125991,
-      "b": 101211
-    },
-    {
-      "city": "tpe",
-      "d": "sx",
-      "a": 129291,
-      "b": 102113
-    },
-    {
-      "city": "tpe",
-      "d": "zs",
-      "a": 96496,
-      "b": 98970
-    },
-    {
-      "city": "tpe",
-      "d": "zw",
-      "a": 99048,
-      "b": 84290
-    },
-    {
-      "city": "tpe",
-      "d": "dw",
-      "a": 181614,
-      "b": 129619
-    },
-    {
-      "city": "ntp",
-      "d": "all",
-      "a": 1120555,
-      "b": 1055630,
-      "t": 2188018
-    }
-  ],
-  "meta": {
-    "syncDate": "2026-12-08",
-    "note": "周二，检索 2026-12-07 至 2026-12-08（24 小时）；同日早间已同步过 12-04 至 12-07，本次只补增量。ccporg.org 抓取未获权限，人事补漏跳过；CNBC、SCMP 部分页面无法访问；台海线仅例行架次（12-08 共舰 7 艘、公务船 3 艘），未单列；11 月 CPI/PPI、金融数据尚未发布；美联储 12-08/09 议息结果未出"
+  {
+   "id": "20261128-tw-referendum",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "废除非核家园公投（第 22 案）通过",
+   "explainer": "同意票远多于不同意票，并跨过四分之一投票权人门槛（媒体引中选会为 5,000,959 票，与终端原记 4,887,133 不同，以中选会审定为准）；中选会 21 时数字同意约 712 万、不同意约 438 万。行政院表示尊重，但仍强调“核安无虞、核废有解、社会共识”原则。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw",
+    "energy"
+   ],
+   "source": "https://udn.com/news/story/7238/9907986"
   },
-  "memberUpdates": [
-    {
-      "id": "yhb",
-      "name": "叶寒冰",
-      "role": "四川省政府原副省长、省公安厅原厅长",
-      "status": "fallen",
-      "fall": "2026-12-01 受贿 2.43 亿余元，一审判处死缓",
-      "cat": "party",
-      "date": "2026-12-01",
-      "note": "重庆五中院一审，死缓、剥夺政治权利终身、没收全部财产；不是中央委员或候补中央委员"
-    },
-    {
-      "id": "sxm",
-      "name": "沈晓明",
-      "role": "十四届全国人大社会建设委员会副主任委员、湖南省委原书记",
-      "status": "fallen",
-      "fall": "2026-12-02 涉嫌严重违纪违法接受审查调查",
-      "cat": "party",
-      "date": "2026-12-02",
-      "note": "10 月 24 日已免去湖南省委书记；官方通报未写明中央委员身份，需另行核对"
-    },
-    {
-      "id": "wlx",
-      "name": "王莉霞",
-      "role": "内蒙古自治区党委原副书记、政府原主席",
-      "status": "fallen",
-      "fall": "2026-12-02 受贿 1.44 亿余元一审判处无期徒刑",
-      "cat": "party",
-      "date": "2026-12-02",
-      "note": "大庆中院一审宣判；判决通稿未写明中央委员身份"
-    },
-    {
-      "id": "mqf",
-      "name": "孟庆丰",
-      "role": "公安部原党委委员、副部长",
-      "status": "fallen",
-      "fall": "2026-12-06 涉嫌严重违纪违法接受中纪委国家监委审查调查",
-      "cat": "party",
-      "date": "2026-12-06",
-      "note": "曾任公安部经侦局（证券犯罪侦查局）局长；离任多年后被查；通报未写明中央委员或候补身份"
-    }
-  ],
-  "statements": [
-    {
-      "pid": "xjp",
-      "date": "2026-12-01",
-      "topic": "mil",
-      "quote": "加快把人民军队建成世界一流军队",
-      "source": "纪念朱德同志诞辰140周年座谈会（新华社）",
-      "url": "https://www.news.cn/politics/leaders/20261201/b99124cf71aa4c9582722da2b7a5b611/c.html"
-    },
-    {
-      "pid": "xjp",
-      "date": "2026-12-01",
-      "topic": "ai",
-      "quote": "深入整治技术滥用误用问题",
-      "source": "《求是》2026年第23期（人民网）",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
-    },
-    {
-      "pid": "whn",
-      "date": "2026-11-30",
-      "topic": "graft",
-      "quote": "坚持以党的政治建设为统领全面推进政协党的各项建设",
-      "source": "全国政协第58次主席会议（人民网）",
-      "url": "https://cpc.people.com.cn/n1/2026/1201/c64094-40843532.html"
-    },
-    {
-      "pid": "xjp",
-      "date": "2026-12-04",
-      "topic": "econ",
-      "quote": "我国经济发展基础稳、韧性强、后劲足",
-      "source": "党外人士座谈会（新华社）",
-      "url": "https://politics.gmw.cn/2026-12/07/content_39142718.htm"
-    }
-  ],
-  "formulations": [
-    {
-      "theme": "ai",
-      "doc": "《求是》2026年第23期 习近平《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
-      "date": "2026-12-01",
-      "level": 2,
-      "quote": "完善分级分类的新技术新应用安全监管机制",
-      "url": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
-    },
-    {
-      "theme": "chip",
-      "doc": "中共中央政治局会议（分析研究2027年经济工作）",
-      "date": "2026-12-07",
-      "level": 2,
-      "quote": "主动适应引领新一轮科技革命和产业变革",
-      "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
-    },
-    {
-      "theme": "graft",
-      "doc": "中共中央政治局会议（分析研究2027年经济工作、部署党风廉政建设和反腐败工作）",
-      "date": "2026-12-07",
-      "level": 2,
-      "quote": "要充分发挥全面从严治党的根本保障作用",
-      "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
-    }
-  ],
-  "thermoUpdates": [
-    {
-      "id": "ext",
-      "value": "+1175.4 亿美元（11 月顺差）",
-      "date": "2026-11",
-      "light": "g",
-      "note": "11 月出口（美元计）同比 +30.2%、进口 +41.8%；1–11 月顺差 1.16 万亿美元创同期新高，集成电路出口 3817.8 亿美元、同比 +112%；外需仍是主要支撑，但也放大贸易摩擦风险"
-    },
-    {
-      "id": "cpi",
-      "value": "+0.6%（11 月）",
-      "date": "2026-11",
-      "light": "y",
-      "note": "11 月 CPI 同比 +0.6%（10 月 +0.7%），环比 −0.2%，核心 CPI +0.8%；PPI 同比 +5.3%（10 月 +5.7%），购进价格 +8.4%。上游涨价、下游需求弱的格局未变"
-    }
-  ],
-  "tickerUpdates": [],
-  "generatedAt": "2026-12-09T02:49:09Z",
-  "pbocUpdates": [
-    {
-      "id": "omo",
-      "value": "隔夜逆回购 1.25%（11-02 起为每日主操作；7 天改数量招标）",
-      "date": "2026-12",
-      "light": "y"
-    },
-    {
-      "id": "lpr1",
-      "value": "3.0%",
-      "date": "截至 2026-11 连续 18 个月不变",
-      "light": "y"
-    },
-    {
-      "id": "lpr5",
-      "value": "3.5%",
-      "date": "截至 2026-11 连续 18 个月不变",
-      "light": "y"
-    },
-    {
-      "id": "m2",
-      "value": "+7.1%",
-      "date": "2026-10",
-      "light": "y"
-    },
-    {
-      "id": "m1",
-      "value": "+4.4%",
-      "date": "2026-10",
-      "light": "y"
-    },
-    {
-      "id": "tsf",
-      "value": "+7.2%",
-      "date": "2026-10",
-      "light": "y"
-    },
-    {
-      "id": "fed",
-      "value": "3.75%–4.00%",
-      "date": "2026-10（12-08/09 议息）",
-      "light": "y"
-    }
-  ],
-  "pbocEvents": [
-    {
-      "d": "2026-11-25",
-      "t": "11 月 MLF 与买断式逆回购合计净回笼 5000 亿",
-      "dir": "neu",
-      "n": "MLF 续作 8000 亿、到期 1 万亿；买断式逆回购净回笼 3000 亿。中长期资金回收，用月末隔夜和 7 天逆回购补短端，属于结构调整而非放松；12 月两项合计到期 1.5 万亿，看是否加量续作。"
-    },
-    {
-      "d": "2026-12-02",
-      "t": "11 月国债买卖净投放 1500 亿，MLF 净回笼 2000 亿",
-      "dir": "neu",
-      "n": "央行公布 11 月工具投放：公开市场国债买卖净投放 1500 亿、PSL 净投放 1045 亿、MLF 净回笼 2000 亿。用买国债和 PSL 补回中期资金缺口，政策利率（隔夜 1.25%）不变，属数量微调而非降息信号。"
-    },
-    {
-      "d": "2026-12-04",
-      "t": "12 月 3 个月买断式逆回购加量续作，净投放 3000 亿",
-      "dir": "ease",
-      "n": "央行开展 8000 亿 3 个月期买断式逆回购，当月到期 5000 亿，净投放 3000 亿，扭转 11 月该工具净回笼；属于跨年流动性呵护，政策利率不变，不等于降息。"
-    },
-    {
-      "d": "2026-12-07",
-      "t": "11 月末外储 33841 亿美元，黄金储备连续 25 个月增加",
-      "dir": "neu",
-      "n": "外汇局公布外储较 10 月末（34052 亿美元）下降约 211 亿，主因 11 月美元指数上涨的估值效应；央行当月增持黄金 64 万盎司，继续“去美元化”式小步增持，不属于货币政策松紧信号。"
-    }
-  ],
-  "trackUpdates": [
-    {
-      "id": "export",
-      "v": "+23.4%（人民币计）",
-      "vn": 23.4,
-      "pn": 28.7,
-      "pv": "10 月人民币计 +28.7%（美元计 +35.2%）",
-      "rd": "2026-12-08",
-      "per": "11 月",
-      "nx": "2027-01-13",
-      "note": "11 月出口（人民币计）同比 +23.4%，比 10 月的 +28.7% 回落约 5 个点，但仍在两成以上；美元计数字本次未读到。",
-      "p": [
-        "海关总署（据央视新闻）：11 月当月进出口 4.99 万亿元，同比 +27.8%；其中<b>出口 2.89 万亿元，+23.4%</b>，进口 2.1 万亿元，+34.3%。前 11 个月进出口 49.8 万亿元，+20.8%；出口 28.87 万亿元，+18.1%；进口 20.93 万亿元，+24.6%。<br>（美元计同比本次未读到。）",
-        "<b>历史上仍属极高，但比 10 月降温。</b>10 月为人民币计 +28.7%、美元计 +35.2%，主要来自低基数（2025 年 10 月出口同比约 −1%）和芯片、存储涨价。2025 年 11 月出口已由负转正，基数抬高，所以 11 月增速回落属预期之内。",
-        "外需仍是今年中国经济“一条腿走路”的那条腿，<b>出口强掩盖内需弱</b>。进口增速（+34.3%）高于出口，主要是机电产品（前 11 个月机电进口 +35.8%）——芯片设备、存储等上游涨价和备货。",
-        "<b>最大变动项：</b>集成电路出口（前 11 个月“倍增”），机电产品进口 +35.8%。前 11 个月对美进出口 4 万亿元，+8.6%，远低于对东盟（+24.8%）。<br><b>盯：</b>1/10 中美关税休战是否续期；12 月及全年数据（预计 2027 年 1 月中旬）。"
-      ]
-    },
-    {
-      "id": "cars",
-      "v": "11 月 −24%",
-      "vn": -24,
-      "pn": -21,
-      "pv": "11/1–8 周度 −21%",
-      "rd": "2026-12-04",
-      "per": "11 月（1–30 日）",
-      "nx": "2027-01-08",
-      "note": "11 月全月乘用车零售同比 −24%，比上旬 −21% 更差；全年累计 −22%。",
-      "p": [
-        "据智通财经转载乘联分会数据：11 月 1–30 日全国乘用车零售 <b>169.3 万辆，同比 −24%</b>，较 10 月同期 +3%；1–11 月累计零售 1,667.1 万辆，同比 −22%。新能源零售 118.9 万辆，同比 −10%，渗透率 70.2%。",
-        "<b>国内很弱、出口很强。</b>全月同比 −24% 比 11 月上旬（−21%）更差，全年累计 −22%，这么大的跌幅近年少见（以旧换新退坡 + 去年基数高）。1–10 月汽车出口 973.6 万辆，+49.6%，创纪录。",
-        "汽车是社零里最大的单项。<b>车市不好，社零就不好</b>——12/15 公布的 11 月社零大概率继续被汽车拖累。新能源跌得比燃油车少，渗透率已超七成。",
-        "<b>最大变动项：</b>燃油车（新能源仅 −10%，总量 −24%）。<br><b>盯：</b>12 月年底冲量能否收窄跌幅；中央经济工作会议是否出台新的购车补贴。单一转载信源，乘联会官网确认后再核。"
-      ]
-    },
-    {
-      "id": "cpi",
-      "v": "+0.6%",
-      "vn": 0.6,
-      "pn": 0.7,
-      "pv": "10 月 +0.7%",
-      "rd": "2026-12-09",
-      "per": "11 月",
-      "nx": "2027-01-11",
-      "note": "11 月 CPI 同比 +0.6%，比 10 月回落 0.1 个点；环比由持平转为 −0.2%；核心 CPI 仍为 +0.8%。",
-      "p": [
-        "国家统计局：11 月居民消费价格指数（CPI）<b>同比 +0.6%</b>，10 月为 +0.7%；<b>环比 −0.2%</b>（10 月持平）。核心 CPI（剔除食品和能源）<b>+0.8%</b>，与上月相同。食品 −3.7%，非食品 +1.6%；服务 +1.0%。1–11 月平均 +0.9%。",
-        "<b>历史上算低。</b>2010–2019 年 CPI 平均约 2%，大部分国家的央行把 2% 当作健康目标；中国 2023–2025 年 CPI 大多在 0 附近。0.6% 比前两年好，但仍明显偏低，且比 10 月又略降。<br><b>好消息方向：</b>温和回升到 1.5–2% 是好事；回升如果主要靠油价，就不算好消息。",
-        "CPI 低说明<b>老百姓需求不足、商家不敢涨价</b>。目前的正增长主要靠汽油（油价）和电子产品涨价撑着，食品跌得更深；核心 CPI 停在 0.8%，说明需求没有明显改善。",
-        "<b>最大变动项（拉动同比）：</b><br>① 汽油 +23.7%，拉高约 0.65 个百分点<br>② 鲜菜 −23.6%，拉低约 0.47 个点；猪肉 −9.0%、鲜果 −4.3%，合计拉低约 0.24 个点<br>③ 服务 +1.0%，拉高约 0.46 个点（医疗服务 +4.2%、出行服务 +3.6%，房租 −0.6%）<br>④ 存储设备/平板/电脑/手机 +40.3%/+27.6%/+22.9%/+18.3%，合计拉高约 0.28 个点<br>⑤ 金饰由涨转跌（−8.5%），2022 年 3 月以来首次<br><b>盯：</b>核心 CPI 能否回到 1% 以上；猪肉、鲜菜何时止跌；12 月数据（预计 2027 年 1 月中旬前）。"
-      ]
-    },
-    {
-      "id": "ppi",
-      "v": "+5.3%",
-      "vn": 5.3,
-      "pn": 5.7,
-      "pv": "10 月 +5.7%",
-      "rd": "2026-12-09",
-      "per": "11 月",
-      "nx": "2027-01-11",
-      "note": "11 月 PPI 同比 +5.3%，从 10 月 52 个月高点 +5.7% 回落 0.4 个点；环比由 +0.7% 转为 −0.3%；购进价格反而升到 +8.4%。",
-      "p": [
-        "国家统计局：11 月工业生产者出厂价格指数（PPI）<b>同比 +5.3%</b>，10 月 +5.7%（52 个月来最高）；<b>环比 −0.3%</b>（10 月 +0.7%）。工业生产者<b>购进价格同比 +8.4%</b>（10 月 +7.9%），环比 +0.4%。1–11 月平均 PPI +2.9%，购进价格 +4.4%。",
-        "<b>历史上仍算高。</b>上一次这么高是 2022 年年中；2021 年 10 月的高点是 13.5%。而 2022 年 10 月到 2025 年，PPI 连续三年多为负（通缩）。11 月从高点小幅回落，但仍在 5% 以上。<br><b>好消息方向：</b>温和转正是好事；5% 以上主要靠能源推动，就是<b>成本冲击</b>，不是需求复苏。",
-        "<b>购进价格（+8.4%）比出厂价格（+5.3%）高出 3 个多点，而且差距比 10 月还大</b>，说明中游制造企业的成本压力更重、转嫁更难。PPI 高、CPI 低，仍是“上游涨价、下游卖不动”。",
-        "<b>最大变动项：</b><br>① 石油煤炭加工 +32.0%、煤炭开采 +29.9%、油气开采 +29.8%<br>② 化工原料 +17.5%、有色冶炼 +13.7%、有色采选 +10.8%<br>③ 电气机械 +5.9%、电子 +5.4%<br>上述 8 个行业合计拉高约 5.56 个点（比 10 月少 0.46 个点）；电力、汽车、医药、饮料合计拉低约 0.53 个点。购进价格里燃料动力类 +21.8%、化工原料类 +19.0%。<br><b>盯：</b>油价（11 月石油开采环比 −8.4%）；“反内卷”限产；12 月数据。注意 2026 年 PPI 已轮换基期（以 2025 年为基期）。"
-      ]
-    },
-    {
-      "id": "rare",
-      "v": "5,129.4 吨",
-      "vn": 5129.4,
-      "pn": 4386,
-      "pv": "10 月 4,386 吨",
-      "rd": "2026-12-08",
-      "per": "11 月",
-      "nx": "2027-01-13",
-      "note": "11 月稀土出口 5,129.4 吨，比 10 月多 16.9%，为 5 月以来最高；但同比仍 −6.6%，1–11 月累计 −8.5%。",
-      "p": [
-        "海关总署（据中央社、界面新闻转载）：11 月稀土出口 <b>5,129.4 吨</b>，10 月 4,386 吨，<b>环比 +16.9%</b>；2025 年 11 月为 5,493.9 吨，<b>同比 −6.6%</b>。1–11 月累计 53,226.6 吨，同比 −8.5%；累计出口金额 6.609 亿美元，同比 +47.4%。",
-        "<b>中等，回升中。</b>月度出口量受出口许可审批节奏影响，波动很大。11 月是今年 5 月以来最高的一个月，但全年累计量仍比去年少约 8.5%。<b>量少、价高</b>：金额涨了近一半，说明单价大幅上涨。",
-        "<b>稀土是北京手里最有效的反制工具。</b>出口量就是“北京放松还是收紧”的最直接信号（详见 ② 芯片博弈）。11 月量回升，与中美休战期间放宽许可的方向一致，但仍低于去年同期。对中国来说，出口多不一定是“好消息”，所以好消息方向标为“看立场”。",
-        "<b>最大变动项：</b>环比 +16.9%（审批放松）；金额累计 +47.4%（单价上涨）。<br><b>盯：</b>对美出口量；永磁体出口（本次未读到）；商务部许可审批速度；1/10 中美休战是否续期。"
-      ]
-    }
-  ],
-  "calendarEvents": [
-    {
-      "d": "2026-12-01",
-      "t": "",
-      "n": "中指 · 11 月百强房企销售",
-      "ids": [
-        "retop"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-08",
-      "t": "",
-      "n": "海关 · 11 月进出口（已公布；人民币计出口 +23.4%）",
-      "ids": [
-        "export",
-        "rare"
-      ],
-      "e": 0,
-      "pg": [
-        "p2"
-      ]
-    },
-    {
-      "d": "2026-12-08",
-      "t": "",
-      "n": "乘联会 · 11 月乘用车零售",
-      "ids": [
-        "cars"
-      ],
-      "e": 0
-    },
-    {
-      "d": "2026-12-09",
-      "t": "",
-      "n": "海关 · 11 月稀土出口 5,129.4 吨（已读到；美元计出口未核实）",
-      "ids": [
-        "rare",
-        "export"
-      ],
-      "e": 0,
-      "pg": [
-        "p2"
-      ]
-    },
-    {
-      "d": "2026-12-09",
-      "t": "09:30",
-      "n": "统计局 · 11 月 CPI / PPI",
-      "ids": [
-        "cpi",
-        "ppi"
-      ],
-      "e": 0,
-      "pg": [
-        "p8"
-      ]
-    },
-    {
-      "d": "2026-12-09",
-      "t": "14:00 美东",
-      "n": "美联储 FOMC 利率决议（北京时间 12/10 凌晨 3:00）",
-      "ids": [],
-      "pg": [
-        "p8"
-      ],
-      "e": 0
-    },
-    {
-      "d": "2026-12-11",
-      "t": "",
-      "n": "中央经济工作会议（预计 12 月中旬）",
-      "ids": [
-        "cewc"
-      ],
-      "pg": [
-        "p1",
-        "p8"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-12",
-      "t": "",
-      "n": "人民银行 · 11 月金融数据（10–15 日之间）",
-      "ids": [
-        "hhloan",
-        "m1"
-      ],
-      "e": 1,
-      "pg": [
-        "p8"
-      ]
-    },
-    {
-      "d": "2026-12-14",
-      "t": "",
-      "n": "迈阿密 G20（12/14–15）· 习特会",
-      "ids": [
-        "g20",
-        "actplan",
-        "truce",
-        "h200",
-        "aidia"
-      ],
-      "pg": [
-        "p2",
-        "p5"
-      ],
-      "e": 0
-    },
-    {
-      "d": "2026-12-15",
-      "t": "10:00",
-      "n": "统计局 · 11 月国民经济运行（社零、投资、房地产、70 城、失业率）",
-      "ids": [
-        "re70n",
-        "re70s",
-        "reinv",
-        "restart",
-        "resale",
-        "reinvt",
-        "refund",
-        "retail",
-        "unemp"
-      ],
-      "e": 0
-    },
-    {
-      "d": "2026-12-17",
-      "t": "",
-      "n": "统计局 · 分年龄组失业率",
-      "ids": [
-        "youth"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-18",
-      "t": "",
-      "n": "财政部 · 1–11 月财政收支",
-      "ids": [
-        "land",
-        "fiscal"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-18",
-      "t": "",
-      "n": "云林、花莲重新计票结果（预计）",
-      "ids": [
-        "recount"
-      ],
-      "pg": [
-        "p4"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-21",
-      "t": "09:00",
-      "n": "LPR 报价（20 日逢周日顺延）",
-      "ids": [],
-      "e": 0,
-      "pg": [
-        "p8"
-      ]
-    },
-    {
-      "d": "2026-12-25",
-      "t": "",
-      "n": "统计局 · 2027 年发布日历（预计年底前公布）",
-      "ids": [],
-      "e": 1
-    },
-    {
-      "d": "2026-12-31",
-      "t": "",
-      "n": "中指 · 12 月百强房企销售",
-      "ids": [
-        "retop"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-31",
-      "t": "",
-      "n": "五角大楼《中国军力报告》（预计年底前后）",
-      "ids": [
-        "cmpr"
-      ],
-      "pg": [
-        "p3"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2026-12-31",
-      "t": "09:30",
-      "n": "统计局 · 12 月 PMI",
-      "ids": [],
-      "e": 0
-    },
-    {
-      "d": "2027-01-02",
-      "t": "",
-      "n": "12 月共机 ADIZ 月度统计（ISW/AEI，预计）",
-      "ids": [
-        "adiz"
-      ],
-      "pg": [
-        "p4"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2027-01-03",
-      "t": "",
-      "n": "美国新国会就职（民主党控制两院）",
-      "ids": [
-        "congress",
-        "arms"
-      ],
-      "pg": [
-        "p2",
-        "p4",
-        "p5"
-      ],
-      "e": 0
-    },
-    {
-      "d": "2027-01-08",
-      "t": "",
-      "n": "乘联会 · 12 月乘用车零售（预计）",
-      "ids": [
-        "cars"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2027-01-10",
-      "t": "",
-      "n": "中美关税休战 / 50% 关联方规则暂停到期",
-      "ids": [
-        "truce"
-      ],
-      "pg": [
-        "p2",
-        "p5"
-      ],
-      "e": 0
-    },
-    {
-      "d": "2027-01-11",
-      "t": "09:30",
-      "n": "统计局 · 12 月 CPI / PPI（预计，以 2027 年发布日程为准）",
-      "ids": [
-        "cpi",
-        "ppi"
-      ],
-      "e": 1,
-      "pg": [
-        "p8"
-      ]
-    },
-    {
-      "d": "2027-01-13",
-      "t": "",
-      "n": "海关 · 12 月及全年进出口（含稀土，预计）",
-      "ids": [
-        "export",
-        "rare"
-      ],
-      "e": 1,
-      "pg": [
-        "p2"
-      ]
-    },
-    {
-      "d": "2027-01-18",
-      "t": "10:00",
-      "n": "统计局 · 四季度及全年 GDP",
-      "ids": [
-        "gdp"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2027-02-20",
-      "t": "",
-      "n": "阿里、百度季度财报（预计 2 月下旬）",
-      "ids": [
-        "capex"
-      ],
-      "pg": [
-        "p3"
-      ],
-      "e": 1
-    },
-    {
-      "d": "2027-10-15",
-      "t": "",
-      "n": "二十一大（估计）",
-      "ids": [
-        "polit",
-        "cc"
-      ],
-      "pg": [
-        "p1"
-      ],
-      "e": 1
-    }
-  ]
+  {
+   "id": "20261128-tw-beijing",
+   "date": "2026-11-29",
+   "line": "tw",
+   "title": "北京第一反应：国台办称两岸关系不因岛内政局变化而改变，未提“民意”",
+   "explainer": "国台办发言人张晗 11 月 29 日重申一个中国原则和“九二共识”，说两岸关系不会因台湾政局变化而改变。与 2018、2022 年不同，这次没有把选举结果说成“民意”。陆委会称这是“反射性回应”。北京淡化处理民进党县市席位增加。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://focustaiwan.tw/politics/202611300019"
+  },
+  {
+   "id": "20261128-tw-resign",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "国民党新竹县、彰化县党部主委请辞",
+   "explainer": "郑丽文透露新竹县长杨文科（兼新竹县党部主委）与彰化县党部主委萧景田已请辞；另有报道称台北市党部主委戴锡钦将请辞。国民党称将彻底检讨并投入立委补选。",
+   "noiseLevel": "L3",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.cna.com.tw/news/aipl/202611280222.aspx"
+  },
+  {
+   "id": "20261128-tw-voteshare",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "县市长总得票：民进党约 48.0%、国民党约 46.9%（暂定）",
+   "explainer": "本终端以中选会 22:30 暂定票数加总 22 县市长得票：民进党约 602 万票（48.0%）、国民党约 587 万票（46.9%），民进党总票数小幅超过国民党，与 2022 年国民党明显领先相比是大幅改变；正式数字待中选会审定。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.opendata.vip/tool/election2026"
+  },
+  {
+   "id": "20261128-tw-council",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "民众党议员约 30 席，达成 28 席目标",
+   "explainer": "黄国昌称民众党拿下约 30 席县市议员（上届 14 席），并将在 6 个县市成立党团，台北 6 区全数当选；小党联盟“台湾前进”是否拿到席次待确认；各党议员总席次待中选会公布。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://udn.com/news/story/125080/9908203"
+  },
+  {
+   "id": "20261128-tw-turnout",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "投票率：台北 72.1%、新北 64.3%、全国约 65%",
+   "explainer": "台北投票率约 72.1%（2022 为 67.7%），与 TVBS 选前约 72% 的估计一致；新北约 64.3%（2022 约 55.6%），高于 TVBS 估计的约 62%；全国县市长投票率约 65.0%（中选会暂定）。年轻人投票数据待确认。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.opendata.vip/tool/election2026"
+  },
+  {
+   "id": "20261128-tw-kalshi",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "台北“沈伯洋胜选差距 ≥4”：按开票结果为 No",
+   "explainer": "沈伯洋减蒋万安为 −8.03 个百分点（664,586 − 781,312，除以含小党的有效票 1,454,408），沈伯洋落败，该盘按开票结果应结算为 No；正式结算以中选会审定为准。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.opendata.vip/tool/election2026"
+  },
+  {
+   "id": "20261128-tw-ogasawara",
+   "date": "2026-11-28",
+   "line": "tw",
+   "title": "按小笠原欣幸标准：不算民进党“大赢”",
+   "explainer": "民进党县市长净增 5 席（超过“增 3–4 县市”条件），但没有拿下新北，按小笠原“增 3–4 县市并拿下新北 = 大赢”的标准不算大赢；沈伯洋 45.69% 远高于李应元 2002 年的台北低点，“李应元防线”守住；台北天玉里蒋 2,565 比沈 2,370，与全市方向一致。",
+   "noiseLevel": "L4",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.knews.com.tw/news/A6AD1876499F2F4BDCAF8F9BCABBD3E9"
+  },
+  {
+   "id": "20261201-semi-huanghearing",
+   "date": "2026-12-01",
+   "line": "semi",
+   "title": "黄仁勋本周国会受质询：今日众院闭门宣誓访谈，周四参院银行委公开听证",
+   "explainer": "黄仁勋 12 月 1 日在众院外委会和中国特设委员会接受闭门、宣誓的笔录访谈，12 月 2 日问英伟达总法律顾问，12 月 3 日参院银行委员会公开听证出口管制执行。焦点是英伟达芯片是否经东南亚流入中国，以及他与一名前 Megaspeed 女高管的关系。众院情报委员会主席已把本委员会撤出，阿联社、半岛电视台说是三个委员会，与 NPR、财富的口径不同，以后者为准。参院版 NDAA 已纳入《芯片安全法》、AI Overwatch 等条款，民主党 1 月接掌两院后调查可能拉长。",
+   "noiseLevel": "L4",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
+  },
+  {
+   "id": "20261130-semi-nvcompliance",
+   "date": "2026-11-30",
+   "line": "semi",
+   "title": "英伟达听证前加码合规：新云转售商须核验用户身份与位置",
+   "explainer": "英伟达宣布扩大出口管制合规项目：新云（neo-cloud）转售商必须用工具核验用户身份和所在地；商务部对服务中国客户的全球数据中心的许可规则，英伟达在全球范围执行；同时新设首席合规官等岗位，并表态支持国会限制芯片转移。这是黄仁勋多年反对管制的立场松动，目的是在听证前降温。",
+   "noiseLevel": "L3",
+   "actor": "英伟达",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
+  },
+  {
+   "id": "20261129-semi-hassett",
+   "date": "2026-11-29",
+   "line": "semi",
+   "title": "哈塞特：若先进芯片确已流入中国，将收紧高端芯片出口管制",
+   "explainer": "白宫国家经济委员会主任哈塞特 11 月 29 日接受 CNN 采访时说，如果先进芯片流入中国“属实”就会收紧管制，下一代芯片销售程序也会更严。他没有确认芯片已经流入，并称商务部约一年半前已把此事移交司法部。另据彭博报道，两家中国公司在上海一处与该女高管有关的数据中心安装了 Blackwell 芯片，未经官方证实。",
+   "noiseLevel": "L3",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
+  },
+  {
+   "id": "20261130-semi-gigabyte",
+   "date": "2026-11-30",
+   "line": "semi",
+   "title": "【暗线】技嘉：上海出现的 GB300 机柜序列号指向一家马来西亚买家",
+   "explainer": "一台装有 72 颗 Blackwell 的 GB300 NVL72 机柜出现在上海数据中心的记录里。技嘉说序列号追溯到 2025 年底发给一家身份不明的马来西亚买家，不清楚怎么到了中国。这是经马来西亚转运的具体证据。美国匿名官员称相关女高管与国家安全部有接触，但美国情报界没有正式认定，也没有起诉，北京否认。",
+   "noiseLevel": "L3",
+   "actor": "马来西亚",
+   "move": "counter",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/"
+  },
+  {
+   "id": "20261130-semi-robotexport",
+   "date": "2026-11-30",
+   "line": "semi",
+   "title": "商务部、海关总署公告 2026 年第 63 号：部分腿式机器人相关物项 12 月 29 日起出口管制",
+   "explainer": "北京对重载、耐极端温度、带无线电或卫星通信、高速长航程的腿式机器人整机，以及高扭矩一体化关节、灵巧手、感知导航等软件和技术实施出口许可管理，理由是“军民两用属性明显”。商务部说合规申请会予以许可，并已提前告知有出口管制对话机制的国家。这张反制牌和稀土一样，打在中国领先的硬件上。媒体报道多写成“机器人”，官方口径是“部分腿式机器人相关物项”。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html"
+  },
+  {
+   "id": "20261201-ai-computecrunch",
+   "date": "2026-12-01",
+   "line": "ai",
+   "title": "东南亚算力通道收紧，中国 AI 算力缺口扩大",
+   "explainer": "BIS 远程访问规则 11 月 19 日生效（对马来西亚、新加坡、泰国等地的数据中心设许可要求），东南亚 7 家公司 11 月 25 日被列入实体清单。据亚洲时报汇总，海外数据中心约占中国 AI 算力的 24%（进步研究所估计），瑞银估计 2027–28 年国产 GPU 供给可能比需求少 20–30%。这些是机构估计，不是官方数字。",
+   "noiseLevel": "L3",
+   "direction": "widen",
+   "tags": [],
+   "source": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/"
+  },
+  {
+   "id": "20261201-cn-yehanbing",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "四川原副省长叶寒冰受贿 2.43 亿余元，一审被判死缓",
+   "explainer": "重庆五中院判处四川省政府原副省长、省公安厅原厅长叶寒冰死刑缓期二年执行、剥夺政治权利终身、没收个人全部财产，认定他 2000–2025 年受贿折合 2.43 亿余元。2 亿多元判死缓符合近年对大额受贿“虎”的量刑尺度，政法系统反腐仍在持续。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-01/10740815.shtml"
+  },
+  {
+   "id": "20261129-cn-provsec",
+   "date": "2026-11-29",
+   "line": "cn",
+   "title": "四省新一届省委一次全会：莫高义（云南）、罗文（河北）、赵龙（福建）、王志军（湖南）当选书记",
+   "explainer": "11 月 29 日，云南、河北、福建、湖南的新一届省委第一次全会选出书记，福建同时选出纪委书记史文斌。省级换届逐步完成，为明年二十一大的人事格局打底。湖南一条只核实到人民网标题。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://www.news.cn/politics/20261129/4461b4a549ef4ffc8229049f4a28cf25/c.html"
+  },
+  {
+   "id": "20261201-cn-zhude",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "习近平在纪念朱德诞辰 140 周年座谈会讲话：重申党指挥枪、建军百年目标",
+   "explainer": "七常委全部出席，赵乐际主持。讲话强调“坚持党对人民军队的绝对领导”“如期实现建军一百年奋斗目标”，同时讲“一体推进不敢腐不能腐不想腐”。在军队高层连续被查的背景下，这是再次强调政治忠诚，没有提科技自立和台湾。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261201/b99124cf71aa4c9582722da2b7a5b611/c.html"
+  },
+  {
+   "id": "20261201-cn-qiushi",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "《求是》第 23 期刊发习近平文章：网络生态治理，整治新技术滥用",
+   "explainer": "文章题为《使互联网成为思想引领、道德培育、文化传承的重要阵地》，要求“深入整治技术滥用误用问题”“完善分级分类的新技术新应用安全监管机制”，并点名人工智能等新技术。重点是管内容、管平台和自媒体，AI 被放在安全监管框架里讲，不是讲算力或发展。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+  },
+  {
+   "id": "20261130-tw-ccgpatrol",
+   "date": "2026-11-30",
+   "line": "tw",
+   "title": "选后两天，中国海警两船巡逻台湾东部海域",
+   "explainer": "台湾海巡侦获两艘中国海警船，分别在绿岛以东 186 海里、兰屿以东 53 海里。中方称是“例行”执法巡查，这是 6 月以来公开宣布的至少第 7 次东部巡逻。台湾海委会称违反国际法，台方官员认为中方在演练海上封锁。",
+   "noiseLevel": "L3",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.asiaone.com/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol"
+  },
+  {
+   "id": "20261130-tw-songtao",
+   "date": "2026-11-30",
+   "line": "tw",
+   "title": "宋涛在北京会见国民党副主席张荣恭，金门县长当选人陈玉珍同行",
+   "explainer": "宋涛称统一大势“不会因台湾岛内政治变化而改变”，愿与国民党等在“九二共识”、反“台独”基础上合作。败选后国共沟通照常进行。沈伯洋称立委身份访陆不受县长报备规定约束是法律漏洞，应补齐（该说法来源为非主流媒体）。",
+   "noiseLevel": "L3",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.chinanews.com.cn/gn/2026/11-30/10740313.shtml"
+  },
+  {
+   "id": "20261130-tw-kmt",
+   "date": "2026-11-30",
+   "line": "tw",
+   "title": "郑丽文取消访英，暂不改组、不辞职",
+   "explainer": "国民党丢台中后，郑丽文取消原定 12 月 1 日起的英国行，决定暂不改组团队，也无意辞职。副主席兼秘书长李乾龙选举当天请辞，暂被慰留，党内有人要求她下台。领导层稳不稳，关系到 2028 年前的蓝营路线和两岸互动。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://world.storm.mg/articles/1186239"
+  },
+  {
+   "id": "20261201-dip-kimjongun",
+   "date": "2026-12-01",
+   "line": "dip",
+   "title": "金正恩国事访问中国，习近平举行欢迎仪式并会谈",
+   "explainer": "12 月 1 日习近平在人民大会堂为金正恩举行欢迎仪式并会谈，距迈阿密 G20（12 月 14–15 日）约两周。北京在与特朗普会面前先巩固对朝关系，半岛议题可能成为中美谈判筹码。会谈内容官方全文还没出来。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-01/10740711.shtml"
+  },
+  {
+   "id": "20261201-semi-huanghouse",
+   "date": "2026-12-01",
+   "line": "semi",
+   "title": "黄仁勋众院闭门宣誓访谈约 12 小时：议员称其承认部分芯片“被转运到中国”",
+   "explainer": "黄仁勋 12 月 1 日接受众院外委会和中国特别委员会闭门质询。民主党众议员米克斯声明称黄“宣誓承认部分英伟达芯片已被转运到中国”，穆勒纳尔称他放弃了“走私是假新闻”的说法，马斯特批评其“故意视而不见”；这一“承认”仅来自议员转述，黄的书面开场陈述仍称公司未向其认为会转运的客户出售受限芯片。米克斯还称白宫曾向英伟达募捐舞厅款项、随后放行 H200，属其单方说法，未经证实。国会监督正从企业合规转向追问政府放行决定。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.malaymail.com/news/world/2026/12/02/nvidias-jensen-huang-admits-some-chips-were-diverted-to-china-says-us-lawmaker/245676"
+  },
+  {
+   "id": "20261202-semi-dojsubpoena",
+   "date": "2026-12-02",
+   "line": "semi",
+   "title": "据报道司法部就芯片走私案向英伟达发传票，公司定位为“信息来源而非调查对象”",
+   "explainer": "据路透、彭博报道（经 iTech Post 转述，未获司法部公开确认），司法部在多起对华芯片走私调查中向英伟达发出传票索取资料，英伟达被视为证人而非目标；英伟达总法律顾问同日接受众院委员会质询。这意味着 Megaspeed 等转运案的刑事调查在扩大取证，企业内部销售记录将成为关键证据。",
+   "noiseLevel": "L2",
+   "actor": "司法部",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.itechpost.com/articles/237941/20261202/jensen-huang-faces-growing-congressional-hearing-scrutiny-over-nvidia-national-security-controversy.htm"
+  },
+  {
+   "id": "20261202-semi-megaspeedali",
+   "date": "2026-12-02",
+   "line": "semi",
+   "title": "【暗线】据报道 Megaspeed 内部记录涉 133 亿美元受限英伟达硬件交易，含阿里新加坡子公司合同",
+   "explainer": "据 Arabian Post 单一信源报道，新加坡 Megaspeed 内部记录显示 2024–2025 年约 133 亿美元涉受限英伟达硬件的合同审批，其中包括与阿里巴巴新加坡子公司的算力协议，并涉及马来西亚子公司的 GB300 订单；报道本身也注明这是合同总额而非实际出货，且未证实芯片进入中国，阿里否认非法转运。另有报道称该公司一名前高管因疑似与国家安全部有关联而受美情报部门关注——未经证实。美司法部与 BIS 已于 11 月 16 日公开确认对 Megaspeed 的刑事调查。",
+   "noiseLevel": "L2",
+   "actor": "阿里",
+   "move": "counter",
+   "dir": "bj-acquire",
+   "loophole": "子公司",
+   "tags": [],
+   "source": "https://thearabianpost.com/megaspeeds-13-3-billion-dealings-include-alibaba-linked-ai-contracts/"
+  },
+  {
+   "id": "20261202-ai-deepinfer",
+   "date": "2026-12-02",
+   "line": "ai",
+   "title": "DeepSeek 开源昇腾生产级推理代码 DeepInfer",
+   "explainer": "DeepSeek 开源了在华为昇腾 950 上承载 V4.1 Flash 线上流量的推理代码（算子、通信、内存管理、调度），Apache 2.0 许可，同时支持英伟达 Blackwell。等于给昇腾补上了一块类 CUDA 的成熟软件栈，其他公司可用国产卡部署同等质量的 DeepSeek 模型，降低对英伟达的依赖。",
+   "noiseLevel": "L3",
+   "direction": "narrow",
+   "tags": [],
+   "source": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
+  },
+  {
+   "id": "20261201-tw-statedept",
+   "date": "2026-12-01",
+   "line": "tw",
+   "title": "美国务院：台湾人民须能免于北京恐吓和胁迫行使民主权利",
+   "explainer": "针对选后中国海警在台湾东部海域巡逻，美国国务院以未具名发言人声明称北京做法是“蓄意胁迫”，要求北京停止对台军事、外交和经济施压，并反对单方面改变现状；国台办朱凤莲回应称不允许任何人以民主为借口分裂国家。核实差异：路透标题“free from Chinese intimidation”是改写，原话为“free from Beijing's intimidation and coercion”。",
+   "noiseLevel": "L3",
+   "tags": [
+    "us"
+   ],
+   "source": "https://focustaiwan.tw/politics/202612020004"
+  },
+  {
+   "id": "20261201-tw-mnd",
+   "date": "2026-12-01",
+   "line": "tw",
+   "title": "台防务部门：暂未见解放军准备大规模演习迹象，正评估福建民船两栖登陆演练",
+   "explainer": "台湾防务部门情报官员称目前“没有异常迹象”，但在评估福建大成湾以民船参与的两栖登陆演练。11-30 06:00 至 12-01 06:00 侦获共舰 7 艘、公务船 1 艘、共机 6 架次（4 架次逾越中线）。选后军事压力暂维持常态，民船动员是值得盯的登陆能力信号。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://focustaiwan.tw/politics/202612010012"
+  },
+  {
+   "id": "20261202-cn-shenxiaoming",
+   "date": "2026-12-02",
+   "line": "cn",
+   "title": "湖南省委原书记沈晓明被查",
+   "explainer": "十四届全国人大社会建设委员会副主任委员、湖南省委原书记沈晓明涉嫌严重违纪违法，接受中央纪委国家监委审查调查；他 10 月 24 日已被免去湖南省委书记职务。继陈吉宁之后又一名卸任不久的省委书记落马，打虎持续指向现任/新近中央委员层级（通报未写明其中委身份）。",
+   "noiseLevel": "L4",
+   "tags": [],
+   "source": "https://thepaper.cn/newsDetail_forward_34609436"
+  },
+  {
+   "id": "20261202-cn-wanglixia",
+   "date": "2026-12-02",
+   "line": "cn",
+   "title": "内蒙古原主席王莉霞受贿 1.44 亿余元，一审被判无期",
+   "explainer": "大庆市中级人民法院一审以受贿罪判处王莉霞无期徒刑、剥夺政治权利终身、没收个人全部财产；法院认定其有重大立功表现、认罪悔罪，依法从轻。属于既有案件走完司法程序，延续“大额受贿+立功减档”的量刑模式。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://thepaper.cn/newsDetail_forward_34608797"
+  },
+  {
+   "id": "20261201-cn-nmggx",
+   "date": "2026-12-01",
+   "line": "cn",
+   "title": "王伟中、陈刚分别当选内蒙古、广西新一届党委书记",
+   "explainer": "内蒙古、广西新一届自治区党委一次全会选举王伟中、陈刚为书记，继云南、河北、福建、湖南之后，省级换届进入书记确认阶段；均为原职连任性质的换届选举，不是新任命。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://cpc.people.com.cn/n1/2026/1201/c64387-40843578.html"
+  },
+  {
+   "id": "20261201-dip-schumer",
+   "date": "2026-12-01",
+   "line": "dip",
+   "title": "参院民主党推选舒默为 2027 年新国会多数党领袖（据 NBC）",
+   "explainer": "据 NBC 直播报道标题，参院民主党 12 月 1 日推选舒默为下届多数党领袖（未见计票细节，待核实）。民主党 1 月 3 日接管两院后，黄仁勋/英伟达、白宫放行 H200 及出口管制执行很可能成为监督听证重点，众院外委会、中国特别委员会已在铺垫。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"
+  },
+  {
+   "id": "20261202-semi-dojmegaspeed",
+   "date": "2026-12-02",
+   "line": "semi",
+   "title": "【暗线】司法部加紧推进 Megaspeed 走私案，可能数周内起诉相关人员",
+   "explainer": "据 CNN 援引匿名知情人士，检方正加紧推动对新加坡 Megaspeed 相关人员的起诉，指其把英伟达芯片转给“与中国国家有关联的公司”，其一名前高管被怀疑与中国情报部门有联系；报道未提国家安全部，目前也没有新的起诉书。司法部长布兰奇公开表示黄仁勋本人没有刑事责任。若起诉书落地并写明国家背景，将是“暗线获取”首次进入司法文件。",
+   "noiseLevel": "L3",
+   "actor": "司法部",
+   "move": "policy",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.yahoo.com/news/us/articles/justice-department-intensifies-criminal-probe-181321671.html"
+  },
+  {
+   "id": "20261202-ai-budgetshift",
+   "date": "2026-12-02",
+   "line": "ai",
+   "title": "据路透：腾讯、阿里、字节考虑把 2027 年英伟达预算转向国产芯片",
+   "explainer": "路透援引四名匿名知情人士称，美方 11 月收紧海外数据中心远程算力规则后，腾讯考虑把原计划至少 300 亿元的英伟达采购预算最多一半转给华为、寒武纪、燧原等，阿里 20 吉瓦数据中心目标可能下调；各公司未回应，未经证实。另据转述，BIS 12 月 1 日发布的指引要求已在提供此类服务的运营方在 2027-02-17 前取得授权（BIS 原文本次未能打开核实）。短期是中国大厂算力缺口扩大，长期是国产卡和 CANN 生态被动加速。",
+   "noiseLevel": "L3",
+   "direction": "widen",
+   "tags": [],
+   "source": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+  },
+  {
+   "id": "20261201-semi-mofcomadvisory",
+   "date": "2026-12-01",
+   "line": "semi",
+   "title": "商务部驳斥美国务院、国土安全部、贸易代表办公室联合发布的“中国商业风险提示”",
+   "explainer": "美东时间 11 月 30 日，美国三部门就中国今年出台的部分法律法规发布商业风险提示，提醒企业在华经营风险。商务部发言人 12 月 1 日称这是对中国营商环境的“污蔑抹黑”，依法合规企业“完全不用担心”，并敦促美方停止单边限制措施。这是迈阿密 G20 前的口水战，暂无实际反制动作。",
+   "noiseLevel": "L2",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.thepaper.cn/newsDetail_forward_34602798"
+  },
+  {
+   "id": "20261202-tw-kmtchair",
+   "date": "2026-12-02",
+   "line": "tw",
+   "title": "郑丽文为地方选举失利道歉，表示将带领国民党走到 2028",
+   "explainer": "据中央社，国民党主席郑丽文 12 月 2 日为选举受挫道歉，但表态继续领导政党迎战 2028；同日国民党与民众党在嘉义市补选启动合作。她不辞职意味着蓝营的两岸路线短期不变，国共沟通渠道照常。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://focustaiwan.tw/society/202612020001"
+  },
+  {
+   "id": "20261203-semi-huangsenate",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "黄仁勋参院银行委公开听证：承认含英伟达芯片的系统曾被走私入华，但否认明知",
+   "explainer": "黄仁勋作为唯一证人出席“出口管制监督”听证逾三小时，承认供应链下游存在“泄漏”、含英伟达芯片的系统曾被转运到中国，但坚称公司未明知向转运方销售；他承认 Megaspeed 早在 2025 年 6 月就被法务总长列入“禁止发货”名单，并承诺向委员会提交新加坡、马来西亚等东南亚销售与出货明细。沃伦称其此前“无转运”说法不实、若有犯罪应被起诉，并提出委员会可表决公开出口许可证；“Megaspeed 购入逾 46 亿美元芯片”系沃伦的说法，与此前路透所称内部记录 133 亿美元交易口径不同，均未经官方文件证实。部分媒体标题写“承认走私”，正文则是“否认知情、归咎下游”，两者有出入。",
+   "noiseLevel": "L4",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+  },
+  {
+   "id": "20261203-semi-spylink",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "【暗线】听证追问一名据报道与中国情报有关的前 Megaspeed 高管",
+   "explainer": "议员追问黄仁勋与一名据报道与中国情报机构有关联的前 Megaspeed 高管的往来（该人曾求职英伟达对华政府关系岗位，未获聘），肯尼迪参议员问黄是否是中国情报机构的“首要目标”。黄称不认为对方是情报人员、未向其透露敏感信息、也从未获美国政府就此人做简报。情报关联目前只是媒体报道，未见司法部起诉书或实体清单提及国家安全部，未经证实。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
+  },
+  {
+   "id": "20261203-semi-nvfleet",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "英伟达在听证中亮出合规新措施：董事会国安委员会 + 芯片定位核验技术",
+   "explainer": "黄仁勋开场陈述称已设新的合规岗位、董事会层面的国家安全与出口管制委员会，并推出“Fleet Intelligence”技术核验芯片身份与位置、组建全球情报团队盯防转运。这与国会正推动的《芯片安全法》（要求出口芯片具备位置核验）方向一致，英伟达等于先行自我加码以缓和立法压力；但法务总长与黄仁勋对“谁负责合规”说法不一，被众院议员批评“没人真正负责”。",
+   "noiseLevel": "L3",
+   "actor": "英伟达",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
+  },
+  {
+   "id": "20261203-semi-lutnicksubpoena",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "参院银行委酝酿对卢特尼克发传票；据 CBS 报道其可能曾干预走私调查，未经证实",
+   "explainer": "听证中蒂利斯参议员多次要求就传唤商务部长卢特尼克的传票进行表决，主席斯科特则表示卢特尼克可能拖到下届国会；卢特尼克的听证此前已排期。据 CBS 报道，卢特尼克可能曾阻挠对英伟达芯片走私的调查，此为单一媒体报道、未经证实。若 1 月民主党掌控两院，对商务部出口管制执行的监督会更强。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
+  },
+  {
+   "id": "20261203-semi-mfahuang",
+   "date": "2026-12-03",
+   "line": "semi",
+   "title": "外交部回应“黄仁勋承认芯片运到中国”：立场一贯",
+   "explainer": "外交部发言人毛宁在例行记者会上被问及黄仁勋承认部分芯片被运到中国时说“具体情况我不了解”，并称中方对美国对华芯片出口管制的立场是一贯的。北京回避走私细节、维持反对管制的既有口径，没有新的反制动作。",
+   "noiseLevel": "L2",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261203_12072584.shtml"
+  },
+  {
+   "id": "20261204-ai-ifpcompute",
+   "date": "2026-12-04",
+   "line": "ai",
+   "title": "智库估算：中国约 23% AI 算力来自海外，东南亚通道收紧后 2027 新增算力或减半",
+   "explainer": "据 ABC 引述美国智库进步研究所（IFP）估算，中国到 2026 年底自产算力约相当于 170 万张 H100，2027 年再增约 130 万张，而美国 2027 年新增量是其 50 倍以上；中国约 23% 的 AI 算力来自海外租用，其中约 75% 在东南亚。IFP 认为美国商务部对东南亚等地的新许可要求可能让中国 2027 年新增算力减半。数字为智库估算，非官方数据。",
+   "noiseLevel": "L3",
+   "direction": "widen",
+   "tags": [],
+   "source": "https://www.abc.net.au/news/2026-12-04/china-ai-nvidia-compute-power-us-chip-export-controls/107457862"
+  },
+  {
+   "id": "20261203-ai-deepseekulanqab",
+   "date": "2026-12-03",
+   "line": "ai",
+   "title": "据微博单一信源：DeepSeek 拟在乌兰察布建吉瓦级算力中心、用逾 16 万张昇腾卡",
+   "explainer": "Wccftech 援引一条微博称，DeepSeek 正在内蒙古乌兰察布规划吉瓦级数据中心，计划部署 16 万张以上华为昇腾加速卡，投产或拖到 2027–2028 年。信源只是一条未署名的社交媒体帖子，DeepSeek 与华为均未证实；若属实，说明头部模型公司在把训练与推理整体迁到国产算力上，与本周 DeepSeek 开源昇腾推理代码相呼应。",
+   "noiseLevel": "L2",
+   "direction": "narrow",
+   "tags": [],
+   "source": "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/"
+  },
+  {
+   "id": "20261204-semi-nvnt10q",
+   "date": "2026-12-04",
+   "line": "semi",
+   "title": "英伟达延迟提交季报：董事会独立调查涵盖黄仁勋与前 Megaspeed 高管关系及出口管制违规",
+   "explainer": "英伟达向 SEC 递交 NT 10-Q（12-04 由 CFO 克雷斯签署），称董事会 11-08 起委托外部律师调查黄仁勋与一名前 Megaspeed 高管的关系、前全球现场业务执行副总裁 Ajay Puri 与超微一名前销售负责人的关系，以及是否违反出口管制规则；公司承认“高层未树立恰当基调”的重大内控缺陷，并撤回对上年内控有效性结论的依赖，还在复查台湾境内受管制产品的出货。这是英伟达首次在监管文件中把走私争议写成公司治理问题。核对：部分媒体称 Puri 为“前销售主管”，文件原文职务是全球现场业务执行副总裁。",
+   "noiseLevel": "L4",
+   "actor": "英伟达",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+  },
+  {
+   "id": "20261206-semi-blanche",
+   "date": "2026-12-06",
+   "line": "semi",
+   "title": "司法部长布兰奇：未发现英伟达或黄仁勋犯罪，调查聚焦下游转运；一年半已起诉 17 人",
+   "explainer": "布兰奇 12-06 接受 CBS《面对国家》和 NBC《与媒体见面》采访，称目前没有证据显示黄仁勋或英伟达犯罪，但“若发现英伟达任何人犯罪都会起诉”，也否认司法部在调查卢特尼克延迟把 Megaspeed 列入实体清单一事。被问到前 Megaspeed 高管是否为中国情报人员，他答“据我所知不是”，但未排除。核对差异：据 Newsweek 转述，“17 人”指过去一年半所有出口管制违规起诉；另一保守派网站写成“6 宗芯片走私案共 17 名被告”，两种口径不一，以前者为准。",
+   "noiseLevel": "L3",
+   "actor": "司法部",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.newsbeep.com/838277/"
+  },
+  {
+   "id": "20261206-semi-kennedy",
+   "date": "2026-12-06",
+   "line": "semi",
+   "title": "共和党参议员肯尼迪：国会或剥夺卢特尼克的出口管制权，转交贝森特或鲁比奥",
+   "explainer": "肯尼迪在 CNN 称“卢特尼克有些事需要解释”，若解释不了，国会可能把出口管制权从商务部移交财政部或国务院；蒂利斯称卢特尼克“该走人”，民主党范霍伦表示会考虑卡商务部拨款（他明年 1 月可能主掌商务拨款小组）。卢特尼克定于 12-17 出席参院银行委。两党同时施压，意味着新国会开局后 BIS 执法体制本身可能被改。尚无正式法案。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.newsbeep.com/838277/"
+  },
+  {
+   "id": "20261204-semi-mfa",
+   "date": "2026-12-04",
+   "line": "semi",
+   "title": "外交部回应黄仁勋“中共威胁美国国安”言论：反对把经贸科技问题泛安全化",
+   "explainer": "路透就黄仁勋在国会称中共威胁美国国家安全、同时主张继续对华出售旧款芯片提问，发言人郭嘉昆称中方“反对以意识形态划线，将经贸科技问题政治化、泛安全化”，同日还批评“滥用出口管制”“构筑科技铁幕”。仍是既有口径，没有新的反制措施。",
+   "noiseLevel": "L2",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.fmprc.gov.cn/web/fyrbt_673021/202612/t20261204_12073436.shtml"
+  },
+  {
+   "id": "20261207-cn-politburo",
+   "date": "2026-12-07",
+   "line": "cn",
+   "title": "政治局会议部署 2027 年经济工作；二十届中纪委七次全会定于 1 月 11–13 日",
+   "explainer": "习近平主持政治局会议，延续“稳中求进”、更加积极有效的财政政策和适度宽松的货币政策，要求“努力稳住房地产市场”，并听取中纪委 2027 年反腐工作汇报，强调“把反腐败向纵深推进”、做好换届纪律。通稿没有出现“人工智能”和国防军队的表述。这为本月中央经济工作会议定调，也意味着 2027 年反腐节奏不变、并与二十一大换届挂钩。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+  },
+  {
+   "id": "20261206-cn-mengqingfeng",
+   "date": "2026-12-06",
+   "line": "cn",
+   "title": "公安部原副部长孟庆丰被查",
+   "explainer": "中纪委国家监委 12-06 通报，公安部原党委委员、副部长孟庆丰涉嫌严重违纪违法接受审查调查。他曾任公安部经侦局（证券犯罪侦查局）局长，2020 年前后卸任，离职数年后被查，属“退休不免责”。是否为中央委员或候补未见官方通稿写明。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.bjnews.com.cn/detail/1796544645129079.html"
+  },
+  {
+   "id": "20261204-cn-dangwai",
+   "date": "2026-12-04",
+   "line": "cn",
+   "title": "习近平主持党外人士座谈会，就 2027 年经济工作征求意见",
+   "explainer": "新华社 12-07 报道，中共中央 12-04 在中南海召开党外人士座谈会，习近平称经济“总体平稳、稳中有进”，要求各民主党派围绕“十五五”、新质生产力和全国统一大市场建言，并提到做好“政治交接”。这是中央经济工作会议前的固定程序，说明会议即将召开。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://politics.gmw.cn/2026-12/07/content_39142718.htm"
+  },
+  {
+   "id": "20261204-tw-armsale",
+   "date": "2026-12-04",
+   "line": "tw",
+   "title": "特朗普谈 140 亿美元对台军售：“我们会做决定”，未给时间表",
+   "explainer": "特朗普 12-04 在里根总统图书馆被记者追问何时批准约 140 亿美元对台军售，只说“我们会做决定”。这笔军售在 5 月北京峰会后已拖了半年多，特朗普承认曾与习近平谈过对台军售；G20 迈阿密峰会前继续悬置，台北未见正式回应。",
+   "noiseLevel": "L3",
+   "tags": [
+    "us"
+   ],
+   "source": "https://focustaiwan.tw/politics/202612050004"
+  },
+  {
+   "id": "20261207-dip-tusk",
+   "date": "2026-12-07",
+   "line": "dip",
+   "title": "波兰总理图斯克 12 月 7–9 日访华，德国外长同日来华举行战略对话",
+   "explainer": "外交部宣布波兰总理图斯克正式访华、习近平将会见；德国外长瓦德富尔 12-07 访华并举行第九轮中德外交与安全战略对话。G20 迈阿密峰会前一周北京密集接待欧洲国家，意在稳住对欧关系、对冲中美议程。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://www.fmprc.gov.cn/web/fyrbt_673021/202612/t20261204_12073436.shtml"
+  },
+  {
+   "id": "20261208-semi-teter",
+   "date": "2026-12-08",
+   "line": "semi",
+   "title": "英伟达总法律顾问国会证词公布：2020 年为过中国并购审查做出“非公开”承诺",
+   "explainer": "众议院公布英伟达总法律顾问蒂姆·特特的闭门证词笔录：为让中国监管机构批准收购迈络思（Mellanox），英伟达同意把迈络思工程团队留在以色列，以免中国客户断供；他称该条款“非公开，但不对国会保密”。此前路透报道他还在闭门问询中说，阿里、字节（腾讯、百度或也在内）曾就商务部拟议的对华售芯“护栏”条件提供反馈。外委会主席马斯特、中国特设委员会主席穆勒纳尔称英伟达是否具备基本出口管制合规体系存在“真实疑问”；黄仁勋预计本周四赴众院情报委闭门作证，卢特尼克 12 月 17 日出席参院银行委。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "",
+   "tags": [],
+   "source": "https://krmg.com/2026/12/08/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/"
+  },
+  {
+   "id": "20261208-tw-bennetcurtis",
+   "date": "2026-12-08",
+   "line": "tw",
+   "title": "两党参议员联名催国防部、国务院放行 140 亿美元对台军售及 13 亿援台资金",
+   "explainer": "民主党参议员贝内特与共和党参议员柯蒂斯 12 月 7 日致函赫格塞斯和鲁比奥，要求启用 3 亿美元对外军事融资、10 亿美元“台湾安全合作倡议”资金，并向国会通知约 140 亿美元对台军售；信中称迟迟不办“削弱第一岛链的拒止威慑”。这说明军售被当作对华谈判筹码的担忧已跨党派，1 月新国会开张后压力会更大。五角大楼和国务院未回应（据 Semafor 报道，经 Wisevoter 转述）。",
+   "noiseLevel": "L3",
+   "tags": [
+    "us"
+   ],
+   "source": "https://wisevoter.com/world/us/2026/12/08/senators-urge-release-taiwan-weapons-funds"
+  },
+  {
+   "id": "20261208-semi-megaspeedindict",
+   "date": "2026-12-08",
+   "line": "semi",
+   "title": "【暗线】司法部公开追加起诉书：一名中国电子公司 CEO 被控代 Megaspeed 把英伟达 AI 服务器转运入华",
+   "explainer": "这是 3 月那起约 25 亿美元超微服务器转运案的新版起诉书，新增被告是一家中国电子公司的 CEO，据称人在中国、未被羁押；法庭文件称其公司与 Megaspeed 及中国军方有关联，起诉书称 Megaspeed 名为云服务、实为转运渠道。目前报道只提到“中国军方”关联，未提到国家安全部；起诉书也未点名或指控那位被报道有情报背景的前 Megaspeed 高管，北京方面称间谍说法“毫无根据”。",
+   "noiseLevel": "L4",
+   "actor": "司法部",
+   "move": "policy",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+  },
+  {
+   "id": "20261208-semi-nvhouseintel",
+   "date": "2026-12-08",
+   "line": "semi",
+   "title": "据报道黄仁勋本周四将出席众院情报委员会闭门听证，英伟达季报展延期限 12 月 9 日到期",
+   "explainer": "继 12 月 3 日参院公开听证后，国会监督转入情报委员会闭门环节，焦点可能是 Megaspeed 与情报关联问题。英伟达已披露内控存在重大缺陷、需在 12 月 9 日前补交季报。以上据 Decrypt 援引彭博报道，听证安排未经官方公告证实。",
+   "noiseLevel": "L2",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "",
+   "tags": [],
+   "source": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang"
+  }
+ ],
+ "twNews": [
+  {
+   "id": "r-tao-tw",
+   "d": "11-29",
+   "src": "联合报",
+   "k": "all",
+   "t": "国台办回应选举：重申一中与九二共识",
+   "g": "国台办发言人张晗称“注意到了有关情况”，称和平、发展、交流、合作是岛内主流民意；并说无论岛内政治格局怎么变，都挡不住统一大势，将坚决打击台独、反对外部势力干涉。陆委会则呼吁北京务实面对选举结果。",
+   "u": "https://udn.com/news/story/7331/9908668"
+  },
+  {
+   "id": "r-yunlin-recount",
+   "d": "11-29",
+   "src": "NOWNEWS",
+   "k": "all",
+   "t": "云林只差 173 票，张嘉郡声请验票",
+   "g": "刘建国以 178,357 票对 178,184 票险胜，另有 8 千多张无效票。张嘉郡凌晨向雲林地院声请重新计票，法院已查封 638 个投开票所约 35.6 万张选票，最快 30 日起验票，20 天内完成。",
+   "u": "https://www.nownews.com/news/6896663"
+  },
+  {
+   "id": "r-kmt-review",
+   "d": "11-29",
+   "src": "东网",
+   "k": "all",
+   "t": "郑丽文：彻底检讨，批司法介入；赴英与中常会撞期惹议",
+   "g": "国民党失 1 都 5 县市。郑丽文称将对全台选区彻底检讨，并批评本次是民主化以来司法介入最粗暴的一次，点名宜兰、彰化、新竹；对台中败选未提。她 12/2 赴英与选后首次中常会撞期，被质疑逃避检讨。",
+   "u": "https://hk.on.cc/hk/bkn/cnt/news/20261129/bkn-20261129090013619-1129_00822_001.html"
+  },
+  {
+   "id": "r-reuters",
+   "d": "11-28",
+   "src": "路透（经 NTD 转载）",
+   "k": "all",
+   "t": "民进党输台北但全台县市长增至至少 9 席",
+   "g": "路透指民进党县市长从 2022 年的 5 席增至至少 9 席，夺回台中，六都蓝绿各三。蒋万安连任台北，沈伯洋认输并称民主值得信任；选前一天解放军 33 架次军机、8 艘舰艇绕台。",
+   "u": "https://www.ntd.com/taiwans-ruling-party-concedes-taipei-mayoral-race-but-makes-gains-in-local-elections_1187937.html"
+  },
+  {
+   "id": "r-aljazeera",
+   "d": "11-28",
+   "src": "半岛电视台",
+   "k": "tpe",
+   "t": "国民党蒋万安连任台北市长",
+   "g": "半岛电视台报道蒋万安击败遭北京点名批评的沈伯洋连任，并提到国民党主席郑丽文 4 月曾与习近平会面，选举被视为 2028 前哨。",
+   "u": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+  },
+  {
+   "id": "r-chinatimes",
+   "d": "11-28",
+   "src": "中国时报",
+   "k": "ref",
+   "t": "中时自评封关民调最贴近双北结果",
+   "g": "中时称其台北封关蒋+7（实际+8.03）、新北李+3.6（实际+2.96）与结果高度吻合；同时点名信民协会（戴立安）台北沈+14.8、新北苏+13.1 严重失准、低估国民党。属媒体自评，需自行判断。",
+   "u": "https://www.chinatimes.com/realtimenews/20261128004196-260407"
+  },
+  {
+   "id": "r-setn",
+   "d": "11-28",
+   "src": "三立新闻网",
+   "k": "ref",
+   "t": "学者：选前民调为何测不到真实意向",
+   "g": "三位政治学者认为不少民调带宣传目的，加上“沉默螺旋”转向（如今是蓝营支持者较不愿表态）、诈骗导致人际信任下降、接电话率低，使民调失准，方法需技术调整。",
+   "u": "https://www.setn.com/news/1946543"
+  },
+  {
+   "id": "r-ltn-poll",
+   "d": "11-28",
+   "src": "自由时报",
+   "k": "tpe",
+   "t": "传戴立安未公布的台北封关民调已转为蒋领先",
+   "g": "评论员张禹宣称戴立安私下透露未公布的台北封关民调已是蒋领先 3–8 个百分点，并归因于光电、索罗斯等议题发酵；属二手说法，未经证实。",
+   "u": "https://news.ltn.com.tw/news/politics/breakingnews/5656941"
+  },
+  {
+   "id": "r-knews",
+   "d": "11-28",
+   "src": "知新闻",
+   "k": "tpe",
+   "t": "台北投票率破 7 成，蒋万安赢 10 个行政区",
+   "g": "台北市长投票率约 72.1%、居全台之冠；沈伯洋只在士林、大同领先，文山区蒋领先逾 21 个百分点；分析认为绿营在台北仍难突破约 45% 的天花板。",
+   "u": "https://www.knews.com.tw/news/A6AD1876499F2F4BDCAF8F9BCABBD3E9"
+  },
+  {
+   "id": "r-udn-shen",
+   "d": "11-28",
+   "src": "联合报",
+   "k": "tpe",
+   "t": "沈伯洋 45.69% 未破陈水扁纪录，仍是民进党台北次佳",
+   "g": "联合报指沈伯洋得票率 45.69%，未超过陈水扁 1994 年 45.91% 的纪录，但为民进党台北市长史上次佳；投票率 72.14%。",
+   "u": "https://udn.com/news/story/125078/9908281"
+  },
+  {
+   "id": "r-udn-tpp",
+   "d": "11-28",
+   "src": "联合报",
+   "k": "all",
+   "t": "民众党议员席次翻倍至约 30 席",
+   "g": "黄国昌称民众党拿下约 30 席县市议员（上届 14 席），将在台北、新北、台中、新竹市、新竹县、彰化 6 地成立党团；台北 6 区全数当选，成为议会关键少数。",
+   "u": "https://udn.com/news/story/125080/9908203"
+  },
+  {
+   "id": "r-cna-kmt",
+   "d": "11-28",
+   "src": "中央社",
+   "k": "all",
+   "t": "郑丽文：彻底检讨，续战立委补选",
+   "g": "郑丽文称失利不只是司法介入所致，地方整合与团结是必须面对的课题；新竹县长杨文科（县党部主委）与彰化县党部主委萧景田已请辞党职。",
+   "u": "https://www.cna.com.tw/news/aipl/202611280222.aspx"
+  },
+  {
+   "id": "r-cna-xs",
+   "d": "11-28",
+   "src": "中央社",
+   "k": "all",
+   "t": "分析：选举结果对两岸关系影响有限",
+   "g": "学者王智盛预期北京态度相对温和、军事压力克制，并延续“惠台”与精准统战；黄奎博认为两岸政策仍由赖清德主导，预期赖会降低对抗。",
+   "u": "https://www.cna.com.tw/news/acn/202611280159.aspx"
+  },
+  {
+   "id": "r-ltn-6",
+   "d": "11-28",
+   "src": "自由时报",
+   "k": "all",
+   "t": "国民党丢台中，六都蓝绿各半",
+   "g": "自由时报整理中选会 21:30 数字：国民党守住台北、新北、桃园，但丢掉台中；民进党守住台南、高雄；花莲差距仅数百票。",
+   "u": "https://news.ltn.com.tw/news/politics/breakingnews/5656768"
+  },
+  {
+   "id": "r-ref",
+   "d": "11-28",
+   "src": "联合报",
+   "k": "ref",
+   "t": "废除非核家园公投通过",
+   "g": "联合报 19:55 中选会数字同意 541 万、不同意 339 万，同意票已超过四分之一门槛（报道称 5,000,959 票），双门槛达成；行政院表示尊重结果。",
+   "u": "https://udn.com/news/story/7238/9907986"
+  },
+  {
+   "id": "r-txg-udn",
+   "d": "11-29",
+   "src": "联合报",
+   "k": "txg",
+   "t": "台中翻绿：何欣纯个人特质加灵活选战",
+   "g": "何欣纯起步落后，借 9 月起的“洋流”效应、亲民形象和青年政策（青年局、改革敬老爱心卡）蚕食江启臣的领先；江启臣倚重蓝营基本盘和卢秀燕、选战偏防守，后期对何夫婿官司的攻击没能扭转局面。",
+   "u": "https://udn.com/news/story/124652/9908439"
+  },
+  {
+   "id": "r-txg-ett",
+   "d": "11-28",
+   "src": "ETtoday",
+   "k": "txg",
+   "t": "江启臣“一度大赢 15%”到落败：三大原因",
+   "g": "中兴大学李长晏认为：洋流经社群扩散进都会区；何欣纯扫街、江启臣靠社团，江阵营过度乐观、察觉太晚；卢秀燕任期末的非洲猪瘟、食安等争议，以及她北上为蒋万安助选，都拖累了江。",
+   "u": "https://www.ettoday.net/news/20261128/3280120.htm"
+  },
+  {
+   "id": "r-txg-nextapple",
+   "d": "11-28",
+   "src": "壹苹新闻网",
+   "k": "txg",
+   "t": "“摇摆州”中间选民发威，何欣纯逆转",
+   "g": "学者指何欣纯 2025 年 10 月被提名时民调落后约 25 个百分点；她当了 24 年立委、地方实力扎实，加上沈伯洋两度到台中带动年轻与中间选民；江启臣主打“接棒卢秀燕”，市政细节不足。",
+   "u": "https://news.nextapple.com/politics/20261128/623F7082007BD2E6F608ADA21599B504"
+  },
+  {
+   "id": "r-ntp-knews",
+   "d": "11-29",
+   "src": "知新闻",
+   "k": "ntp",
+   "t": "李四川胜选：侯友宜是关键助力，洋流降温",
+   "g": "廖达琪认为侯友宜亲任竞选总部主委、动员基层是关键；蒋万安造势的“空气票”转化有限；苏巧慧方面年轻人实际投票率偏低、洋流后期降温，中央议题也在最后阶段干扰。",
+   "u": "https://www.knews.com.tw/news/66DBCE54C1D6B86835EA25F364253434"
+  },
+  {
+   "id": "r-ntp-newtalk",
+   "d": "11-28",
+   "src": "新头壳",
+   "k": "ntp",
+   "t": "苏巧慧创绿营新北最佳成绩仍落败",
+   "g": "苏巧慧输约 6.5 万票，但票数是 2010 年升格以来民进党在新北最好的成绩、超过蔡英文 2010 年；她只在板桥小赢约 1 个百分点，三重、芦洲、新庄领先不到 10 个百分点，国民党在中和、永和、新店大赢两位数；老福法未副署、普发两万投票等中央议题被认为是拖累。",
+   "u": "https://newtalk.tw/news/view/2026-11-28/1074387"
+  },
+  {
+   "id": "r-ntp-ett",
+   "d": "11-28",
+   "src": "ETtoday",
+   "k": "ntp",
+   "t": "蓝营负面战、老福法成最后稻草",
+   "g": "苏巧慧耕耘约 900 天、以“水獭妈妈”形象争取中间选民，后期借到洋流，但国民党强力负面攻击、侯友宜最后阶段催出蓝营基本盘、父亲苏贞昌和姐姐投资案争议，加上行政院不副署老人福利法，使她无法终结国民党 21 年执政。",
+   "u": "https://www.ettoday.net/news/20261128/3280101.htm"
+  },
+  {
+   "id": "r-yun-cna",
+   "d": "11-29",
+   "src": "中央社",
+   "k": "all",
+   "t": "云林刘建国险胜 173 票，张嘉郡将声请验票",
+   "g": "中选会最终数据：刘建国 178,357 票（49.21%）、张嘉郡 178,184 票（49.16%）。张嘉郡称内部统计不同、废票多，将依选罢法声请验票。",
+   "u": "https://www.cna.com.tw/news/aipl/202611290010.aspx"
+  }
+ ],
+ "twResults": [
+  {
+   "id": "tpe",
+   "winner": "蔣萬安",
+   "party": "kmt",
+   "share": "53.72%",
+   "note": "连任，781,312 比沈伯洋 664,586，领先约 11.7 万票（8.03 个百分点）；比 TVBS 封关（+2）、ETtoday（+6.1）都赢得更多，中时封关（+7）最接近；盘口蒋约 55% 方向正确。"
+  },
+  {
+   "id": "ntp",
+   "winner": "李四川",
+   "party": "kmt",
+   "share": "51.21%",
+   "note": "守住新北，1,120,555 比苏巧慧 1,055,630，差 2.96 个百分点；TVBS 封关苏+0.6、镜新闻苏+14.9 方向都错；盘口苏 63–66% 落空，中时封关李+3.6 最接近。"
+  },
+  {
+   "id": "tao",
+   "winner": "張善政",
+   "party": "kmt",
+   "share": "55.68%",
+   "note": "连任，领先民进党黄世杰约 13.2 万票。"
+  },
+  {
+   "id": "txg",
+   "winner": "何欣純",
+   "party": "dpp",
+   "share": "50.68%",
+   "note": "民进党翻盘拿下台中，776,310 比江启臣 741,231，差约 3.5 万票（2.29 个百分点）；盘口江约 76% 落空，是本次最大爆冷。"
+  },
+  {
+   "id": "tnn",
+   "winner": "陳亭妃",
+   "party": "dpp",
+   "share": "52.49%",
+   "note": "民进党守住台南，领先谢龙介约 7.7 万票（7.8 个百分点）；台南首位女市长，盘口约 92% 方向正确。"
+  },
+  {
+   "id": "khh",
+   "winner": "賴瑞隆",
+   "party": "dpp",
+   "share": "52.90%",
+   "note": "民进党守住高雄，领先柯志恩约 10.4 万票（7.1 个百分点）；那份柯 46.1 比赖 44.6 的网络问卷方向错，盘口赖约 80% 方向正确。"
+  },
+  {
+   "id": "cyi",
+   "winner": "王美惠",
+   "party": "dpp",
+   "share": "53.28%",
+   "note": "民进党从国民党手中翻盘嘉义市，领先蓝白共推的民众党张启楷约 1.4 万票（11 个百分点），蓝白合未奏效。"
+  },
+  {
+   "id": "chw",
+   "winner": "陳素月",
+   "party": "dpp",
+   "share": "46.33%",
+   "note": "民进党翻盘彰化，三人混战中领先国民党魏平政约 3.5 万票（5.5 个百分点），无党籍邱建富 11.5%；中选会数字暂定（99% 开出）。"
+  },
+  {
+   "id": "hsc",
+   "winner": "高虹安",
+   "party": "tpp",
+   "share": "57.44%",
+   "note": "连任，领先民进党庄竞程约 4 万票（17.7 个百分点）；她 2022 年以民众党当选，本次以无党籍参选、获蓝白支持（为免误标“翻”按 tpp 记）。"
+  },
+  {
+   "id": "基隆市",
+   "winner": "謝國樑",
+   "party": "kmt",
+   "share": "51.26%",
+   "note": "连任，领先民进党童子玮约 7,100 票（3.65 个百分点）。"
+  },
+  {
+   "id": "新竹縣",
+   "winner": "鄭朝方",
+   "party": "dpp",
+   "share": "56.86%",
+   "note": "民进党翻盘新竹县，领先国民党徐欣莹约 4.6 万票；蓝白此前在新竹县分裂；数字暂定（95.5% 开出）。"
+  },
+  {
+   "id": "苗栗縣",
+   "winner": "鍾東錦",
+   "party": "kmt",
+   "share": "62.21%",
+   "note": "连任，领先民进党陈品安约 6.9 万票。"
+  },
+  {
+   "id": "南投縣",
+   "winner": "許淑華",
+   "party": "kmt",
+   "share": "62.53%",
+   "note": "连任，领先民进党温世政约 6.8 万票；数字暂定。"
+  },
+  {
+   "id": "雲林縣",
+   "winner": "劉建國",
+   "party": "dpp",
+   "share": "约 49.9%",
+   "note": "民进党翻盘云林：178,357 比张嘉郡 178,184，仅差 173 票（全台最接近）；张嘉郡 11/29 凌晨声请验票，法院查封 638 个票匦，20 天内完成重新计票。"
+  },
+  {
+   "id": "嘉義縣",
+   "winner": "蔡易餘",
+   "party": "dpp",
+   "share": "55.88%",
+   "note": "民进党守住嘉义县，领先国民党礼让的“在野大联盟”无党籍吴品叡约 3.1 万票（11.8 个百分点）。"
+  },
+  {
+   "id": "屏東縣",
+   "winner": "周春米",
+   "party": "dpp",
+   "share": "61.46%",
+   "note": "连任，领先国民党苏清泉约 10.1 万票。"
+  },
+  {
+   "id": "宜蘭縣",
+   "winner": "林國漳",
+   "party": "dpp",
+   "share": "53.74%",
+   "note": "民进党翻盘宜兰，领先国民党吴宗宪约 2.3 万票（9.4 个百分点）。"
+  },
+  {
+   "id": "花蓮縣",
+   "winner": "游淑貞",
+   "party": "kmt",
+   "share": "37.66%",
+   "note": "国民党游淑贞领先无党籍张峻约 357 票（暂定），张峻声请验票，结果待法院重新计票。"
+  },
+  {
+   "id": "台東縣",
+   "winner": "吳秀華",
+   "party": "kmt",
+   "share": "61.39%",
+   "note": "国民党守住台东，领先民进党陈莹约 2.8 万票；数字暂定。"
+  },
+  {
+   "id": "澎湖縣",
+   "winner": "陳振中",
+   "party": "kmt",
+   "share": "42.24%",
+   "note": "国民党从民进党手中翻盘澎湖，多人混战中领先民进党吴淑瑾约 5,600 票。"
+  },
+  {
+   "id": "金門縣",
+   "winner": "陳玉珍",
+   "party": "kmt",
+   "share": "63.50%",
+   "note": "国民党拿下金门（2022 为无党籍执政），大幅领先无党籍李文良。"
+  },
+  {
+   "id": "連江縣",
+   "winner": "王忠銘",
+   "party": "kmt",
+   "share": "58.33%",
+   "note": "连任，领先无党籍曹尔元 1,283 票。"
+  }
+ ],
+ "twSeats": {
+  "kmt": 11,
+  "dpp": 10,
+  "tpp": 1,
+  "ind": 0
+ },
+ "twPulse": [
+  {
+   "id": "loc",
+   "value": "国民党 11 · 民进党 10 · 无党籍 1（高虹安）",
+   "date": "2026-11",
+   "note": "对比 2022（国民党 14、民进党 5）：民进党翻转台中、新竹县、彰化、嘉义市、云林、宜兰，丢澎湖，席次翻倍；国民党守住北北桃。云林（173 票）、花莲（约 357 票）都在验票。"
+  }
+ ],
+ "twDistrict": [
+  {
+   "city": "tpe",
+   "d": "all",
+   "a": 781312,
+   "b": 664586,
+   "t": 1454408
+  },
+  {
+   "city": "tpe",
+   "d": "bt",
+   "a": 148443,
+   "b": 148383
+  },
+  {
+   "city": "tpe",
+   "d": "nh",
+   "a": 125991,
+   "b": 101211
+  },
+  {
+   "city": "tpe",
+   "d": "sx",
+   "a": 129291,
+   "b": 102113
+  },
+  {
+   "city": "tpe",
+   "d": "zs",
+   "a": 96496,
+   "b": 98970
+  },
+  {
+   "city": "tpe",
+   "d": "zw",
+   "a": 99048,
+   "b": 84290
+  },
+  {
+   "city": "tpe",
+   "d": "dw",
+   "a": 181614,
+   "b": 129619
+  },
+  {
+   "city": "ntp",
+   "d": "all",
+   "a": 1120555,
+   "b": 1055630,
+   "t": 2188018
+  }
+ ],
+ "meta": {
+  "syncDate": "2026-12-09",
+  "note": "周三，检索 2026-12-08 至 2026-12-09（24 小时），接续同日 02:49Z 的同步只补增量。ccporg.org、外交部 12-07 记者会、CNN/CBC/华盛顿邮报/韩联社页面本次抓取未获权限或失败，跳过；台海线仅例行架次未单列；11 月金融数据、70 城房价、社零等尚未发布；美联储 12 月议息结果未出；未见新的常委讲话原文与新文件提法"
+ },
+ "memberUpdates": [
+  {
+   "id": "yhb",
+   "name": "叶寒冰",
+   "role": "四川省政府原副省长、省公安厅原厅长",
+   "status": "fallen",
+   "fall": "2026-12-01 受贿 2.43 亿余元，一审判处死缓",
+   "cat": "party",
+   "date": "2026-12-01",
+   "note": "重庆五中院一审，死缓、剥夺政治权利终身、没收全部财产；不是中央委员或候补中央委员"
+  },
+  {
+   "id": "sxm",
+   "name": "沈晓明",
+   "role": "十四届全国人大社会建设委员会副主任委员、湖南省委原书记",
+   "status": "fallen",
+   "fall": "2026-12-02 涉嫌严重违纪违法接受审查调查",
+   "cat": "party",
+   "date": "2026-12-02",
+   "note": "10 月 24 日已免去湖南省委书记；官方通报未写明中央委员身份，需另行核对"
+  },
+  {
+   "id": "wlx",
+   "name": "王莉霞",
+   "role": "内蒙古自治区党委原副书记、政府原主席",
+   "status": "fallen",
+   "fall": "2026-12-02 受贿 1.44 亿余元一审判处无期徒刑",
+   "cat": "party",
+   "date": "2026-12-02",
+   "note": "大庆中院一审宣判；判决通稿未写明中央委员身份"
+  },
+  {
+   "id": "mqf",
+   "name": "孟庆丰",
+   "role": "公安部原党委委员、副部长",
+   "status": "fallen",
+   "fall": "2026-12-06 涉嫌严重违纪违法接受中纪委国家监委审查调查",
+   "cat": "party",
+   "date": "2026-12-06",
+   "note": "曾任公安部经侦局（证券犯罪侦查局）局长；离任多年后被查；通报未写明中央委员或候补身份"
+  }
+ ],
+ "statements": [
+  {
+   "pid": "xjp",
+   "date": "2026-12-01",
+   "topic": "mil",
+   "quote": "加快把人民军队建成世界一流军队",
+   "source": "纪念朱德同志诞辰140周年座谈会（新华社）",
+   "url": "https://www.news.cn/politics/leaders/20261201/b99124cf71aa4c9582722da2b7a5b611/c.html"
+  },
+  {
+   "pid": "xjp",
+   "date": "2026-12-01",
+   "topic": "ai",
+   "quote": "深入整治技术滥用误用问题",
+   "source": "《求是》2026年第23期（人民网）",
+   "url": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+  },
+  {
+   "pid": "whn",
+   "date": "2026-11-30",
+   "topic": "graft",
+   "quote": "坚持以党的政治建设为统领全面推进政协党的各项建设",
+   "source": "全国政协第58次主席会议（人民网）",
+   "url": "https://cpc.people.com.cn/n1/2026/1201/c64094-40843532.html"
+  },
+  {
+   "pid": "xjp",
+   "date": "2026-12-04",
+   "topic": "econ",
+   "quote": "我国经济发展基础稳、韧性强、后劲足",
+   "source": "党外人士座谈会（新华社）",
+   "url": "https://politics.gmw.cn/2026-12/07/content_39142718.htm"
+  }
+ ],
+ "formulations": [
+  {
+   "theme": "ai",
+   "doc": "《求是》2026年第23期 习近平《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+   "date": "2026-12-01",
+   "level": 2,
+   "quote": "完善分级分类的新技术新应用安全监管机制",
+   "url": "http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+  },
+  {
+   "theme": "chip",
+   "doc": "中共中央政治局会议（分析研究2027年经济工作）",
+   "date": "2026-12-07",
+   "level": 2,
+   "quote": "主动适应引领新一轮科技革命和产业变革",
+   "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+  },
+  {
+   "theme": "graft",
+   "doc": "中共中央政治局会议（分析研究2027年经济工作、部署党风廉政建设和反腐败工作）",
+   "date": "2026-12-07",
+   "level": 2,
+   "quote": "要充分发挥全面从严治党的根本保障作用",
+   "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+  }
+ ],
+ "thermoUpdates": [
+  {
+   "id": "ext",
+   "value": "+1175.4 亿美元（11 月顺差）",
+   "date": "2026-11",
+   "light": "g",
+   "note": "11 月出口（美元计）同比 +30.2%、进口 +41.8%；1–11 月顺差 1.16 万亿美元创同期新高，集成电路出口 3817.8 亿美元、同比 +112%；外需仍是主要支撑，但也放大贸易摩擦风险"
+  },
+  {
+   "id": "cpi",
+   "value": "+0.6%（11 月）",
+   "date": "2026-11",
+   "light": "y",
+   "note": "11 月 CPI 同比 +0.6%（10 月 +0.7%），环比 −0.2%，核心 CPI +0.8%；PPI 同比 +5.3%（10 月 +5.7%），购进价格 +8.4%。上游涨价、下游需求弱的格局未变"
+  }
+ ],
+ "tickerUpdates": [],
+ "generatedAt": "2026-12-09T12:30:00Z",
+ "pbocUpdates": [
+  {
+   "id": "omo",
+   "value": "隔夜逆回购 1.25%（11-02 起为每日主操作；7 天改数量招标）",
+   "date": "2026-12",
+   "light": "y"
+  },
+  {
+   "id": "lpr1",
+   "value": "3.0%",
+   "date": "截至 2026-11 连续 18 个月不变",
+   "light": "y"
+  },
+  {
+   "id": "lpr5",
+   "value": "3.5%",
+   "date": "截至 2026-11 连续 18 个月不变",
+   "light": "y"
+  },
+  {
+   "id": "m2",
+   "value": "+7.1%",
+   "date": "2026-10",
+   "light": "y"
+  },
+  {
+   "id": "m1",
+   "value": "+4.4%",
+   "date": "2026-10",
+   "light": "y"
+  },
+  {
+   "id": "tsf",
+   "value": "+7.2%",
+   "date": "2026-10",
+   "light": "y"
+  },
+  {
+   "id": "fed",
+   "value": "3.75%–4.00%",
+   "date": "2026-10（12-08/09 议息）",
+   "light": "y"
+  }
+ ],
+ "pbocEvents": [
+  {
+   "d": "2026-11-25",
+   "t": "11 月 MLF 与买断式逆回购合计净回笼 5000 亿",
+   "dir": "neu",
+   "n": "MLF 续作 8000 亿、到期 1 万亿；买断式逆回购净回笼 3000 亿。中长期资金回收，用月末隔夜和 7 天逆回购补短端，属于结构调整而非放松；12 月两项合计到期 1.5 万亿，看是否加量续作。"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "11 月国债买卖净投放 1500 亿，MLF 净回笼 2000 亿",
+   "dir": "neu",
+   "n": "央行公布 11 月工具投放：公开市场国债买卖净投放 1500 亿、PSL 净投放 1045 亿、MLF 净回笼 2000 亿。用买国债和 PSL 补回中期资金缺口，政策利率（隔夜 1.25%）不变，属数量微调而非降息信号。"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "12 月 3 个月买断式逆回购加量续作，净投放 3000 亿",
+   "dir": "ease",
+   "n": "央行开展 8000 亿 3 个月期买断式逆回购，当月到期 5000 亿，净投放 3000 亿，扭转 11 月该工具净回笼；属于跨年流动性呵护，政策利率不变，不等于降息。"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "11 月末外储 33841 亿美元，黄金储备连续 25 个月增加",
+   "dir": "neu",
+   "n": "外汇局公布外储较 10 月末（34052 亿美元）下降约 211 亿，主因 11 月美元指数上涨的估值效应；央行当月增持黄金 64 万盎司，继续“去美元化”式小步增持，不属于货币政策松紧信号。"
+  }
+ ],
+ "trackUpdates": [
+  {
+   "id": "export",
+   "v": "+23.4%（人民币计）",
+   "vn": 23.4,
+   "pn": 28.7,
+   "pv": "10 月人民币计 +28.7%（美元计 +35.2%）",
+   "rd": "2026-12-08",
+   "per": "11 月",
+   "nx": "2027-01-13",
+   "note": "11 月出口（人民币计）同比 +23.4%，比 10 月的 +28.7% 回落约 5 个点，但仍在两成以上；美元计数字本次未读到。",
+   "p": [
+    "海关总署（据央视新闻）：11 月当月进出口 4.99 万亿元，同比 +27.8%；其中<b>出口 2.89 万亿元，+23.4%</b>，进口 2.1 万亿元，+34.3%。前 11 个月进出口 49.8 万亿元，+20.8%；出口 28.87 万亿元，+18.1%；进口 20.93 万亿元，+24.6%。<br>（美元计同比本次未读到。）",
+    "<b>历史上仍属极高，但比 10 月降温。</b>10 月为人民币计 +28.7%、美元计 +35.2%，主要来自低基数（2025 年 10 月出口同比约 −1%）和芯片、存储涨价。2025 年 11 月出口已由负转正，基数抬高，所以 11 月增速回落属预期之内。",
+    "外需仍是今年中国经济“一条腿走路”的那条腿，<b>出口强掩盖内需弱</b>。进口增速（+34.3%）高于出口，主要是机电产品（前 11 个月机电进口 +35.8%）——芯片设备、存储等上游涨价和备货。",
+    "<b>最大变动项：</b>集成电路出口（前 11 个月“倍增”），机电产品进口 +35.8%。前 11 个月对美进出口 4 万亿元，+8.6%，远低于对东盟（+24.8%）。<br><b>盯：</b>1/10 中美关税休战是否续期；12 月及全年数据（预计 2027 年 1 月中旬）。"
+   ]
+  },
+  {
+   "id": "cars",
+   "v": "11 月 −24%",
+   "vn": -24,
+   "pn": -21,
+   "pv": "11/1–8 周度 −21%",
+   "rd": "2026-12-04",
+   "per": "11 月（1–30 日）",
+   "nx": "2027-01-08",
+   "note": "11 月全月乘用车零售同比 −24%，比上旬 −21% 更差；全年累计 −22%。",
+   "p": [
+    "据智通财经转载乘联分会数据：11 月 1–30 日全国乘用车零售 <b>169.3 万辆，同比 −24%</b>，较 10 月同期 +3%；1–11 月累计零售 1,667.1 万辆，同比 −22%。新能源零售 118.9 万辆，同比 −10%，渗透率 70.2%。",
+    "<b>国内很弱、出口很强。</b>全月同比 −24% 比 11 月上旬（−21%）更差，全年累计 −22%，这么大的跌幅近年少见（以旧换新退坡 + 去年基数高）。1–10 月汽车出口 973.6 万辆，+49.6%，创纪录。",
+    "汽车是社零里最大的单项。<b>车市不好，社零就不好</b>——12/15 公布的 11 月社零大概率继续被汽车拖累。新能源跌得比燃油车少，渗透率已超七成。",
+    "<b>最大变动项：</b>燃油车（新能源仅 −10%，总量 −24%）。<br><b>盯：</b>12 月年底冲量能否收窄跌幅；中央经济工作会议是否出台新的购车补贴。单一转载信源，乘联会官网确认后再核。"
+   ]
+  },
+  {
+   "id": "cpi",
+   "v": "+0.6%",
+   "vn": 0.6,
+   "pn": 0.7,
+   "pv": "10 月 +0.7%",
+   "rd": "2026-12-09",
+   "per": "11 月",
+   "nx": "2027-01-11",
+   "note": "11 月 CPI 同比 +0.6%，比 10 月回落 0.1 个点；环比由持平转为 −0.2%；核心 CPI 仍为 +0.8%。",
+   "p": [
+    "国家统计局：11 月居民消费价格指数（CPI）<b>同比 +0.6%</b>，10 月为 +0.7%；<b>环比 −0.2%</b>（10 月持平）。核心 CPI（剔除食品和能源）<b>+0.8%</b>，与上月相同。食品 −3.7%，非食品 +1.6%；服务 +1.0%。1–11 月平均 +0.9%。",
+    "<b>历史上算低。</b>2010–2019 年 CPI 平均约 2%，大部分国家的央行把 2% 当作健康目标；中国 2023–2025 年 CPI 大多在 0 附近。0.6% 比前两年好，但仍明显偏低，且比 10 月又略降。<br><b>好消息方向：</b>温和回升到 1.5–2% 是好事；回升如果主要靠油价，就不算好消息。",
+    "CPI 低说明<b>老百姓需求不足、商家不敢涨价</b>。目前的正增长主要靠汽油（油价）和电子产品涨价撑着，食品跌得更深；核心 CPI 停在 0.8%，说明需求没有明显改善。",
+    "<b>最大变动项（拉动同比）：</b><br>① 汽油 +23.7%，拉高约 0.65 个百分点<br>② 鲜菜 −23.6%，拉低约 0.47 个点；猪肉 −9.0%、鲜果 −4.3%，合计拉低约 0.24 个点<br>③ 服务 +1.0%，拉高约 0.46 个点（医疗服务 +4.2%、出行服务 +3.6%，房租 −0.6%）<br>④ 存储设备/平板/电脑/手机 +40.3%/+27.6%/+22.9%/+18.3%，合计拉高约 0.28 个点<br>⑤ 金饰由涨转跌（−8.5%），2022 年 3 月以来首次<br><b>盯：</b>核心 CPI 能否回到 1% 以上；猪肉、鲜菜何时止跌；12 月数据（预计 2027 年 1 月中旬前）。"
+   ]
+  },
+  {
+   "id": "ppi",
+   "v": "+5.3%",
+   "vn": 5.3,
+   "pn": 5.7,
+   "pv": "10 月 +5.7%",
+   "rd": "2026-12-09",
+   "per": "11 月",
+   "nx": "2027-01-11",
+   "note": "11 月 PPI 同比 +5.3%，从 10 月 52 个月高点 +5.7% 回落 0.4 个点；环比由 +0.7% 转为 −0.3%；购进价格反而升到 +8.4%。",
+   "p": [
+    "国家统计局：11 月工业生产者出厂价格指数（PPI）<b>同比 +5.3%</b>，10 月 +5.7%（52 个月来最高）；<b>环比 −0.3%</b>（10 月 +0.7%）。工业生产者<b>购进价格同比 +8.4%</b>（10 月 +7.9%），环比 +0.4%。1–11 月平均 PPI +2.9%，购进价格 +4.4%。",
+    "<b>历史上仍算高。</b>上一次这么高是 2022 年年中；2021 年 10 月的高点是 13.5%。而 2022 年 10 月到 2025 年，PPI 连续三年多为负（通缩）。11 月从高点小幅回落，但仍在 5% 以上。<br><b>好消息方向：</b>温和转正是好事；5% 以上主要靠能源推动，就是<b>成本冲击</b>，不是需求复苏。",
+    "<b>购进价格（+8.4%）比出厂价格（+5.3%）高出 3 个多点，而且差距比 10 月还大</b>，说明中游制造企业的成本压力更重、转嫁更难。PPI 高、CPI 低，仍是“上游涨价、下游卖不动”。",
+    "<b>最大变动项：</b><br>① 石油煤炭加工 +32.0%、煤炭开采 +29.9%、油气开采 +29.8%<br>② 化工原料 +17.5%、有色冶炼 +13.7%、有色采选 +10.8%<br>③ 电气机械 +5.9%、电子 +5.4%<br>上述 8 个行业合计拉高约 5.56 个点（比 10 月少 0.46 个点）；电力、汽车、医药、饮料合计拉低约 0.53 个点。购进价格里燃料动力类 +21.8%、化工原料类 +19.0%。<br><b>盯：</b>油价（11 月石油开采环比 −8.4%）；“反内卷”限产；12 月数据。注意 2026 年 PPI 已轮换基期（以 2025 年为基期）。"
+   ]
+  },
+  {
+   "id": "rare",
+   "v": "5,129.4 吨",
+   "vn": 5129.4,
+   "pn": 4386,
+   "pv": "10 月 4,386 吨",
+   "rd": "2026-12-08",
+   "per": "11 月",
+   "nx": "2027-01-13",
+   "note": "11 月稀土出口 5,129.4 吨，比 10 月多 16.9%，为 5 月以来最高；但同比仍 −6.6%，1–11 月累计 −8.5%。",
+   "p": [
+    "海关总署（据中央社、界面新闻转载）：11 月稀土出口 <b>5,129.4 吨</b>，10 月 4,386 吨，<b>环比 +16.9%</b>；2025 年 11 月为 5,493.9 吨，<b>同比 −6.6%</b>。1–11 月累计 53,226.6 吨，同比 −8.5%；累计出口金额 6.609 亿美元，同比 +47.4%。",
+    "<b>中等，回升中。</b>月度出口量受出口许可审批节奏影响，波动很大。11 月是今年 5 月以来最高的一个月，但全年累计量仍比去年少约 8.5%。<b>量少、价高</b>：金额涨了近一半，说明单价大幅上涨。",
+    "<b>稀土是北京手里最有效的反制工具。</b>出口量就是“北京放松还是收紧”的最直接信号（详见 ② 芯片博弈）。11 月量回升，与中美休战期间放宽许可的方向一致，但仍低于去年同期。对中国来说，出口多不一定是“好消息”，所以好消息方向标为“看立场”。",
+    "<b>最大变动项：</b>环比 +16.9%（审批放松）；金额累计 +47.4%（单价上涨）。<br><b>盯：</b>对美出口量；永磁体出口（本次未读到）；商务部许可审批速度；1/10 中美休战是否续期。"
+   ]
+  }
+ ],
+ "calendarEvents": [
+  {
+   "d": "2026-12-01",
+   "t": "",
+   "n": "中指 · 11 月百强房企销售",
+   "ids": [
+    "retop"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-08",
+   "t": "",
+   "n": "海关 · 11 月进出口（已公布；人民币计出口 +23.4%）",
+   "ids": [
+    "export",
+    "rare"
+   ],
+   "e": 0,
+   "pg": [
+    "p2"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "t": "",
+   "n": "乘联会 · 11 月乘用车零售",
+   "ids": [
+    "cars"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2026-12-09",
+   "t": "",
+   "n": "海关 · 11 月稀土出口 5,129.4 吨（已读到；美元计出口未核实）",
+   "ids": [
+    "rare",
+    "export"
+   ],
+   "e": 0,
+   "pg": [
+    "p2"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "t": "09:30",
+   "n": "统计局 · 11 月 CPI / PPI",
+   "ids": [
+    "cpi",
+    "ppi"
+   ],
+   "e": 0,
+   "pg": [
+    "p8"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "t": "14:00 美东",
+   "n": "美联储 FOMC 利率决议（北京时间 12/10 凌晨 3:00）",
+   "ids": [],
+   "pg": [
+    "p8"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2026-12-11",
+   "t": "",
+   "n": "中央经济工作会议（预计 12 月中旬）",
+   "ids": [
+    "cewc"
+   ],
+   "pg": [
+    "p1",
+    "p8"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-12",
+   "t": "",
+   "n": "人民银行 · 11 月金融数据（10–15 日之间）",
+   "ids": [
+    "hhloan",
+    "m1"
+   ],
+   "e": 1,
+   "pg": [
+    "p8"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "t": "",
+   "n": "迈阿密 G20（12/14–15）· 习特会",
+   "ids": [
+    "g20",
+    "actplan",
+    "truce",
+    "h200",
+    "aidia"
+   ],
+   "pg": [
+    "p2",
+    "p5"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2026-12-15",
+   "t": "10:00",
+   "n": "统计局 · 11 月国民经济运行（社零、投资、房地产、70 城、失业率）",
+   "ids": [
+    "re70n",
+    "re70s",
+    "reinv",
+    "restart",
+    "resale",
+    "reinvt",
+    "refund",
+    "retail",
+    "unemp"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2026-12-17",
+   "t": "",
+   "n": "统计局 · 分年龄组失业率",
+   "ids": [
+    "youth"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-18",
+   "t": "",
+   "n": "财政部 · 1–11 月财政收支",
+   "ids": [
+    "land",
+    "fiscal"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-18",
+   "t": "",
+   "n": "云林、花莲重新计票结果（预计）",
+   "ids": [
+    "recount"
+   ],
+   "pg": [
+    "p4"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-21",
+   "t": "09:00",
+   "n": "LPR 报价（20 日逢周日顺延）",
+   "ids": [],
+   "e": 0,
+   "pg": [
+    "p8"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "t": "",
+   "n": "统计局 · 2027 年发布日历（预计年底前公布）",
+   "ids": [],
+   "e": 1
+  },
+  {
+   "d": "2026-12-31",
+   "t": "",
+   "n": "中指 · 12 月百强房企销售",
+   "ids": [
+    "retop"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-31",
+   "t": "",
+   "n": "五角大楼《中国军力报告》（预计年底前后）",
+   "ids": [
+    "cmpr"
+   ],
+   "pg": [
+    "p3"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2026-12-31",
+   "t": "09:30",
+   "n": "统计局 · 12 月 PMI",
+   "ids": [],
+   "e": 0
+  },
+  {
+   "d": "2027-01-02",
+   "t": "",
+   "n": "12 月共机 ADIZ 月度统计（ISW/AEI，预计）",
+   "ids": [
+    "adiz"
+   ],
+   "pg": [
+    "p4"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-01-03",
+   "t": "",
+   "n": "美国新国会就职（民主党控制两院）",
+   "ids": [
+    "congress",
+    "arms"
+   ],
+   "pg": [
+    "p2",
+    "p4",
+    "p5"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2027-01-08",
+   "t": "",
+   "n": "乘联会 · 12 月乘用车零售（预计）",
+   "ids": [
+    "cars"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-01-10",
+   "t": "",
+   "n": "中美关税休战 / 50% 关联方规则暂停到期",
+   "ids": [
+    "truce"
+   ],
+   "pg": [
+    "p2",
+    "p5"
+   ],
+   "e": 0
+  },
+  {
+   "d": "2027-01-11",
+   "t": "09:30",
+   "n": "统计局 · 12 月 CPI / PPI（预计，以 2027 年发布日程为准）",
+   "ids": [
+    "cpi",
+    "ppi"
+   ],
+   "e": 1,
+   "pg": [
+    "p8"
+   ]
+  },
+  {
+   "d": "2027-01-13",
+   "t": "",
+   "n": "海关 · 12 月及全年进出口（含稀土，预计）",
+   "ids": [
+    "export",
+    "rare"
+   ],
+   "e": 1,
+   "pg": [
+    "p2"
+   ]
+  },
+  {
+   "d": "2027-01-18",
+   "t": "10:00",
+   "n": "统计局 · 四季度及全年 GDP",
+   "ids": [
+    "gdp"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-02-20",
+   "t": "",
+   "n": "阿里、百度季度财报（预计 2 月下旬）",
+   "ids": [
+    "capex"
+   ],
+   "pg": [
+    "p3"
+   ],
+   "e": 1
+  },
+  {
+   "d": "2027-10-15",
+   "t": "",
+   "n": "二十一大（估计）",
+   "ids": [
+    "polit",
+    "cc"
+   ],
+   "pg": [
+    "p1"
+   ],
+   "e": 1
+  }
+ ]
 }
