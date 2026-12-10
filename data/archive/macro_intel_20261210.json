@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-10T12:40:00Z",
+  "meta": {"syncDate": "2026-12-10", "note": "周四，检索 2026-12-09 12:30Z 至 2026-12-10 约 12:30Z（24 小时），接续 12-09 同步只补增量。ccporg.org 本次抓取未获权限，跳过；CNBC、Benzinga 页面抓取失败；FT 关于英伟达或放弃 200 万颗对华订单的报道未能核实，未收录；台海线仅例行动态未单列；11 月金融数据、70 城房价、社零等尚未发布；黄仁勋众院情报委闭门听证结果尚未见报道"},
+  "items": [
+    {"id":"20261210-cn-cewc","date":"2026-12-10","line":"cn","title":"中央经济工作会议 12 月 9–10 日召开：明年“更加积极有效”财政 + “适度宽松”货币，点名降准降息","explainer":"习近平发表重要讲话、李强作总结讲话，六名常委全部出席。会议定调 2027 年实施更加积极有效的财政政策和适度宽松的货币政策，明确“综合运用降准降息”，并把“深入推进‘人工智能+’行动”“强化原始创新和关键核心技术攻关”写入任务；房地产提“控增量、去库存、努力稳住房地产市场”。对外部环境只写“大国关系牵动国际形势”，通稿未直接点名美国，也未出现“卡脖子”“集成电路”字样。","noiseLevel":"L4","source":"https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"},
+    {"id":"20261209-semi-nv10q","date":"2026-12-09","line":"semi","title":"英伟达在展延截止日补交季报：SEC、司法部、商务部和多州同时调查 Megaspeed 相关事项，旧金山联邦检察官早在 2025 年 12 月就发了大陪审团传票","explainer":"10-Q 披露：北加州联邦检察官 2025 年 12 月已就 Megaspeed 向英伟达发出大陪审团传票，比董事会自查早近一年；公司承认内控存在重大缺陷，正审查向“一家客户”在台湾交付受管制产品的情况，罚款“可能是重大的”。媒体标题称黄仁勋“损失 1.89 亿美元”，按 10-Q 原文是他放弃了按最高业绩估值约 1.89 亿美元的未归属股权，并非减薪；其年薪降为 1 美元。说明英伟达的出口管制风险已从政治问题进入刑事与证券监管程序。","noiseLevel":"L3","actor":"英伟达","move":"policy","dir":"tighten","loophole":"转运走私","source":"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"},
+    {"id":"20261209-semi-ndaa","date":"2026-12-09","line":"semi","title":"国会把三部芯片法案塞进 2027 财年国防授权法：AI Overwatch、芯片安全法、MATCH 法，众院规则委 12 月 9 日审议","explainer":"12 月 8 日公布的 NDAA 文本纳入三项条款：AI Overwatch 要求商务部批准对华高端芯片许可前先报国会审查；芯片安全法要求出口芯片带防转运核验（如定位软件或现场核查）；MATCH 法要求盟国对齐半导体设备管制，否则美国将管制延伸到外国制造设备。众参两院尚未表决。若通过，行政部门对英伟达对华销售的放行空间将被国会显著收窄，并直接压到荷兰、日本设备商。","noiseLevel":"L4","actor":"国会","move":"policy","dir":"tighten","loophole":"转运走私","source":"https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"},
+    {"id":"20261210-semi-mssbrief","date":"2026-12-10","line":"semi","title":"【暗线】黄仁勋今日出席众院情报委闭门听证；据 CBS：情报官员曾向国会幕僚通报，国家安全部可能监视并向一名前 Megaspeed 高管索取信息","explainer":"众院情报委主席克劳福德称闭门形式便于“查清严重的国家安全关切”。据 CBS 援引知情人士，情报官员上月向国会幕僚通报：中国国家安全部可能监视过这名前高管并向其索取信息，但没有迹象显示她被专门指派收集黄仁勋的信息；中方否认其为间谍。属匿名信源说法，未经证实。","noiseLevel":"L3","actor":"国家安全部","move":"counter","dir":"bj-acquire","loophole":"转运走私","source":"https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"}
+  ],
+  "formulations": [
+    {"theme":"chip","doc":"2026 年中央经济工作会议通稿","date":"2026-12-10","level":"2","quote":"强化原始创新和关键核心技术攻关。","url":"https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"},
+    {"theme":"ai","doc":"2026 年中央经济工作会议通稿","date":"2026-12-10","level":"2","quote":"深入推进“人工智能+”行动。","url":"https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"},
+    {"theme":"mil","doc":"2026 年中央经济工作会议通稿","date":"2026-12-10","level":"1","quote":"胸怀远期目标，促进人口长期均衡可持续发展，提高区域发展的均衡性协调性，大幅提升我国经济实力、科技实力、国防实力、综合国力和国际影响力。","url":"https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"},
+    {"theme":"graft","doc":"2026 年中央经济工作会议通稿","date":"2026-12-10","level":"2","quote":"会议强调，要加强党对经济工作的全面领导，认真落实党的二十届五中全会部署，扎扎实实做好全面从严治党各项工作，为经济社会发展提供根本保证。","url":"https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"}
+  ],
+  "statements": [],
+  "thermoUpdates": [],
+  "pbocUpdates": [
+    {"id":"fed","value":"4.00%–4.25%","date":"2026-12（12-09 加息 25bp）","light":"r"}
+  ],
+  "pbocEvents": [
+    {"d":"2026-12-10","t":"中央经济工作会议定调 2027 年“适度宽松”，明确“综合运用降准降息”","dir":"ease","n":"货币政策基调延续适度宽松并点名降准降息、保持流动性充裕，人民币汇率“合理均衡水平上基本稳定”；为明年一季度降准降息留出预期。"},
+    {"d":"2026-12-09","t":"美联储加息 25 个基点至 4.00%–4.25%（对照）","dir":"tight","n":"受油价和关税推升通胀影响，美联储年内第二次加息、利率升至 2025 年 10 月以来最高；中美利差进一步拉大，人民银行降息空间受汇率约束。"}
+  ],
+  "tickerUpdates": [],
+  "memberUpdates": []
+}
