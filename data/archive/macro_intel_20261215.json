@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-12-15T12:45:00Z",
+  "meta": {"syncDate": "2026-12-15", "note": "检索 2026-12-14 约 12:30Z 至 2026-12-15 约 12:40Z。补录 12-11 BIS 量子/半导体四类物项全球许可规则（上次漏收，联邦纪事 12-15 正式刊登）。ccporg.org 本次抓取未获权限，跳过。特习迈阿密晚宴定于 12-15 晚（美东），本次同步时尚未举行。70 城房价已发布并写入；社零/固投/失业率与上次一致未重复写入。常委中仅习近平有新公开讲话（G20）；人民银行检索期内无新的政策利率或工具动作；无省部级以上新被查/双开通报。"},
+  "items": [
+    {"id":"20261215-semi-nvhalt","date":"2026-12-15","line":"semi","title":"据路透：英伟达暂停向中国客户发运 L20、RTX Pro 5000、RTX Pro 6000D 等 4 款“合规”芯片","explainer":"路透援引两名知情人称，英伟达已通知中国客户暂停发运几款符合美国出口规则的 AI 芯片，并取消原定 12 月的 RTX Pro 5500 小批量交付（字节、阿里、腾讯据报曾下单逾 300 万张）。原因和期限均未说明，英伟达未回应——据路透报道，未经证实。若属实，说明在 Megaspeed 走私丑闻和国会调查压力下，英伟达开始主动收缩对华供货，连“合规版”也不敢发，中国大厂的中端训练卡来源会进一步变窄。","noiseLevel":"L3","actor":"英伟达","move":"policy","dir":"tighten","loophole":"","tags":[],"source":"https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"},
+    {"id":"20261211-semi-bisquantum","date":"2026-12-11","line":"semi","title":"（补录）BIS 发布临时最终规则：四类量子/半导体物项对全球出口一律需许可，12-15 刊登生效","explainer":"美国商务部工业与安全局把大型氦制冷系统（量子计算用）、低温电子设计软件、超稳光学谐振腔、背面供电（BSPD）技术和软件四类物项列入管制清单，以新设的“地区稳定”理由要求对全球所有目的地出口都要申请许可，个案审批。规则文本未点名中国，但瞄准的是量子计算和先进制程（背面供电是 2nm 以下关键技术），属于在芯片之外继续前移管制边界。","noiseLevel":"L3","actor":"商务部","move":"policy","dir":"tighten","loophole":"","tags":[],"source":"https://public-inspection.federalregister.gov/2026-25447.pdf"},
+    {"id":"20261214-semi-mofcomquantum","date":"2026-12-14","line":"semi","title":"商务部回应美量子/半导体新管制：将全面评估影响、采取必要措施，但未宣布具体反制","explainer":"商务部新闻发言人称美方“泛化国家安全概念，滥用出口管制措施”，表示将全面评估影响、敦促美方纠正、采取必要措施维护正当权益。措辞是标准“表态式”回应，未点名具体反制工具；结合 G20 特习会在即、1 月 10 日休战到期，北京目前倾向先留牌不出手。","noiseLevel":"L2","actor":"北京","move":"counter","dir":"bj-block","loophole":"","tags":[],"source":"https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml"},
+    {"id":"20261214-dip-g20xi","date":"2026-12-14","line":"dip","title":"习近平在迈阿密 G20 第一阶段会议讲话：“保护主义保护不出新产业、新就业”；特习晚宴定于 12-15","explainer":"习近平在特朗普主持的“增长和去监管”议题会议上发表《建设合作伙伴关系 促进世界经济增长》讲话，批保护主义、反对“经济问题政治化和泛安全化”，外界普遍解读为针对美方芯片管制。特朗普称会延长 1 月 10 日到期的关税休战，但中方尚未确认，白宫官员称晚宴不预期有重大宣布。核实提示：雅虎财经引用的英文“官方译文”与新华社原文一致；但关于休战内容，爱尔兰时报（路透稿）称其将美对华关税“限制在 20%”，其他报道表述不同，以官方文本为准、暂不采信具体税率说法。","noiseLevel":"L3","tags":[],"source":"https://www.news.cn/politics/leaders/20261215/8eafb5f7856349d089dce6e9f36090f4/c.html"},
+    {"id":"20261214-ai-deepseekv41","date":"2026-12-14","line":"ai","title":"DeepSeek 发布 V4.1-Flash-1214，称部分训练使用华为昇腾 950DT 与英伟达 GPU","explainer":"DeepSeek 在 G20 开幕当天开源发布 V4.1-Flash 的升级版，在更新日志中首次同时点名昇腾 950DT 和英伟达 GPU 用于训练，主打智能体任务提速。没有披露两种芯片的比例、英伟达芯片型号及来源，基准成绩均为自测。意义在于国产卡开始进入头部实验室的训练环节，而不只是推理，CANN 生态替代 CUDA 又进一步。","noiseLevel":"L3","direction":"narrow","tags":[],"source":"https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"}
+  ],
+  "formulations": [],
+  "statements": [
+    {"pid":"xjp","date":"2026-12-14","topic":"us","quote":"保护主义保护不出新产业、新就业，也保护不出竞争力。","source":"G20 迈阿密峰会第一阶段会议讲话（新华社）","url":"https://www.news.cn/politics/leaders/20261215/8eafb5f7856349d089dce6e9f36090f4/c.html"}
+  ],
+  "thermoUpdates": [
+    {"id":"home","value":"一线新房 +0.4%（同比）","date":"2026-11","light":"y","note":"11 月一线城市新房同比由 −0.1% 转为 +0.4%、二手房由 −0.4% 转为 +0.5%（上海领涨、北京仍跌）；二线新房 −1.8%、三线 −3.4%，二手房 −3.8%/−4.7%，降幅收窄但仍在跌，分化明显"}
+  ],
+  "pbocUpdates": [],
+  "pbocEvents": [],
+  "tickerUpdates": [],
+  "memberUpdates": []
+}
