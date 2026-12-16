@@ -958,6 +958,91 @@
    "direction": "narrow",
    "tags": [],
    "source": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+  },
+  {
+   "id": "20261215-dip-doraldinner",
+   "date": "2026-12-15",
+   "line": "dip",
+   "title": "特习在迈阿密多拉尔晚宴约两个半小时，第四次会晤；新华社称双方坚持“建设性战略稳定关系”定位",
+   "explainer": "G20 闭幕当晚特朗普设宴款待习近平，蔡奇、王毅、何立峰在场，双方还就日本、朝鲜半岛交换意见。新华社通稿只有转述、没有直接引语；白宫至今未发读出，通稿也未提 1 月 10 日到期的关税休战是否延长、稀土和 AI 对话。各方说法里，ABC 称内容来自中国外交部读出，部分聚合网站称来自新华社，实际两边口径一致。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html"
+  },
+  {
+   "id": "20261215-semi-trumpmorechips",
+   "date": "2026-12-15",
+   "line": "semi",
+   "title": "据新华社：特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域合作",
+   "explainer": "这是中方单方通稿的转述，白宫没有确认，也没说哪类芯片。它与同一时期美方动作相反：英伟达据报暂停 4 款“合规”芯片对华发运，BIS 刚加了量子/半导体全球许可，参院还在施压吊销许可。若属实，可能意味着特朗普想在休战到期前用芯片换让步；对英伟达和国会鹰派都是信号，但目前只是表态。",
+   "noiseLevel": "L3",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "loosen",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html"
+  },
+  {
+   "id": "20261215-tw-trumplai",
+   "date": "2026-12-15",
+   "line": "tw",
+   "title": "据新华社：特朗普称美对台政策不变，“不支持台湾地区领导人的想法和举动”",
+   "explainer": "新华社通稿说特朗普这样表态，习近平阐述了台湾问题立场；白宫没有读出可核对。同时约 140 亿美元对台军售仍卡在白宫，迟迟未正式知会国会（据风传媒等报道），参议员班内特、柯蒂斯要求 12 月 21 日前书面答复。这句话若属实，比以往的“不支持台独”更进一步，直接针对赖清德本人。",
+   "noiseLevel": "L3",
+   "tags": [
+    "us"
+   ],
+   "source": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html"
+  },
+  {
+   "id": "20261215-semi-plachips",
+   "date": "2026-12-15",
+   "line": "semi",
+   "title": "据《华尔街日报》引乔治城 CSET 研究：解放军自 2023 年中以来至少 79 次招标采购受管制的英伟达芯片",
+   "explainer": "CSET 翻查中国军方公开采购网站，发现至少 79 次求购受出口管制的英伟达数据中心芯片，保密平台未计入；另一家智库詹姆斯敦基金会 12-16 报告称兵器装备集团下属单位求购 Jetson Orin/Thor 边缘 AI 模块。招标不代表已到手，但说明管制挡不住军方需求。商务部回应称执法“前所未有地强”，联合司法部已在六起走私案中起诉 18 人。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-acquire",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://stockanalysis.com/news/china-military-nvidia-chip-tenders"
+  },
+  {
+   "id": "20261214-semi-senateletter",
+   "date": "2026-12-14",
+   "line": "semi",
+   "title": "沃伦、肯尼迪、班克斯、金安迪致信卢特尼克，要求吊销或暂停对华及东南亚中转的英伟达芯片许可（补录）",
+   "explainer": "两党参议员要求商务部吊销或暂停发往中国以及马来西亚、泰国、越南、新加坡中间商的英伟达芯片和服务器许可，把更多 Megaspeed 关联方列入实体清单、发临时拒绝令、做独立实地最终用户核查。信里引报道称特朗普曾批准打击转运，但卢特尼克和凯斯勒拖延，这只是信中引述的指控。卢特尼克 12 月 17 日出席参院银行委听证。",
+   "noiseLevel": "L3",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://factrail.ai/news/nvidia-halts-china-ai-chip-shipments-us-export-controls-december-2026"
+  },
+  {
+   "id": "20261215-ai-guardrail",
+   "date": "2026-12-15",
+   "line": "ai",
+   "title": "特朗普在 G20 表示可与中国商谈 AI 护栏，但“完全拒绝”全球性监管机制",
+   "explainer": "据美联社，特朗普认为中美两大 AI 国家应牵头讨论护栏，可能再拉少数国家；直接引语只有“美国完全拒绝任何构建全球主义机制来限制或过度监管超级智能的企图”，愿意谈是记者转述。贝森特与何立峰 9 月宣布的对话（含严重事件通报渠道）仍停在宣布阶段：发布前评估、人类掌控两项没有新进展，“严重事件”定义未见共识，中方参会机构未扩大，特习晚宴通稿也没提 AI。",
+   "noiseLevel": "L2",
+   "direction": "neutral",
+   "tags": [],
+   "source": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/"
+  },
+  {
+   "id": "20261216-cn-qiushi",
+   "date": "2026-12-16",
+   "line": "cn",
+   "title": "《求是》第 24 期发表习近平文章《扎扎实实建设现代化产业体系》",
+   "explainer": "文章是 2017 年 10 月至 2026 年 1 月间相关论述的节录，把现代化产业体系列为“十五五”首要战略任务，强调智能化、绿色化、融合化和产业链“自主可控”，点名人工智能是新增长引擎。没有出现“卡脖子”“科技自立自强”“国防”“从严治党”等字眼，算是延续性表述，不是升级。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261215/727a4ac6955a46cc9769c84b20e3a14b/c.html"
   }
  ],
  "twNews": [
@@ -1383,8 +1468,8 @@
   }
  ],
  "meta": {
-  "syncDate": "2026-12-15",
-  "note": "检索 2026-12-14 约 12:30Z 至 2026-12-15 约 12:40Z。补录 12-11 BIS 量子/半导体四类物项全球许可规则（上次漏收，联邦纪事 12-15 正式刊登）。ccporg.org 本次抓取未获权限，跳过。特习迈阿密晚宴定于 12-15 晚（美东），本次同步时尚未举行。70 城房价已发布并写入；社零/固投/失业率与上次一致未重复写入。常委中仅习近平有新公开讲话（G20）；人民银行检索期内无新的政策利率或工具动作；无省部级以上新被查/双开通报。"
+  "syncDate": "2026-12-16",
+  "note": "检索 2026-12-15 约 12:40Z 至 2026-12-16 约 12:10Z。重点：特习多拉尔晚宴（仅中方通稿，白宫未发读出）；CSET/WSJ 解放军采购英伟达芯片研究；补录 12-14 参议员致卢特尼克信；卢特尼克参院银行委听证定于 12-17 尚未举行。ccporg.org 本次抓取未获权限，跳过。国家统计局/民政部/海关无新数据；人民银行无利率变动，仅有 12-15 买断式逆回购操作；无省部级以上新被查/双开通报（发改委处长级被查不收）。"
  },
  "memberUpdates": [
   {
@@ -1518,6 +1603,22 @@
    "quote": "保护主义保护不出新产业、新就业，也保护不出竞争力。",
    "source": "G20 迈阿密峰会第一阶段会议讲话（新华社）",
    "url": "https://www.news.cn/politics/leaders/20261215/8eafb5f7856349d089dce6e9f36090f4/c.html"
+  },
+  {
+   "pid": "xjp",
+   "date": "2026-12-15",
+   "topic": "us",
+   "quote": "双方要坚持建设性战略稳定关系定位不动摇",
+   "source": "特朗普举行的晚宴（新华社）",
+   "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html"
+  },
+  {
+   "pid": "xjp",
+   "date": "2026-12-16",
+   "topic": "ai",
+   "quote": "把握人工智能等新科技革命浪潮",
+   "source": "《求是》2026 年第 24 期（新华社）",
+   "url": "https://www.news.cn/politics/leaders/20261215/727a4ac6955a46cc9769c84b20e3a14b/c.html"
   }
  ],
  "formulations": [
@@ -1576,6 +1677,22 @@
    "level": "2",
    "quote": "会议强调，要加强党对经济工作的全面领导，认真落实党的二十届五中全会部署，扎扎实实做好全面从严治党各项工作，为经济社会发展提供根本保证。",
    "url": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"
+  },
+  {
+   "theme": "ai",
+   "doc": "《求是》2026 年第 24 期《扎扎实实建设现代化产业体系》",
+   "date": "2026-12-16",
+   "level": "1",
+   "quote": "一是智能化，把握人工智能等新科技革命浪潮，拓展信息化、数字化深度。",
+   "url": "https://www.news.cn/politics/leaders/20261215/727a4ac6955a46cc9769c84b20e3a14b/c.html"
+  },
+  {
+   "theme": "chip",
+   "doc": "《求是》2026 年第 24 期《扎扎实实建设现代化产业体系》",
+   "date": "2026-12-16",
+   "level": "1",
+   "quote": "实现重要产业链自主可控。",
+   "url": "https://www.news.cn/politics/leaders/20261215/727a4ac6955a46cc9769c84b20e3a14b/c.html"
   }
  ],
  "thermoUpdates": [
@@ -1623,7 +1740,7 @@
   }
  ],
  "tickerUpdates": [],
- "generatedAt": "2026-12-16T02:53:00Z",
+ "generatedAt": "2026-12-16T12:20:00Z",
  "pbocUpdates": [
   {
    "id": "omo",
@@ -1716,6 +1833,12 @@
    "t": "11 月金融数据：M2 +7.1% 持平，M1 回落至 +4.2%，社融存量增速降至 7.0%",
    "dir": "neu",
    "n": "前 11 个月新增人民币贷款 11.64 万亿、社融增量 30.21 万亿（同比少 3.18 万亿）；企业新发放贷款利率约 2.9%（同比降约 20bp）。M1 和社融走弱说明实体融资需求仍偏冷，为明年一季度降准降息提供理由。"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "5000 亿 6 个月期买断式逆回购缩量续作，同日开展 4000 亿 14 天期逆回购",
+   "dir": "neu",
+   "n": "当日 6 个月期到期 6000 亿，缩量续作净回笼 1000 亿；但叠加 3 个月期，12 月买断式逆回购合计净投放 2000 亿（11 月净回笼 3000 亿），14 天期跨年。属于年末流动性安排，不是利率信号。"
   }
  ],
  "trackUpdates": [
