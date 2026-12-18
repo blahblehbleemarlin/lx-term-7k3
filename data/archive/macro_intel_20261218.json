@@ -1,0 +1,203 @@
+{
+ "generatedAt": "2026-12-18T12:29:40Z",
+ "meta": {
+  "syncDate": "2026-12-18",
+  "note": "检索 2026-12-17 约 12:35Z 至 2026-12-18 约 12:50Z，并补录 12-12 卢小青、12-16 豪猪法案与台日协议。未能读取：ccporg.org（无访问权限，跳过）、中央纪委网站（验证码），故 12-17/18 的打虎与任免可能有遗漏；CNBC、NPR、The Hill 等页面未能读取。国家统计局/民政部/海关未查到新数据（11 月分年龄失业率已另行入库）；人民银行 12-18 仅查到 2465 亿元隔夜逆回购例行操作，LPR 12-21 公布；李强 12-18 主持国务院常务会议（公立医院改革、预算管理制度改革），只读到部分通稿，未收录语录；未查到重要文件新提法；美方《中国军力报告》尚未查到发布。"
+ },
+ "items": [
+  {
+   "id": "20261217-semi-lutnickhearing",
+   "date": "2026-12-17",
+   "line": "semi",
+   "title": "卢特尼克参院听证逾三小时：把 Megaspeed 迟迟未列入实体清单归咎于贝森特和格里尔主导的“贸易团队”",
+   "explainer": "卢特尼克作证说“我不是拖延的一方”，称因顾及对华经贸谈判，贝森特团队推迟了列单；贝森特 11 月的说法则相反，称财政部、国防部、国务院等已催了数月。他还说已有 12.7 万片 H200 凭许可输华，限电商和社交媒体用途；民主党参议员金安迪当场要求他辞职。核实差异：国务院最早何时提出列单，《财富》写 2025 年 9 月，雅虎新闻写 2026 年 9 月，未能以原始文件核定。",
+   "noiseLevel": "L3",
+   "loophole": "转运走私",
+   "tags": [],
+   "actor": "商务部",
+   "move": "policy",
+   "dir": "tighten",
+   "source": "https://finance.yahoo.com/markets/article/lutnick-points-finger-at-bessent-more-than-a-dozen-times-over-export-control-policy-181918537.html"
+  },
+  {
+   "id": "20261217-semi-cloudkillrule",
+   "date": "2026-12-17",
+   "line": "semi",
+   "title": "美商务部拟推两项新规：禁中国企业远程租用美国境内数据中心的受限芯片；要求芯片内置位置验证、流入中国即停用",
+   "explainer": "卢特尼克在听证会上说，远程访问限制将从海外数据中心扩大到美国境内，“未来几周”出台；位置验证规则的时间他先说一个月内，后又说几周内。据路透报道，阿里、腾讯曾考察租用美国数据中心算力，这正是要堵的口子。两项规则都还没有公布文本，适用范围和生效日未知。",
+   "noiseLevel": "L3",
+   "loophole": "云租用",
+   "tags": [],
+   "actor": "商务部",
+   "move": "policy",
+   "dir": "tighten",
+   "source": "https://www.yahoo.com/news/politics/articles/lutnick-says-alice-huang-indicted-162307839.html"
+  },
+  {
+   "id": "20261217-semi-megaspeedindictsoon",
+   "date": "2026-12-17",
+   "line": "semi",
+   "title": "【暗线】卢特尼克称司法部“很快”会起诉一名 Megaspeed 前高管及其同伙，司法部长布兰奇说并不知情",
+   "explainer": "卢特尼克说，据他所知预计两人会因参与芯片走私被起诉，但承认应由司法部决定；据雅虎新闻引 Politico，布兰奇表示不知道有即将提出的起诉。媒体称部分美国官员怀疑该前高管与中国情报部门有联系，北京否认，此说未经证实；目前没有看到针对这两人的公开起诉书。",
+   "noiseLevel": "L3",
+   "loophole": "转运走私",
+   "tags": [],
+   "actor": "商务部",
+   "move": "policy",
+   "dir": "bj-acquire",
+   "source": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal"
+  },
+  {
+   "id": "20261218-semi-dojkessler",
+   "date": "2026-12-18",
+   "line": "semi",
+   "title": "据路透：司法部曾要求就英伟达芯片走私案询问 BIS 主管凯斯勒",
+   "explainer": "据路透引知情人士报道，凯斯勒起初拒绝作答，并要求事先掌握下属与检方就此案的接触；一名政府官员称双方后来见了面。商务部否认不当干预，称属例行程序。这是匿名信源说法，未经证实，但说明负责执法的机构自身也进入了调查视野。",
+   "noiseLevel": "L3",
+   "loophole": "转运走私",
+   "tags": [],
+   "actor": "司法部",
+   "move": "policy",
+   "dir": "tighten",
+   "source": "https://www.usnews.com/news/world/articles/2026-12-18/exclusive-us-justice-department-sought-to-question-lutnick-lieutenant-over-role-in-nvidia-chip-smuggling-probe-sources-say"
+  },
+  {
+   "id": "20261217-semi-nvboardsummon",
+   "date": "2026-12-17",
+   "line": "semi",
+   "title": "参院银行委两党领袖要求英伟达董事长和三名董事 1 月公开作证，不来就发传票",
+   "explainer": "主席斯科特和首席民主党人沃伦致信英伟达律师，点名董事长、董事会国家安全委员会三名成员以及总法律顾问，同时要求 BIS 主管凯斯勒出席，12 月 31 日前答复。1 月新国会由民主党掌控后，预计沃伦接任主席，对英伟达和出口管制执法的监督会继续升温。",
+   "noiseLevel": "L3",
+   "loophole": "转运走私",
+   "tags": [],
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "source": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+  },
+  {
+   "id": "20261218-semi-chipbillsstandalone",
+   "date": "2026-12-18",
+   "line": "semi",
+   "title": "国防授权法再次卡壳，三部芯片法案改走单独表决：马斯特拟下周一提交众院",
+   "explainer": "众院 12 月 15 日以 212:216 再次否决国防授权法的辩论程序，芯片安全法、MATCH 法、AI Overwatch 法失去搭车机会。据 Semafor，众院外委会主席马斯特计划周一按“暂停规则”付表决（需三分之二多数），参院民主党尝试一致同意快速通过；班克斯说新国会也有机会单独立法。法案目前都还没有生效。",
+   "noiseLevel": "L3",
+   "loophole": "",
+   "tags": [],
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "source": "https://www.yahoo.com/news/politics/articles/fate-export-control-bills-unclear-095420845.html"
+  },
+  {
+   "id": "20261218-semi-mfalocation",
+   "date": "2026-12-18",
+   "line": "semi",
+   "title": "外交部回应美方芯片位置验证新规：立场“一贯”，未宣布反制",
+   "explainer": "法新社问及卢特尼克宣布的位置验证软件规则，外交部发言人郭嘉昆只说“中方在美国输华芯片问题上的立场是一贯的”。北京没有点名反对，也没有欢迎更多芯片，继续保留是否采购的主动权。",
+   "noiseLevel": "L2",
+   "loophole": "",
+   "tags": [],
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "source": "https://www.163.com/news/article/LEF1RAT900019B3E.html"
+  },
+  {
+   "id": "20261217-dip-truceextend",
+   "date": "2026-12-17",
+   "line": "dip",
+   "title": "商务部：中美将“落实吉隆坡经贸磋商联合安排进一步延期”，但未公布新的到期日",
+   "explainer": "被问到关税休战是否延长时，商务部发言人黄玲作出上述表态；格里尔此前也说可能在 1 月 10 日到期前短期续期。现行安排还包括 50% 关联方规则和中方部分出口管制的暂停。外交部 12 月 18 日称“没有更多信息可以补充”，所以目前是双方有意续期，正式文件和期限尚未出来。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.xinhuanet.com/20261217/78f690402f8048b58179d80e3809b457/c.html"
+  },
+  {
+   "id": "20261216-tw-porcupine",
+   "date": "2026-12-16",
+   "line": "tw",
+   "title": "美众院通过《豪猪法案》（S.1744），对台军售国会审查期缩至 15 天，待特朗普签署",
+   "explainer": "法案在参院已于 2025 年 12 月通过，把台湾纳入类似“北约+”的军售待遇，并要求国务院评估加快日本、澳大利亚等盟友向台湾转让美制装备。它缩短的是通报程序，不等于批准 140 亿美元军售；该案仍未通报国会，多名专家估计会拆成小包分批放行。",
+   "noiseLevel": "L3",
+   "tags": [
+    "us"
+   ],
+   "source": "https://focustaiwan.tw/politics/202612170012"
+  },
+  {
+   "id": "20261218-tw-japan3docs",
+   "date": "2026-12-18",
+   "line": "tw",
+   "title": "日本内阁通过修订后的安保三文件：五年防卫费约 66.3 万亿日元，约为现行 1.5 倍",
+   "explainer": "高市内阁 12 月 18 日临时阁议定案，2027 财年起五年防卫费约 66.3 万亿日元，含相关经费到 2031 财年约占 GDP 的 3%；是否引进核动力潜艇要在 2027 财年内得出结论。“不运进核武器”的例外没有写入文件。中国外交部定案前表示将“密切关注”，并强调日本的无核义务。本次所读报道未给出文件的对华和台湾表述原文。",
+   "noiseLevel": "L3",
+   "tags": [
+    "jp"
+   ],
+   "source": "https://www.daily.co.jp/society/main/2026/12/18/0021149554.shtml"
+  },
+  {
+   "id": "20261216-tw-japanefa",
+   "date": "2026-12-16",
+   "line": "tw",
+   "title": "台日签署《经济架构协议》，中方提出严正交涉",
+   "explainer": "双方在东京第 50 届经贸会议上签署，台湾外事部门希望据此推进半导体和 AI 合作。中国外交部 12 月 17 日称坚决反对建交国与台湾商签“具有主权意涵和官方性质的协定”，已向日方交涉。影响在于台日芯片供应链合作有了制度框架，中日关系又添一个摩擦点。",
+   "noiseLevel": "L2",
+   "tags": [
+    "jp"
+   ],
+   "source": "https://www.cna.com.tw/news/aipl/202612160299.aspx"
+  },
+  {
+   "id": "20261218-ai-huawei2m",
+   "date": "2026-12-18",
+   "line": "ai",
+   "title": "据路透：华为 2027 年 AI 芯片目标超 200 万片，但高带宽内存短缺可能拖后腿",
+   "explainer": "三名知情人士称这是规划指引，不是交付预测，约为 2026 年逾 100 万片的两倍。摩根士丹利估计，长鑫 11 月量产的 HBM3E 良率约 40%，2027 年国产供应只够约 80 万片加速器，华为已告知客户部分产品可能改用旧款 HBM。目标来自匿名信源，未经华为证实。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "direction": "neutral",
+   "source": "https://investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266"
+  },
+  {
+   "id": "20261218-ai-waico",
+   "date": "2026-12-18",
+   "line": "ai",
+   "title": "王毅将于 12 月 19 日在上海出席世界人工智能合作组织理事会全体会议",
+   "explainer": "外交部 12 月 18 日宣布。这是中国主导的 AI 治理平台，而特朗普在 G20 刚表示“完全拒绝”全球性监管机制，两国在 AI 治理上各走各路。财政部主导的中美 AI 对话在检索期内没有查到新进展，“严重事件”定义和中方参会机构也没有新消息。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "direction": "neutral",
+   "source": "https://www.chinanews.com.cn/gn/2026/12-18/10751039.shtml"
+  },
+  {
+   "id": "20261212-cn-luxiaoqing",
+   "date": "2026-12-12",
+   "line": "cn",
+   "title": "（补录）江西省委原常委、宣传部原部长卢小青被查",
+   "explainer": "中央纪委国家监委网站 12 月 12 日通报，卢小青涉嫌严重违纪违法，接受纪律审查和监察调查；据香港 01，她卸任不足一个月。官方通报没有写她是否为中央委员或候补中央委员。此条前几日漏收，今日补上。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.news.cn/legal/20261212/7e348839027b4fc0834693b037b4b4a7/c.html"
+  }
+ ],
+ "formulations": [],
+ "statements": [],
+ "thermoUpdates": [],
+ "pbocUpdates": [],
+ "pbocEvents": [],
+ "tickerUpdates": [],
+ "memberUpdates": [
+  {
+   "id": "lxq",
+   "name": "卢小青",
+   "role": "江西省委原常委、宣传部原部长",
+   "status": "fallen",
+   "fall": "2026-12-12 涉嫌严重违纪违法，接受中央纪委国家监委审查调查",
+   "cat": "party",
+   "date": "2026-12-12",
+   "note": "（补录）卸任后被查；官方通报未写明是否为中央委员或候补中央委员。"
+  }
+ ]
+}
