@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T01:55:28Z",
+ "ts": "2026-12-21T02:43:15Z",
  "pm": {
   "party": {
    "top": [
@@ -69,7 +69,8 @@
     }
    ],
    "vol": "5052.2K",
-   "url": "https://kalshi.com/markets/kxtaipeimayor"
+   "url": "https://kalshi.com/markets/kxtaipeimayor",
+   "stale": true
   },
   "ntp": {
    "top": [
@@ -83,7 +84,8 @@
     }
    ],
    "vol": "767.8K",
-   "url": "https://kalshi.com/markets/kxnewtaipeimayor"
+   "url": "https://kalshi.com/markets/kxnewtaipeimayor",
+   "stale": true
   },
   "txg": {
    "top": [
@@ -101,7 +103,8 @@
     }
    ],
    "vol": "190.0K",
-   "url": "https://kalshi.com/markets/kxtaichungmayor"
+   "url": "https://kalshi.com/markets/kxtaichungmayor",
+   "stale": true
   },
   "khh": {
    "top": [
@@ -119,7 +122,8 @@
     }
    ],
    "vol": "290.3K",
-   "url": "https://kalshi.com/markets/kxkaohsiungmayor"
+   "url": "https://kalshi.com/markets/kxkaohsiungmayor",
+   "stale": true
   },
   "party": {
    "top": [
@@ -137,8 +141,16 @@
     }
    ],
    "vol": "129.1K",
-   "url": "https://kalshi.com/markets/kxtaiwanlocal"
+   "url": "https://kalshi.com/markets/kxtaiwanlocal",
+   "stale": true
   }
  },
- "err": []
+ "err": [
+  "ks:tpe:KXTAIPEIMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:ntp:KXNEWTAIPEIMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:txg:KXTAICHUNGMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:khh:KXKAOHSIUNGMAYOR:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:party:KXTAIWANLOCAL:HTTPError:HTTP Error 429: Too Many Requests",
+  "ks:party:KXTAIWANLOCALELECTION:HTTPError:HTTP Error 429: Too Many Requests"
+ ]
 }
