@@ -1,0 +1,129 @@
+{
+  "generatedAt": "2026-12-21T12:28:36Z",
+  "meta": {
+    "syncDate": "2026-12-21",
+    "note": "周一，检索 2026-12-18 约 12:50Z 至 2026-12-21 约 12:30Z（接上次同步）。来源：路透（经 newstribune/AnewZ 转载）、TNW、Quartz、21经济网（央视新闻）、新华网、中新网、科技日报、自由时报。未能读取：ccporg.org（抓取权限未获批，跳过）、华邮、CNBC、US News、Digitimes。国家统计局/民政部/海关未查到新数据；未查到重要文件新提法；未查到常委新的可引原话；美方《中国军力报告》仍未查到发布；中美 AI 安全对话未查到新进展；众院对参院芯片法案包的表决（美东 12-21）结果未出。"
+  },
+  "items": [
+    {
+      "id": "20261218-semi-entity47",
+      "date": "2026-12-18",
+      "line": "semi",
+      "title": "美商务部把 47 家实体列入实体清单，含 Megaspeed 印尼子公司、10 余家台湾企业",
+      "explainer": "卢特尼克参院听证次日，BIS 以“向未授权用户转移先进算力、服务中国超级智能研发”为由，把新加坡 13、台湾 12、马来西亚 9 等共 47 个条目列入清单，涉及远程提供算力的云服务商；12-18 生效，许可一律推定拒绝，12-22 正式刊登联邦公报。据 TNW 报道，规则文本只提“中国的超级智能工作”，未点名中国国家安全部或军方。",
+      "noiseLevel": "L4",
+      "actor": "商务部",
+      "move": "policy",
+      "dir": "tighten",
+      "loophole": "云租用",
+      "tags": [],
+      "source": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
+    },
+    {
+      "id": "20261220-semi-senatepkg",
+      "date": "2026-12-20",
+      "line": "semi",
+      "title": "参院一致同意通过三合一芯片出口管制法案包，众院拟 12-21 表决",
+      "explainer": "国防授权法卡壳后，参院把《AI 监督法》（班克斯）、《芯片安全法》（芯片须可追踪防走私）和《MATCH 法》（施压盟友限制向中国出售和维修 ASML、东京电子等设备）打包，12-20 凌晨以一致同意通过，并赋予国会对先进芯片出口的审查权。据路透，马斯特预计众院周一表决；英伟达未回应。报道未给出法案编号，以国会原文为准。",
+      "noiseLevel": "L4",
+      "actor": "国会",
+      "move": "policy",
+      "dir": "tighten",
+      "loophole": "转运走私",
+      "tags": [],
+      "source": "https://www.newstribune.com/news/2026/dec/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/"
+    },
+    {
+      "id": "20261221-semi-mfacounter",
+      "date": "2026-12-21",
+      "line": "semi",
+      "title": "外交部郭嘉昆：对参院芯片法案“将采取坚决措施”保护中国企业",
+      "explainer": "郭嘉昆说中方“坚决反对美方泛化国家安全，滥用出口管制，滥行非法制裁”，并称将“采取坚决措施”维护主权安全发展利益、保护中国企业正当权益。比 12-17/18 的“立场一贯”措辞更硬，但仍未公布具体反制清单。",
+      "noiseLevel": "L3",
+      "actor": "北京",
+      "move": "counter",
+      "dir": "bj-block",
+      "loophole": "",
+      "tags": [],
+      "source": "https://www.21jingji.com/article/20261221/herald/94a751d22b013765a4b33dfffeb0b2c0.html"
+    },
+    {
+      "id": "20261220-cn-hubing",
+      "date": "2026-12-20",
+      "line": "cn",
+      "title": "国家文物局原党组成员、副局长胡冰被查",
+      "explainer": "中央纪委国家监委 12-20 通报，胡冰涉嫌严重违纪违法接受审查调查；这是本周继吉林省委常委邱江之后又一名中管干部落马，反腐节奏年底未放缓。",
+      "noiseLevel": "L3",
+      "tags": [],
+      "source": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml"
+    },
+    {
+      "id": "20261218-cn-zhangliang",
+      "date": "2026-12-18",
+      "line": "cn",
+      "title": "湖南省政协原副主席张灼华被开除公职，民航局原纪检组长梁潮平被开除党籍",
+      "explainer": "中央纪委国家监委 12-18 同日通报两起处分：张灼华“严重职务违法”被开除公职，梁潮平“严重违纪违法”被开除党籍，两案将进入司法程序。",
+      "noiseLevel": "L2",
+      "tags": [],
+      "source": "https://www.stdaily.com/web/gdxw/2026-12/18/content_632608.html"
+    }
+  ],
+  "formulations": [],
+  "statements": [],
+  "thermoUpdates": [],
+  "pbocUpdates": [
+    {
+      "id": "lpr1",
+      "value": "3.0%",
+      "date": "截至 2026-12 连续 19 个月不变",
+      "light": "y"
+    },
+    {
+      "id": "lpr5",
+      "value": "3.5%",
+      "date": "截至 2026-12 连续 19 个月不变",
+      "light": "y"
+    }
+  ],
+  "pbocEvents": [
+    {
+      "d": "2026-12-21",
+      "t": "12 月 LPR 维持不变：1 年期 3.0%、5 年期以上 3.5%",
+      "dir": "neu",
+      "n": "年内最后一期报价连续第 19 个月不动；中央经济工作会议虽点名“降准降息”，但美联储刚加息、中美利差扩大，降息预计等到明年一季度。"
+    }
+  ],
+  "tickerUpdates": [],
+  "memberUpdates": [
+    {
+      "id": "hubing",
+      "name": "胡冰",
+      "role": "国家文物局原党组成员、副局长",
+      "status": "fallen",
+      "fall": "2026-12-20 涉嫌严重违纪违法接受审查调查",
+      "cat": "party",
+      "date": "2026-12-20",
+      "note": "中管干部被查；未查到其为中央委员或候补中央委员。"
+    },
+    {
+      "id": "zzh",
+      "name": "张灼华",
+      "role": "湖南省政协原副主席",
+      "status": "fallen",
+      "fall": "2026-12-18 严重职务违法被开除公职",
+      "cat": "party",
+      "date": "2026-12-18",
+      "note": "副省级，已开除公职，移送检察机关；未查到其为中央委员或候补中央委员。"
+    },
+    {
+      "id": "lcp",
+      "name": "梁潮平",
+      "role": "中国民航局原党组成员、纪检组组长",
+      "status": "fallen",
+      "fall": "2026-12-18 严重违纪违法被开除党籍",
+      "cat": "party",
+      "date": "2026-12-18",
+      "note": "中管干部被开除党籍；未查到其为中央委员或候补中央委员。"
+    }
+  ]
+}
