@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-23T12:10:00Z",
+  "meta": {"syncDate": "2026-12-23", "note": "检索 2026-12-22 北京时间约 16:00 至 12-23 约 20:00 的新增动态；ccporg.org 人事列表本次未能打开已跳过；国家统计局、民政部、海关、人民银行检索期内无新发布数据；12-22 外交部例行会仅称“昨天已做出回应”，无新表态未收录；青海省信用担保集团总经理林博被查属省属企业，低于收录门槛。"},
+  "items": [
+    {"id":"20261222-semi-trumpweighsign","date":"2026-12-22","line":"semi","title":"特朗普对是否签署《出口管制现代化法案》不表态：“再看看”，担心芯片股大跌","explainer":"参众两院全票通过的芯片出口管制法案已送到白宫，特朗普 12-22 只说“我刚收到，正在看”，并对《华尔街日报》表示法案可能让芯片股“大幅下跌”。法案把芯片分为“受限”（含 Blackwell，禁止对华发证）和“受管”（含 H200，发证需提前 15 天通知国会）两级，还管云租用和出口后追踪。总统迟疑意味着否决或拖延的可能性上升，但两院一致通过的票数足以推翻否决。","noiseLevel":"L3","actor":"白宫","move":"policy","dir":"loosen","loophole":"云租用","tags":[],"source":"https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"},
+    {"id":"20261222-semi-ndrcduv","date":"2026-12-22","line":"semi","title":"据 FT：发改委约谈长鑫、长江存储，摸底 DUV 光刻机和关键备件库存","explainer":"据《金融时报》援引两名知情人士报道，发改委上周约谈长鑫存储和长江存储，要求报告深紫外光刻设备和关键备件存量，并在研究反制措施；路透称无法立即核实，未经证实。这说明北京在为美国新法可能切断设备维修和零件供应做压力测试，存储芯片厂首当其冲。","noiseLevel":"L3","actor":"发改委","move":"counter","dir":"bj-block","loophole":"","tags":[],"source":"https://www.yahoo.com/news/articles/china-summons-chipmakers-over-threat-052857031.html"},
+    {"id":"20261222-semi-intelchina","date":"2026-12-22","line":"semi","title":"据路透独家：字节、阿里、腾讯承诺采购逾 200 万颗英特尔 AI 芯片，英伟达在华受阻","explainer":"路透援引三名知情人士称，三家中国大厂承诺购买超过 200 万颗英特尔“Crescent Island”芯片，潜在金额 160 亿至 220 亿美元，但尚未下正式订单，预计 2027 年二季度量产；均为匿名信源，未经证实，各公司未回应。英伟达 RTX Pro 5500 对华出货已暂停，中国买家在转向合规的替代美国供应商，但国会新法可能连这条路也收窄。","noiseLevel":"L3","actor":"阿里","move":"counter","dir":"bj-open","loophole":"","tags":[],"source":"https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"},
+    {"id":"20261222-cn-pscquake","date":"2026-12-22","line":"cn","title":"政治局常委会开会部署甘肃会宁 5.8 级地震抗震救灾，习近平主持","explainer":"新华社通稿称会宁地震“造成重大人员伤亡”，要求“坚决打赢抗震救灾这场硬仗”“确保受灾群众安全温暖过冬”，并借岁末年初部署风险排查。通稿提到地震发生时习近平正在美国出席 G20 峰会并当即作指示，刘国中率国务院工作组赴灾区。常委会专门开会说明灾情严重，也是年底稳定压力的信号。","noiseLevel":"L3","tags":[],"source":"https://xuexi.voc.com.cn/news/202612/34583168.html"},
+    {"id":"20261221-dip-helifengjapan","date":"2026-12-21","line":"dip","title":"何立峰会见关西经济界访华团，对高市涉台言论和日本新安保文件表达关切","explainer":"据时事通信社报道，何立峰 12-21 在北京会见关西经济联合会会长松本正义等两年来首个大型关西访华团，敦促日本政府坚持“正确立场”，并暗示经济和政治问题不能分开。中方原文通稿暂未检索到，表述以日方转述为准。北京在拉日本商界的同时，继续用经贸关系施压高市政府。","noiseLevel":"L2","tags":["jp"],"source":"https://www.nippon.com/en/articles/-/59334"},
+    {"id":"20261221-dip-warrennvhf","date":"2026-12-21","line":"dip","title":"沃伦、舒默等民主党参议员致信司法部，要求严审英伟达近 130 亿美元收购 Hugging Face","explainer":"即将掌握参院的民主党人（沃伦、舒默联署，坎特韦尔、希夫签名）要求司法部反垄断局审查该交易，违法就阻止，理由是英伟达会“既当 AI 市场的老板又当卖家”。这是 1 月 3 日新国会就职前，民主党对英伟达从出口管制扩展到反垄断的又一轮施压；内容据二手转述（CASRAI 引沃伦办公室新闻稿），原信未直接读取。","noiseLevel":"L2","tags":[],"source":"https://casrai.org/news/senate-democrats-urge-doj-block-nvidia-hugging-face-deal-2026"},
+    {"id":"20261222-tw-cgaregional","date":"2026-12-22","line":"tw","title":"台湾海巡署把 52 艘多用途巡防艇下放六个地区分署，1 月 1 日起“岸海合一”","explainer":"海巡署长张忠龙 12-21 主持交接，这批艇从海洋总队改归地区分署指挥，目的是缩短对大陆灰色地带行动的反应时间、补近岸巡逻漏洞。但海巡人力缺口超过 1300 人，立法机构监督单位警告有船没人开。","noiseLevel":"L2","tags":["tw"],"source":"https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy"},
+    {"id":"20261222-tw-plamedian","date":"2026-12-22","line":"tw","title":"解放军 12-22 午间出动 14 架次，11 架次越过海峡中线；日本另为一架中国无人机穿越与那国—台湾间隙紧急升空","explainer":"据 The War Post 汇总台防务部门通报：截至 12-22 早 6 点 24 小时内 9 架次、6 艘舰、1 艘公务船，当日中午又一波 14 架次（歼-10、歼-16、苏-30、运-9 电子侦察机），11 架次越中线；日本统合幕僚监部称一架无人机经与那国岛和台湾之间往返太平洋。规模属常态，但在美国芯片法案和军售悬而未决时持续维持压力。","noiseLevel":"L2","tags":["pla"],"source":"https://thewarpost.com/conflicts/taiwan-strait/"}
+  ],
+  "formulations": [],
+  "statements": [],
+  "thermoUpdates": [],
+  "pbocUpdates": [],
+  "pbocEvents": [],
+  "tickerUpdates": [],
+  "memberUpdates": []
+}
