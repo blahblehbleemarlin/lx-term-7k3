@@ -1542,6 +1542,77 @@
     "pla"
    ],
    "source": "https://thewarpost.com/conflicts/taiwan-strait/"
+  },
+  {
+   "id": "20261224-dip-truceext",
+   "date": "2026-12-24",
+   "line": "dip",
+   "title": "中美关税休战延长六个月：吉隆坡联合安排由 2027-01-10 延至 2027-07-10",
+   "explainer": "美方 12-23 由贝森特、格里尔发联合声明宣布，中国商务部 12-24 确认“在两国元首迈阿密会晤重要共识的战略引领下”达成延期共识，双方将“根据各自国内程序，适时公布落实延期的相关公告”。原定 1 月 10 日的悬崖被推后半年，但商务部原文没有逐项列出关税、稀土管制、50% 关联方规则暂停是否全部顺延，要等后续公告。核实差异：部分转载称系发言人黄玲在例行发布会上宣布，财新原文写的是“据商务部官网消息”。",
+   "noiseLevel": "L4",
+   "tags": [],
+   "source": "https://international.caixin.com/2026-12-24/102518505.html"
+  },
+  {
+   "id": "20261223-semi-trumptradewar",
+   "date": "2026-12-23",
+   "line": "semi",
+   "title": "特朗普称芯片出口管制法案“可能引发大规模贸易战”，外界解读为暗示否决",
+   "explainer": "据《华尔街日报》采访和后续短信，特朗普称《出口管制现代化法案》“likely cause a large-scale trade war”，并说要“对中国强硬但尊重”；同日在农业法案签署仪式上说要把 Blackwell 等最先进芯片留给美国、其他“很好的芯片”可卖往全世界。他尚未表态签或否，按 10 天规则签署期限约在 1 月 1 日前后；参众两院均一致通过，票数足以推翻否决。",
+   "noiseLevel": "L4",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "loosen",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+  },
+  {
+   "id": "20261223-semi-rareearthban",
+   "date": "2026-12-23",
+   "line": "semi",
+   "title": "据路透独家：北京考虑扩大稀土出口管制直至全面禁运，以报复美国芯片法案",
+   "explainer": "据路透援引三名知情人士报道，未经证实：北京在考虑更广的稀土出口限制，包括可能的全面禁止，并考虑把管制延伸到含中国稀土的外国芯片设备，欧洲设备商自 10 月起已被警告。路透称无法确定北京是否已决定实施；中国半导体行业协会一度发声明呼吁制裁外企、重估美国芯片关税，随后从官网撤下。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+  },
+  {
+   "id": "20261223-ai-minimaxm4",
+   "date": "2026-12-23",
+   "line": "ai",
+   "title": "据彭博：MiniMax 发布适配昇腾的 M4 模型，用 SSD 替代部分 HBM 绕开内存瓶颈",
+   "explainer": "首尔经济日报转述彭博报道：MiniMax 的基础模型 M4 针对华为昇腾等国产芯片优化，并发布把大量推理数据存到 SSD 而非 HBM 的软件；DeepSeek、月之暗面也已用昇腾做训练。这说明中国厂商在用软件绕开 HBM 短缺，但字节研究人员估计美国头部实验室预训练数据量接近 200 万亿 token，仍数倍于国内。属二手转述，未见原始技术文档。",
+   "noiseLevel": "L2",
+   "direction": "narrow",
+   "tags": [],
+   "source": "https://en.sedaily.com/world/2026/12/23/china-counters-us-chip-law-with-homegrown-ai-chips"
+  },
+  {
+   "id": "20261224-cn-huhenghua",
+   "date": "2026-12-24",
+   "line": "cn",
+   "title": "二十届中央委员、重庆市原市长胡衡华被“双开”并移送起诉",
+   "explainer": "中央纪委国家监委通报（《人民日报》12-24 刊发）：胡衡华“搞家族式腐败”“非法收受巨额财物”“滥用职权，违规决策”，在十八大后“不收敛、不收手”，开除党籍待中央全会追认。这是继易炼红（12-21）之后又一名中央委员被双开，据香港01报道两人曾“搭班”；年末清理中委的节奏在加快。",
+   "noiseLevel": "L4",
+   "tags": [],
+   "source": "https://www.sohu.com/a/1119064092_120578424"
+  },
+  {
+   "id": "20261224-tw-pla23",
+   "date": "2026-12-24",
+   "line": "tw",
+   "title": "解放军 23 架次军机、6 艘舰艇在台周边活动，19 架次越过海峡中线",
+   "explainer": "台防务部门通报截至 12-24 早 6 时：23 架次军机、6 艘解放军舰艇和 5 艘公务船，19 架次越线，较前一日（17 架次）上升。属于常态化压力，未见大规模演习迹象。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://news.webindia123.com/news/Articles/World/20261224/4536939.html"
   }
  ],
  "twNews": [
@@ -1967,8 +2038,8 @@
   }
  ],
  "meta": {
-  "syncDate": "2026-12-23",
-  "note": "检索 2026-12-22 北京时间约 16:00 至 12-23 约 20:00 的新增动态；ccporg.org 人事列表本次未能打开已跳过；国家统计局、民政部、海关、人民银行检索期内无新发布数据；12-22 外交部例行会仅称“昨天已做出回应”，无新表态未收录；青海省信用担保集团总经理林博被查属省属企业，低于收录门槛。"
+  "syncDate": "2026-12-24",
+  "note": "检索 2026-12-23 北京时间约 20:00 至 12-24 约 15:30 的新增动态；ccporg.org 人事列表本次未能打开已跳过；国家统计局、民政部、海关、人民银行检索期内无新发布数据，无新的重要文件提法；常委检索期内无可核实的新表态未收录。"
  },
  "memberUpdates": [
   {
@@ -2130,6 +2201,16 @@
    "cat": "party",
    "date": "2026-12-21",
    "note": "央企班子成员；由国资委党委作出处分，天津市监委移送检察机关。"
+  },
+  {
+   "id": "hhh",
+   "name": "胡衡华",
+   "role": "重庆市委原副书记、市政府原市长",
+   "status": "fallen",
+   "fall": "2026-12-24 被开除党籍和公职，移送检察机关审查起诉",
+   "cat": "party",
+   "date": "2026-12-24",
+   "note": "二十届中央委员（开除党籍待中央全会追认）；通报点名“搞家族式腐败”“滥用职权，违规决策”。"
   }
  ],
  "statements": [
@@ -2309,7 +2390,7 @@
   }
  ],
  "tickerUpdates": [],
- "generatedAt": "2026-12-23T12:10:00Z",
+ "generatedAt": "2026-12-24T07:50:00Z",
  "pbocUpdates": [
   {
    "id": "omo",
