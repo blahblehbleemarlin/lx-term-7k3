@@ -1,6 +1,574 @@
 {
  "items": [
   {
+   "id": "20261230-tw-taochipbill",
+   "date": "2026-12-30",
+   "line": "tw",
+   "title": "国台办朱凤莲：民进党当局对美芯片法案“不反对反而强调遵守”，是“媚美”、出卖台湾产业利益",
+   "explainer": "据路透 12-30 报道，国台办发言人朱凤莲在例行发布会上把矛头从华盛顿转向台北，称民进党当局对损害台湾利益的美方举措不反对、反而强调配合，是“谋独”“媚美”、出卖台湾产业利益，并称美方法案“必然”冲击台湾半导体供应链（“必然”一句为路透转述）。这说明北京在不打破中美休战的前提下，把芯片法案的舆论反击引向台湾执政党。本条依据路透转载稿，国台办官方实录尚未见到，原话以官方辑录为准。",
+   "noiseLevel": "L3",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://srnnews.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/"
+  },
+  {
+   "id": "20261230-tw-pla5",
+   "date": "2026-12-30",
+   "line": "tw",
+   "title": "台防务部门：12-29 至 12-30 早 6 时解放军军机 5 架次，其中 4 架次越过中线，另有 5 艘舰艇、1 艘海警船",
+   "explainer": "解放军空中活动在 12-27 归零后小幅回升：12-29 早 6 时前一日为 7 架次、6 艘舰艇，12-30 早 6 时前一日为 5 架次，4 架次越过中线进入北部和西南空域，另有 1 个气球。12 月累计已记录解放军军机 151 架次、舰船 232 艘次，整体仍处于低位、以舰艇常态存在为主。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.taiwannews.com.tw/news/6494435"
+  },
+  {
+   "id": "20261229-tw-mofatrump",
+   "date": "2026-12-29",
+   "line": "tw",
+   "title": "台湾当局连续驳斥特朗普“芯片几乎都在中国（台湾！）”说法；赖清德会见美众议员金映玉称“台湾就是台湾”",
+   "explainer": "特朗普 12-27 在宣布不签署出口管制法案的帖文中写“几乎所有芯片都在中国（台湾！）制造”，台湾外交部 12-28 发声明称台湾不属于中华人民共和国，12-29 发言人萧光玮称相关言论“错误”、无助于台美维持民主半导体供应链领先地位；林佳龙称“美国的 AI 雄心需要台湾”，卓荣泰称台湾定位“不应由地理定义”；国民党文传会主委陈以信质问赖政府若美国政策重大转向有何具体对策。核实差异：《台北时报》引述的特朗普原话是“台湾……就是中国”，美联社引述的是“（台湾！）”括号版本，两者措辞不同，可能分别出自帖文与发给共和党议员的私信，尚未见原件对照。另据印度《The Week》单一信源称 140 亿美元对台军售已被冻结，并称特朗普私信警告限制对华芯片会让中国攻台“不可避免”，未经证实；美国务院只表示对台政策“不变”。",
+   "noiseLevel": "L3",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
+  },
+  {
+   "id": "20261228-semi-mfamaoning",
+   "date": "2026-12-28",
+   "line": "semi",
+   "title": "外交部毛宁：法案“严重背离两国元首共识”，敦促美方“不得推动法案落地实施”",
+   "explainer": "特朗普表示不签字但放行后，外交部 12-28 例行记者会称法案将冲击全球半导体产供链和国际 AI 合作，要求美方停止把经贸科技问题“政治化、武器化”，否则“中方必将坚决反制”。北京把法案与元首共识、经贸磋商安排挂钩，暗示刚延长的关税休战可能受影响，但仍未出具体招。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-28/10755981.shtml"
+  },
+  {
+   "id": "20261228-ai-ailawdraft",
+   "date": "2026-12-28",
+   "line": "ai",
+   "title": "国务院把《人工智能法草案》提请全国人大常委会审议，司法部长贺荣作说明",
+   "explainer": "12-28 开幕的十四届全国人大常委会第二十六次会议首次收到人工智能法草案，立法目的写为“统筹发展和安全，充分释放人工智能发展活力，有效防范人工智能安全风险”。这是中国第一部 AI 专门法进入立法程序，通稿未公布具体条款；按惯例首次审议后会公开征求意见，届时才能看出对大模型备案、安全评估的硬约束。",
+   "noiseLevel": "L3",
+   "direction": "neutral",
+   "tags": [],
+   "source": "https://www.news.cn/politics/leaders/20261228/7f2318ed687b4fcba11e4cd8fa2eb82f/c.html"
+  },
+  {
+   "id": "20261228-semi-marketreact",
+   "date": "2026-12-28",
+   "line": "semi",
+   "title": "法案放行后首个交易日：恒生科技跌 3.5%，中芯国际跌 5.2% 创 18 个月收盘新低",
+   "explainer": "据路透（经 Business Recorder 转载），12-28 恒指跌 1.4%、恒生科技指数跌 3.5%，智谱（Z.AI）跌 19%，中芯国际跌 5.2%；南华期货称“海外 AI 芯片可得性下降”拖慢国内算力扩张。市场把法案理解为美方实质收紧，并在押注北京反制，但截至 12-29 北京仍未出具体措施。",
+   "noiseLevel": "L2",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.brecorder.com/news/40455743/hk-shares-slide-china-edges-lower-as-us-chip-curbs-weigh"
+  },
+  {
+   "id": "20261228-tw-usmaritime",
+   "date": "2026-12-28",
+   "line": "tw",
+   "title": "美国务院表态“反对”中方在台湾以东的所谓海上执法行动，称其“蓄意胁迫、破坏稳定”",
+   "explainer": "交通运输部 12-26 宣布结束在台湾以东为期四天的“海上交通专项执法行动”，据新华社海警曾登临检查过往船只。美国务院发言人回复中央社称反对这类行动，敦促北京停止对台施压、与台湾民选当局对话，并重申航行自由。中方灰色地带手段从台海延伸到台湾东侧航道，美方用书面表态而非军事动作回应。",
+   "noiseLevel": "L3",
+   "tags": [
+    "us"
+   ],
+   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870225"
+  },
+  {
+   "id": "20261228-tw-pla0",
+   "date": "2026-12-28",
+   "line": "tw",
+   "title": "台防务部门：截至 12-28 早 6 时零架次解放军军机、6 艘舰艇",
+   "explainer": "连续第二天未侦获解放军军机，舰艇由 5 艘增至 6 艘。空中活动骤停与海上维持并存，较可能与年末训练节奏有关，不宜解读为降温信号。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.defconlevel.com/alert/2026-12-28-taiwan-ministry-of-national-defense-6-plan-vessels-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
+  },
+  {
+   "id": "20261228-semi-inpretaliation",
+   "date": "2026-12-28",
+   "line": "semi",
+   "title": "《亚洲时报》分析：北京可能以磷化铟出口限制报复芯片法案，避免直接动稀土以免撕破休战",
+   "explainer": "《亚洲时报》12-28 分析称，稀土全面禁运会违反釜山休战安排，北京更可能动用不在休战范围内的磷化铟（光模块关键材料，中国约占全球精炼铟 70%）作为反制；华盛顿咨询公司 Capstone 分析师预计美国联邦通信委员会 2027 年初会限制中国光模块，中方可能以磷化铟出口限制回应。这是分析和预测，并非官方动作。核实差异：该文称法案将于 1 月 2 日不经签字生效，印度《The Week》写为 1 月 1 日，台湾经济部长龚明鑫的转述也写 1 月 1 日，以国会正式记录为准。",
+   "noiseLevel": "L2",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/"
+  },
+  {
+   "id": "20261228-cn-ccdi11",
+   "date": "2026-12-28",
+   "line": "cn",
+   "title": "中纪委 11 月八项规定月报：查处 43332 起，其中省部级 1 起，形式主义官僚主义占 83.3%",
+   "explainer": "中央纪委国家监委 12-28 公布 11 月数据：全国查处违反中央八项规定精神问题 43332 起，处理 50471 人，其中党纪政务处分 35422 人；省部级 1 起、地厅级 146 起；形式主义、官僚主义问题 19422 起，占 83.3%。这是连续第 159 个月公布月报，说明年末作风整治的重点仍是形式主义而非吃喝送礼。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://news.sina.cn/gn/2026-12-28/detail-inkfsswh6046252.d.html"
+  },
+  {
+   "id": "20261227-semi-trumpnosign",
+   "date": "2026-12-27",
+   "line": "semi",
+   "title": "特朗普再次改口：不签署《2026 年出口管制现代化法案》，但放任其不经签字自动成为法律",
+   "explainer": "特朗普 12-27 在社交媒体发文说不会签署这部国会一致通过的芯片出口管制法案，称它“严重损害我们与中国的关系”，但会让它“向前推进”。按宪法 10 天规则，法案将在本届国会 1 月 3 日结束前自动生效：Blackwell 等“受限”芯片不得对华发证，H200 等“受管”芯片出口须提前 15 天通知国会，并限制云租用、要求追踪出口芯片。白宫不签字等于表态不认同，后续执行力度仍取决于商务部。",
+   "noiseLevel": "L4",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+  },
+  {
+   "id": "20261227-dip-probesdone",
+   "date": "2026-12-27",
+   "line": "dip",
+   "title": "商务部完成对美两起贸易壁垒调查，结论“适时公布”，暂不出手",
+   "explainer": "这两起调查是 3 月对美方 301 调查的对等反制，9 月延期至 12-27。商务部说已依法作出最终结论，但暂不公布（据路透）。在休战刚延到 2027-07-10、芯片法案即将生效的节点，北京把结论握在手里，可作为日后反制的现成工具。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
+  },
+  {
+   "id": "20261227-cn-renzhufeng",
+   "date": "2026-12-27",
+   "line": "cn",
+   "title": "江西省委原常委、原常务副省长任珠峰被查（周末打虎）",
+   "explainer": "中纪委 12-27 晚通报任珠峰涉嫌严重违纪违法接受审查调查。他出身中国五矿（曾任副总经理、五矿资本董事长），2021 年调任江西，2023 年起任常务副省长，据报道 2026 年 11 月刚辞去副省长职务。金融央企背景干部再落马，延续了今年对金融系统和地方“一把手”副手的清理。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.thepaper.cn/newsDetail_forward_34798190"
+  },
+  {
+   "id": "20261227-tw-plalull",
+   "date": "2026-12-27",
+   "line": "tw",
+   "title": "解放军台海空中活动骤降：12-26 仅 1 架次、12-27 零架次，舰艇维持 5 艘",
+   "explainer": "据台湾防务部门每日通报，12-24 的 23 架次高点后，军机迅速回落到 1 架次和 0 架次，但海军舰艇每天仍有 5 艘、公务船 3–4 艘在周边。圣诞—元旦间空中降温、海上维持存在，是近年年底常见节奏，暂无大规模演习迹象。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.mnd.gov.tw/en/News/PLAAct/88579"
+  },
+  {
+   "id": "20261227-tw-arms2027",
+   "date": "2026-12-27",
+   "line": "tw",
+   "title": "据《台北时报》引述安全消息人士：2027 年将是对台军售交付高峰，F-16V 再交 55 架",
+   "explainer": "报道称 66 架 F-16V 已到 11 架、其余 55 架明年交付，另有 4 架 MQ-9B、6 套爱国者 PAC-3 和 3 套 NASAMS 明年到位，海鲲号潜舰本月开始深海测试。均为匿名消息来源，未经官方证实；报道未提及约 140 亿美元军售包的审批进展。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870150"
+  },
+  {
+   "id": "20261227-dip-farmdead",
+   "date": "2026-12-27",
+   "line": "dip",
+   "title": "特朗普称因芯片法案，中方原本准备翻倍的美国农产品采购“已经死了”",
+   "explainer": "特朗普 12-27 在放行芯片出口管制法案的同一篇长帖里说，中国本打算大幅增购美国农产品，“现在全都死了”，并称农民将付出“很大代价”，但没给出具体采购数字。据 Capital Press 引美国农业部数据，2026 年 1–10 月对华农产品出口同比 +104%；这意味着白宫把国会立法与刚延长的关税休战成果对立起来，农业州议员和北京的反制方向（农产品是传统筹码）值得盯。中方尚未宣布停购。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://capitalpress.com/2026/12/28/trump-u-s-farmers-will-lose-in-china-chip-crackdown/"
+  },
+  {
+   "id": "20261227-tw-penghuuuv",
+   "date": "2026-12-27",
+   "line": "tw",
+   "title": "澎湖渔翁岛岸边发现印有“天和防务”字样的疑似中国水下无人载具，约 5 米长、1 吨重",
+   "explainer": "台湾海巡署 12-27 早 6 时左右巡逻时，在澎湖渔翁岛游客中心旁小码头附近发现一具橘色、类似鱼雷的水下无人载具，长约 5 米、宽约 1 米、重约 1 吨，机身印有中国西安“天和防务”字样，已通报安全和军事部门，将运回台北进一步查验。制造商身份是媒体根据字样推断，官方尚未确认；这类装置可用于测绘海底地形和水文，是台海水下侦察的又一迹象。",
+   "noiseLevel": "L3",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.cna.com.tw/news/asoc/202612270112.aspx"
+  },
+  {
+   "id": "20261225-tw-pla7",
+   "date": "2026-12-25",
+   "line": "tw",
+   "title": "解放军军机降至 7 架次但全部越过中线，另有 8 艘舰艇、5 艘海警船",
+   "explainer": "台防务部门通报 12-24 早 6 时至 12-25 早 6 时：7 架次军机（全部越过海峡中线进入西南空域）、8 艘解放军舰艇和 5 艘海警船。军机数量较前日 23 架次明显回落，舰船总数增至 13 艘，联合战备警巡后转为海上为主的常态施压。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.taiwannews.com.tw/news/6492901"
+  },
+  {
+   "id": "20261225-semi-mofcomsign",
+   "date": "2026-12-25",
+   "line": "semi",
+   "title": "商务部回应美方拟签署出口管制法案：“坚决反对”“必将坚决反制”，未点名具体措施",
+   "explainer": "针对特朗普 12-24 表态将签署法案，商务部发言人 12-25 称该立法“严重干涉他国主权”“严重冲击全球产供链稳定”，“中方必将坚决反制”，若实施美方“应承担全部责任”。措辞比 12-22 更重，但仍没宣布具体反制清单；此前路透报道北京在考虑扩大稀土管制。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.stdaily.com/web/gdxw/2026-12/26/content_636378.html"
+  },
+  {
+   "id": "20261225-cn-pbdemlife",
+   "date": "2026-12-25",
+   "line": "cn",
+   "title": "政治局召开年度民主生活会：主题“正确政绩观”，首次点出“明年将召开党的二十一大”",
+   "explainer": "12-24 至 25 日政治局民主生活会，习近平要求把中央八项规定作为“铁规矩、硬杠杠”，抵住“围猎”，模范执行民主集中制、对违反者“坚决纠正”。通稿明确“明年将召开党的二十一大”，标志二十一大人事周期正式进入倒计时；通稿未提科技自立、军队和人工智能。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.qstheory.cn/20261225/8ac2b54246d74b6381a6301b91740c0d/c.html"
+  },
+  {
+   "id": "20261224-dip-truceext",
+   "date": "2026-12-24",
+   "line": "dip",
+   "title": "中美关税休战延长六个月：吉隆坡联合安排由 2027-01-10 延至 2027-07-10",
+   "explainer": "美方 12-23 由贝森特、格里尔发联合声明宣布，中国商务部 12-24 确认“在两国元首迈阿密会晤重要共识的战略引领下”达成延期共识，双方将“根据各自国内程序，适时公布落实延期的相关公告”。原定 1 月 10 日的悬崖被推后半年，但商务部原文没有逐项列出关税、稀土管制、50% 关联方规则暂停是否全部顺延，要等后续公告。核实差异：部分转载称系发言人黄玲在例行发布会上宣布，财新原文写的是“据商务部官网消息”。",
+   "noiseLevel": "L4",
+   "tags": [],
+   "source": "https://international.caixin.com/2026-12-24/102518505.html"
+  },
+  {
+   "id": "20261224-cn-huhenghua",
+   "date": "2026-12-24",
+   "line": "cn",
+   "title": "二十届中央委员、重庆市原市长胡衡华被“双开”并移送起诉",
+   "explainer": "中央纪委国家监委通报（《人民日报》12-24 刊发）：胡衡华“搞家族式腐败”“非法收受巨额财物”“滥用职权，违规决策”，在十八大后“不收敛、不收手”，开除党籍待中央全会追认。这是继易炼红（12-21）之后又一名中央委员被双开，据香港01报道两人曾“搭班”；年末清理中委的节奏在加快。",
+   "noiseLevel": "L4",
+   "tags": [],
+   "source": "https://www.sohu.com/a/1119064092_120578424"
+  },
+  {
+   "id": "20261224-tw-pla23",
+   "date": "2026-12-24",
+   "line": "tw",
+   "title": "解放军 23 架次军机、6 艘舰艇在台周边活动，19 架次越过海峡中线",
+   "explainer": "台防务部门通报截至 12-24 早 6 时：23 架次军机、6 艘解放军舰艇和 5 艘公务船，19 架次越线，较前一日（17 架次）上升。属于常态化压力，未见大规模演习迹象。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://news.webindia123.com/news/Articles/World/20261224/4536939.html"
+  },
+  {
+   "id": "20261224-semi-trumpsign",
+   "date": "2026-12-24",
+   "line": "semi",
+   "title": "特朗普改口：将签署《出口管制现代化法案》，“不会否决”，但称“很多细节由总统决定”",
+   "explainer": "12-24 特朗普在接受 NBC 电话采访和在海湖庄园对记者表示会签署两院全票通过的芯片出口管制法案，称“这个法案可能带来很多问题，但我会签”“我不会否决”，同时说“很多细节取决于总统”，暗示执行层面（如受管级 H200 发证）仍留有行政裁量。尚未正式签署、未给出日期。法案一旦生效，Blackwell 等受限级芯片对华禁发许可，H200 级发证须提前 15 天通知国会，并要求出口后防转移/位置验证机制，盟友有 150 天对齐设备管制。",
+   "noiseLevel": "L4",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+  },
+  {
+   "id": "20261224-cn-niaochengyun",
+   "date": "2026-12-24",
+   "line": "cn",
+   "title": "青海省人大常委会原副主任鸟成云被查",
+   "explainer": "中央纪委国家监委网站 12-24 通报，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法接受审查调查。他长期在青海任职，曾任省商务厅厅长、海东市长和市委书记。属副省级“打虎”，年末地方人大系统仍有老干部落马。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://news.qq.com/rain/a/20261224A0ESH100"
+  },
+  {
+   "id": "20261224-tw-laidrill",
+   "date": "2026-12-24",
+   "line": "tw",
+   "title": "赖清德视察屏东联合实弹演训，强调“以实力维护和平”；顾立雄称大陆军事施压“无缓和迹象”",
+   "explainer": "12-24 赖清德在屏东联合作战训练基地视察“联勇”系列旅级实弹考核（M1A2T 战车射击 118 发，多于上周营级的 76 发）。同日防务部门负责人顾立雄在“立法院”表示，大陆灰色地带袭扰与军事恫吓“持续进行，没有缓和迹象”。此前解放军连续两天开展联合战备警巡。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://focustaiwan.tw/politics/202612240013"
+  },
+  {
+   "id": "20261223-semi-trumptradewar",
+   "date": "2026-12-23",
+   "line": "semi",
+   "title": "特朗普称芯片出口管制法案“可能引发大规模贸易战”，外界解读为暗示否决",
+   "explainer": "据《华尔街日报》采访和后续短信，特朗普称《出口管制现代化法案》“likely cause a large-scale trade war”，并说要“对中国强硬但尊重”；同日在农业法案签署仪式上说要把 Blackwell 等最先进芯片留给美国、其他“很好的芯片”可卖往全世界。他尚未表态签或否，按 10 天规则签署期限约在 1 月 1 日前后；参众两院均一致通过，票数足以推翻否决。",
+   "noiseLevel": "L4",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "loosen",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+  },
+  {
+   "id": "20261223-semi-rareearthban",
+   "date": "2026-12-23",
+   "line": "semi",
+   "title": "据路透独家：北京考虑扩大稀土出口管制直至全面禁运，以报复美国芯片法案",
+   "explainer": "据路透援引三名知情人士报道，未经证实：北京在考虑更广的稀土出口限制，包括可能的全面禁止，并考虑把管制延伸到含中国稀土的外国芯片设备，欧洲设备商自 10 月起已被警告。路透称无法确定北京是否已决定实施；中国半导体行业协会一度发声明呼吁制裁外企、重估美国芯片关税，随后从官网撤下。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+  },
+  {
+   "id": "20261223-ai-minimaxm4",
+   "date": "2026-12-23",
+   "line": "ai",
+   "title": "据彭博：MiniMax 发布适配昇腾的 M4 模型，用 SSD 替代部分 HBM 绕开内存瓶颈",
+   "explainer": "首尔经济日报转述彭博报道：MiniMax 的基础模型 M4 针对华为昇腾等国产芯片优化，并发布把大量推理数据存到 SSD 而非 HBM 的软件；DeepSeek、月之暗面也已用昇腾做训练。这说明中国厂商在用软件绕开 HBM 短缺，但字节研究人员估计美国头部实验室预训练数据量接近 200 万亿 token，仍数倍于国内。属二手转述，未见原始技术文档。",
+   "noiseLevel": "L2",
+   "direction": "narrow",
+   "tags": [],
+   "source": "https://en.sedaily.com/world/2026/12/23/china-counters-us-chip-law-with-homegrown-ai-chips"
+  },
+  {
+   "id": "20261222-semi-mofcomcounter",
+   "date": "2026-12-22",
+   "line": "semi",
+   "title": "商务部：美方若一意孤行，中方将坚决采取反制措施",
+   "explainer": "美国会通过出口管制现代化法案后，商务部发言人答记者问称，如果美方执意推进，中方将“坚决采取反制措施”，维护主权、安全和发展利益及中国企业权益。这是继外交部 12-21 表态后商务部层面的正式回应，但未点名具体手段（稀土、不可靠实体清单、反外国制裁法均未提及）。法案若生效，可能冲击 1 月 10 日到期的关税休战安排。",
+   "noiseLevel": "L3",
+   "actor": "商务部",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html"
+  },
+  {
+   "id": "20261222-semi-twcomply",
+   "date": "2026-12-22",
+   "line": "semi",
+   "title": "台湾经济部：台企将配合客户遵守美国新芯片出口管制",
+   "explainer": "针对美国会通过的出口管制法案，台湾经济部表示岛内厂商会与国际客户和伙伴合作，确保符合管制要求，并强调台湾在 AI 芯片链中主要是按客户设计代工，不直接销售成品芯片。意味着台积电等代工环节将跟进位置验证、防转运等合规要求，此前已有 10 余家台企被列入实体清单。",
+   "noiseLevel": "L2",
+   "actor": "台湾",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924"
+  },
+  {
+   "id": "20261222-tw-rocketadiz",
+   "date": "2026-12-22",
+   "line": "tw",
+   "title": "台防务部门：大陆一枚运载火箭凌晨飞越台湾西南防空识别区",
+   "explainer": "台湾防务部门称，12 月 22 日 2:37 一枚从酒泉发射、携带卫星的火箭经台湾西南防空识别区飞向西太平洋，在大气层外飞行、“对台无威胁”。属例行发射，但台方选择公开通报，反映双方对空域动态的敏感度。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869916"
+  },
+  {
+   "id": "20261222-semi-trumpweighsign",
+   "date": "2026-12-22",
+   "line": "semi",
+   "title": "特朗普对是否签署《出口管制现代化法案》不表态：“再看看”，担心芯片股大跌",
+   "explainer": "参众两院全票通过的芯片出口管制法案已送到白宫，特朗普 12-22 只说“我刚收到，正在看”，并对《华尔街日报》表示法案可能让芯片股“大幅下跌”。法案把芯片分为“受限”（含 Blackwell，禁止对华发证）和“受管”（含 H200，发证需提前 15 天通知国会）两级，还管云租用和出口后追踪。总统迟疑意味着否决或拖延的可能性上升，但两院一致通过的票数足以推翻否决。",
+   "noiseLevel": "L3",
+   "actor": "白宫",
+   "move": "policy",
+   "dir": "loosen",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+  },
+  {
+   "id": "20261222-semi-ndrcduv",
+   "date": "2026-12-22",
+   "line": "semi",
+   "title": "据 FT：发改委约谈长鑫、长江存储，摸底 DUV 光刻机和关键备件库存",
+   "explainer": "据《金融时报》援引两名知情人士报道，发改委上周约谈长鑫存储和长江存储，要求报告深紫外光刻设备和关键备件存量，并在研究反制措施；路透称无法立即核实，未经证实。这说明北京在为美国新法可能切断设备维修和零件供应做压力测试，存储芯片厂首当其冲。",
+   "noiseLevel": "L3",
+   "actor": "发改委",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.yahoo.com/news/articles/china-summons-chipmakers-over-threat-052857031.html"
+  },
+  {
+   "id": "20261222-semi-intelchina",
+   "date": "2026-12-22",
+   "line": "semi",
+   "title": "据路透独家：字节、阿里、腾讯承诺采购逾 200 万颗英特尔 AI 芯片，英伟达在华受阻",
+   "explainer": "路透援引三名知情人士称，三家中国大厂承诺购买超过 200 万颗英特尔“Crescent Island”芯片，潜在金额 160 亿至 220 亿美元，但尚未下正式订单，预计 2027 年二季度量产；均为匿名信源，未经证实，各公司未回应。英伟达 RTX Pro 5500 对华出货已暂停，中国买家在转向合规的替代美国供应商，但国会新法可能连这条路也收窄。",
+   "noiseLevel": "L3",
+   "actor": "阿里",
+   "move": "counter",
+   "dir": "bj-open",
+   "loophole": "",
+   "tags": [],
+   "source": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
+  },
+  {
+   "id": "20261222-cn-pscquake",
+   "date": "2026-12-22",
+   "line": "cn",
+   "title": "政治局常委会开会部署甘肃会宁 5.8 级地震抗震救灾，习近平主持",
+   "explainer": "新华社通稿称会宁地震“造成重大人员伤亡”，要求“坚决打赢抗震救灾这场硬仗”“确保受灾群众安全温暖过冬”，并借岁末年初部署风险排查。通稿提到地震发生时习近平正在美国出席 G20 峰会并当即作指示，刘国中率国务院工作组赴灾区。常委会专门开会说明灾情严重，也是年底稳定压力的信号。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://xuexi.voc.com.cn/news/202612/34583168.html"
+  },
+  {
+   "id": "20261222-tw-cgaregional",
+   "date": "2026-12-22",
+   "line": "tw",
+   "title": "台湾海巡署把 52 艘多用途巡防艇下放六个地区分署，1 月 1 日起“岸海合一”",
+   "explainer": "海巡署长张忠龙 12-21 主持交接，这批艇从海洋总队改归地区分署指挥，目的是缩短对大陆灰色地带行动的反应时间、补近岸巡逻漏洞。但海巡人力缺口超过 1300 人，立法机构监督单位警告有船没人开。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy"
+  },
+  {
+   "id": "20261222-tw-plamedian",
+   "date": "2026-12-22",
+   "line": "tw",
+   "title": "解放军 12-22 午间出动 14 架次，11 架次越过海峡中线；日本另为一架中国无人机穿越与那国—台湾间隙紧急升空",
+   "explainer": "据 The War Post 汇总台防务部门通报：截至 12-22 早 6 点 24 小时内 9 架次、6 艘舰、1 艘公务船，当日中午又一波 14 架次（歼-10、歼-16、苏-30、运-9 电子侦察机），11 架次越中线；日本统合幕僚监部称一架无人机经与那国岛和台湾之间往返太平洋。规模属常态，但在美国芯片法案和军售悬而未决时持续维持压力。",
+   "noiseLevel": "L2",
+   "tags": [
+    "pla"
+   ],
+   "source": "https://thewarpost.com/conflicts/taiwan-strait/"
+  },
+  {
+   "id": "20261221-semi-mfacounter",
+   "date": "2026-12-21",
+   "line": "semi",
+   "title": "外交部郭嘉昆：对参院芯片法案“将采取坚决措施”保护中国企业",
+   "explainer": "郭嘉昆说中方“坚决反对美方泛化国家安全，滥用出口管制，滥行非法制裁”，并称将“采取坚决措施”维护主权安全发展利益、保护中国企业正当权益。比 12-17/18 的“立场一贯”措辞更硬，但仍未公布具体反制清单。",
+   "noiseLevel": "L3",
+   "actor": "北京",
+   "move": "counter",
+   "dir": "bj-block",
+   "loophole": "",
+   "tags": [],
+   "source": "https://www.21jingji.com/article/20261221/herald/94a751d22b013765a4b33dfffeb0b2c0.html"
+  },
+  {
+   "id": "20261221-semi-housepass",
+   "date": "2026-12-21",
+   "line": "semi",
+   "title": "美众院 331:0 通过《2026 年出口管制现代化法案》，送交特朗普签署",
+   "explainer": "参院前一天一致通过后，众院以 331 票对 0 票通过这一芯片出口管制法案包，内容包括禁止对华出口 Blackwell 等先进 AI 芯片、国会审查 H200 级许可、远程访问（云租用）限制、芯片防走私位置验证、要求盟友在 150 天内对齐设备管制（MATCH），并把违规罚款上限从交易额 2 倍提到 4 倍、追诉期从 5 年延到 10 年。核实差异：CGTN、SiliconANGLE、《台北时报》称法案包由“三部法案”组成，但众院外委会主席马斯特的新闻稿列出 OVERWATCH、远程访问安全、芯片安全、MATCH、BLADE 五部分，以原文为准。特朗普是否签署尚无白宫表态。",
+   "noiseLevel": "L4",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+  },
+  {
+   "id": "20261221-cn-yilianhong",
+   "date": "2026-12-21",
+   "line": "cn",
+   "title": "浙江省委原书记、全国人大财经委原副主任委员易炼红被“双开”并移送起诉",
+   "explainer": "中纪委国家监委通报易炼红被开除党籍和公职，问题包括“脱离实际定指标，助长统计造假问题”、干预司法、对抗组织审查、收受巨额财物，涉嫌犯罪移送检察机关，并终止其二十大代表资格。通报写明开除党籍待中央全会追认，即其为二十届中央委员，将在下次全会上被正式处理。统计造假被单独点名，值得关注。",
+   "noiseLevel": "L4",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-21/10752525.shtml"
+  },
+  {
+   "id": "20261221-cn-duanxiannian",
+   "date": "2026-12-21",
+   "line": "cn",
+   "title": "华侨城集团原党委书记、董事长段先念被开除党籍并移送起诉",
+   "explainer": "国务院国资委党委给予央企华侨城集团原董事长段先念开除党籍处分，通报称其“大肆举债、寅吃卯粮”“搞迷信活动”、收受巨额财物，涉嫌受贿和国企人员滥用职权罪，由天津市监委移送检察机关。“大肆举债”的措辞与央企地产板块债务压力相呼应。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.21jingji.com/article/20261221/herald/4b865a14be1c5cb2aa851dfeb9958ac4.html"
+  },
+  {
+   "id": "20261221-tw-nscprebunk",
+   "date": "2026-12-21",
+   "line": "tw",
+   "title": "台“国安会”吴钊燮：为 2028 年大选提前布防大陆认知战，改用“预先揭穿”",
+   "explainer": "吴钊燮在台立法机构委员会上称，11 月 28 日地方选举后大陆认知战未停，大量机器人账号放大移工等分化议题，相关部门将改为在虚假信息扩散前“预先揭穿”。民进党籍民代援引台湾人工智能实验室报告称选前半年有逾 2 万次协同攻击（该数据为民间报告，未经独立核实）。",
+   "noiseLevel": "L2",
+   "tags": [
+    "tw"
+   ],
+   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869886"
+  },
+  {
+   "id": "20261221-dip-helifengjapan",
+   "date": "2026-12-21",
+   "line": "dip",
+   "title": "何立峰会见关西经济界访华团，对高市涉台言论和日本新安保文件表达关切",
+   "explainer": "据时事通信社报道，何立峰 12-21 在北京会见关西经济联合会会长松本正义等两年来首个大型关西访华团，敦促日本政府坚持“正确立场”，并暗示经济和政治问题不能分开。中方原文通稿暂未检索到，表述以日方转述为准。北京在拉日本商界的同时，继续用经贸关系施压高市政府。",
+   "noiseLevel": "L2",
+   "tags": [
+    "jp"
+   ],
+   "source": "https://www.nippon.com/en/articles/-/59334"
+  },
+  {
+   "id": "20261221-dip-warrennvhf",
+   "date": "2026-12-21",
+   "line": "dip",
+   "title": "沃伦、舒默等民主党参议员致信司法部，要求严审英伟达近 130 亿美元收购 Hugging Face",
+   "explainer": "即将掌握参院的民主党人（沃伦、舒默联署，坎特韦尔、希夫签名）要求司法部反垄断局审查该交易，违法就阻止，理由是英伟达会“既当 AI 市场的老板又当卖家”。这是 1 月 3 日新国会就职前，民主党对英伟达从出口管制扩展到反垄断的又一轮施压；内容据二手转述（CASRAI 引沃伦办公室新闻稿），原信未直接读取。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://casrai.org/news/senate-democrats-urge-doj-block-nvidia-hugging-face-deal-2026"
+  },
+  {
+   "id": "20261220-semi-senatepkg",
+   "date": "2026-12-20",
+   "line": "semi",
+   "title": "参院一致同意通过三合一芯片出口管制法案包，众院拟 12-21 表决",
+   "explainer": "国防授权法卡壳后，参院把《AI 监督法》（班克斯）、《芯片安全法》（芯片须可追踪防走私）和《MATCH 法》（施压盟友限制向中国出售和维修 ASML、东京电子等设备）打包，12-20 凌晨以一致同意通过，并赋予国会对先进芯片出口的审查权。据路透，马斯特预计众院周一表决；英伟达未回应。报道未给出法案编号，以国会原文为准。",
+   "noiseLevel": "L4",
+   "actor": "国会",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "转运走私",
+   "tags": [],
+   "source": "https://www.newstribune.com/news/2026/dec/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/"
+  },
+  {
+   "id": "20261220-cn-hubing",
+   "date": "2026-12-20",
+   "line": "cn",
+   "title": "国家文物局原党组成员、副局长胡冰被查",
+   "explainer": "中央纪委国家监委 12-20 通报，胡冰涉嫌严重违纪违法接受审查调查；这是本周继吉林省委常委邱江之后又一名中管干部落马，反腐节奏年底未放缓。",
+   "noiseLevel": "L3",
+   "tags": [],
+   "source": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml"
+  },
+  {
    "id": "20261218-semi-dojkessler",
    "date": "2026-12-18",
    "line": "semi",
@@ -75,6 +643,30 @@
    "tags": [],
    "direction": "neutral",
    "source": "https://www.chinanews.com.cn/gn/2026/12-18/10751039.shtml"
+  },
+  {
+   "id": "20261218-semi-entity47",
+   "date": "2026-12-18",
+   "line": "semi",
+   "title": "美商务部把 47 家实体列入实体清单，含 Megaspeed 印尼子公司、10 余家台湾企业",
+   "explainer": "卢特尼克参院听证次日，BIS 以“向未授权用户转移先进算力、服务中国超级智能研发”为由，把新加坡 13、台湾 12、马来西亚 9 等共 47 个条目列入清单，涉及远程提供算力的云服务商；12-18 生效，许可一律推定拒绝，12-22 正式刊登联邦公报。据 TNW 报道，规则文本只提“中国的超级智能工作”，未点名中国国家安全部或军方。",
+   "noiseLevel": "L4",
+   "actor": "商务部",
+   "move": "policy",
+   "dir": "tighten",
+   "loophole": "云租用",
+   "tags": [],
+   "source": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
+  },
+  {
+   "id": "20261218-cn-zhangliang",
+   "date": "2026-12-18",
+   "line": "cn",
+   "title": "湖南省政协原副主席张灼华被开除公职，民航局原纪检组长梁潮平被开除党籍",
+   "explainer": "中央纪委国家监委 12-18 同日通报两起处分：张灼华“严重职务违法”被开除公职，梁潮平“严重违纪违法”被开除党籍，两案将进入司法程序。",
+   "noiseLevel": "L2",
+   "tags": [],
+   "source": "https://www.stdaily.com/web/gdxw/2026-12/18/content_632608.html"
   },
   {
    "id": "20261217-semi-mfachips",
@@ -1163,562 +1755,6 @@
     "tw"
    ],
    "source": "https://world.storm.mg/articles/1186239"
-  },
-  {
-   "id": "20261128-tw-beijing",
-   "date": "2026-11-29",
-   "line": "tw",
-   "title": "北京第一反应：国台办称两岸关系不因岛内政局变化而改变，未提“民意”",
-   "explainer": "国台办发言人张晗 11 月 29 日重申一个中国原则和“九二共识”，说两岸关系不会因台湾政局变化而改变。与 2018、2022 年不同，这次没有把选举结果说成“民意”。陆委会称这是“反射性回应”。北京淡化处理民进党县市席位增加。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://focustaiwan.tw/politics/202611300019"
-  },
-  {
-   "id": "20261129-semi-hassett",
-   "date": "2026-11-29",
-   "line": "semi",
-   "title": "哈塞特：若先进芯片确已流入中国，将收紧高端芯片出口管制",
-   "explainer": "白宫国家经济委员会主任哈塞特 11 月 29 日接受 CNN 采访时说，如果先进芯片流入中国“属实”就会收紧管制，下一代芯片销售程序也会更严。他没有确认芯片已经流入，并称商务部约一年半前已把此事移交司法部。另据彭博报道，两家中国公司在上海一处与该女高管有关的数据中心安装了 Blackwell 芯片，未经官方证实。",
-   "noiseLevel": "L3",
-   "actor": "白宫",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "转运走私",
-   "tags": [],
-   "source": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
-  },
-  {
-   "id": "20261129-cn-provsec",
-   "date": "2026-11-29",
-   "line": "cn",
-   "title": "四省新一届省委一次全会：莫高义（云南）、罗文（河北）、赵龙（福建）、王志军（湖南）当选书记",
-   "explainer": "11 月 29 日，云南、河北、福建、湖南的新一届省委第一次全会选出书记，福建同时选出纪委书记史文斌。省级换届逐步完成，为明年二十一大的人事格局打底。湖南一条只核实到人民网标题。",
-   "noiseLevel": "L2",
-   "tags": [],
-   "source": "https://www.news.cn/politics/20261129/4461b4a549ef4ffc8229049f4a28cf25/c.html"
-  },
-  {
-   "id": "20261218-semi-entity47",
-   "date": "2026-12-18",
-   "line": "semi",
-   "title": "美商务部把 47 家实体列入实体清单，含 Megaspeed 印尼子公司、10 余家台湾企业",
-   "explainer": "卢特尼克参院听证次日，BIS 以“向未授权用户转移先进算力、服务中国超级智能研发”为由，把新加坡 13、台湾 12、马来西亚 9 等共 47 个条目列入清单，涉及远程提供算力的云服务商；12-18 生效，许可一律推定拒绝，12-22 正式刊登联邦公报。据 TNW 报道，规则文本只提“中国的超级智能工作”，未点名中国国家安全部或军方。",
-   "noiseLevel": "L4",
-   "actor": "商务部",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "云租用",
-   "tags": [],
-   "source": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
-  },
-  {
-   "id": "20261220-semi-senatepkg",
-   "date": "2026-12-20",
-   "line": "semi",
-   "title": "参院一致同意通过三合一芯片出口管制法案包，众院拟 12-21 表决",
-   "explainer": "国防授权法卡壳后，参院把《AI 监督法》（班克斯）、《芯片安全法》（芯片须可追踪防走私）和《MATCH 法》（施压盟友限制向中国出售和维修 ASML、东京电子等设备）打包，12-20 凌晨以一致同意通过，并赋予国会对先进芯片出口的审查权。据路透，马斯特预计众院周一表决；英伟达未回应。报道未给出法案编号，以国会原文为准。",
-   "noiseLevel": "L4",
-   "actor": "国会",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "转运走私",
-   "tags": [],
-   "source": "https://www.newstribune.com/news/2026/dec/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/"
-  },
-  {
-   "id": "20261221-semi-mfacounter",
-   "date": "2026-12-21",
-   "line": "semi",
-   "title": "外交部郭嘉昆：对参院芯片法案“将采取坚决措施”保护中国企业",
-   "explainer": "郭嘉昆说中方“坚决反对美方泛化国家安全，滥用出口管制，滥行非法制裁”，并称将“采取坚决措施”维护主权安全发展利益、保护中国企业正当权益。比 12-17/18 的“立场一贯”措辞更硬，但仍未公布具体反制清单。",
-   "noiseLevel": "L3",
-   "actor": "北京",
-   "move": "counter",
-   "dir": "bj-block",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.21jingji.com/article/20261221/herald/94a751d22b013765a4b33dfffeb0b2c0.html"
-  },
-  {
-   "id": "20261220-cn-hubing",
-   "date": "2026-12-20",
-   "line": "cn",
-   "title": "国家文物局原党组成员、副局长胡冰被查",
-   "explainer": "中央纪委国家监委 12-20 通报，胡冰涉嫌严重违纪违法接受审查调查；这是本周继吉林省委常委邱江之后又一名中管干部落马，反腐节奏年底未放缓。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml"
-  },
-  {
-   "id": "20261218-cn-zhangliang",
-   "date": "2026-12-18",
-   "line": "cn",
-   "title": "湖南省政协原副主席张灼华被开除公职，民航局原纪检组长梁潮平被开除党籍",
-   "explainer": "中央纪委国家监委 12-18 同日通报两起处分：张灼华“严重职务违法”被开除公职，梁潮平“严重违纪违法”被开除党籍，两案将进入司法程序。",
-   "noiseLevel": "L2",
-   "tags": [],
-   "source": "https://www.stdaily.com/web/gdxw/2026-12/18/content_632608.html"
-  },
-  {
-   "id": "20261221-semi-housepass",
-   "date": "2026-12-21",
-   "line": "semi",
-   "title": "美众院 331:0 通过《2026 年出口管制现代化法案》，送交特朗普签署",
-   "explainer": "参院前一天一致通过后，众院以 331 票对 0 票通过这一芯片出口管制法案包，内容包括禁止对华出口 Blackwell 等先进 AI 芯片、国会审查 H200 级许可、远程访问（云租用）限制、芯片防走私位置验证、要求盟友在 150 天内对齐设备管制（MATCH），并把违规罚款上限从交易额 2 倍提到 4 倍、追诉期从 5 年延到 10 年。核实差异：CGTN、SiliconANGLE、《台北时报》称法案包由“三部法案”组成，但众院外委会主席马斯特的新闻稿列出 OVERWATCH、远程访问安全、芯片安全、MATCH、BLADE 五部分，以原文为准。特朗普是否签署尚无白宫表态。",
-   "noiseLevel": "L4",
-   "actor": "国会",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "云租用",
-   "tags": [],
-   "source": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
-  },
-  {
-   "id": "20261222-semi-mofcomcounter",
-   "date": "2026-12-22",
-   "line": "semi",
-   "title": "商务部：美方若一意孤行，中方将坚决采取反制措施",
-   "explainer": "美国会通过出口管制现代化法案后，商务部发言人答记者问称，如果美方执意推进，中方将“坚决采取反制措施”，维护主权、安全和发展利益及中国企业权益。这是继外交部 12-21 表态后商务部层面的正式回应，但未点名具体手段（稀土、不可靠实体清单、反外国制裁法均未提及）。法案若生效，可能冲击 1 月 10 日到期的关税休战安排。",
-   "noiseLevel": "L3",
-   "actor": "商务部",
-   "move": "counter",
-   "dir": "bj-block",
-   "loophole": "",
-   "tags": [],
-   "source": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html"
-  },
-  {
-   "id": "20261222-semi-twcomply",
-   "date": "2026-12-22",
-   "line": "semi",
-   "title": "台湾经济部：台企将配合客户遵守美国新芯片出口管制",
-   "explainer": "针对美国会通过的出口管制法案，台湾经济部表示岛内厂商会与国际客户和伙伴合作，确保符合管制要求，并强调台湾在 AI 芯片链中主要是按客户设计代工，不直接销售成品芯片。意味着台积电等代工环节将跟进位置验证、防转运等合规要求，此前已有 10 余家台企被列入实体清单。",
-   "noiseLevel": "L2",
-   "actor": "台湾",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "转运走私",
-   "tags": [],
-   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924"
-  },
-  {
-   "id": "20261221-cn-yilianhong",
-   "date": "2026-12-21",
-   "line": "cn",
-   "title": "浙江省委原书记、全国人大财经委原副主任委员易炼红被“双开”并移送起诉",
-   "explainer": "中纪委国家监委通报易炼红被开除党籍和公职，问题包括“脱离实际定指标，助长统计造假问题”、干预司法、对抗组织审查、收受巨额财物，涉嫌犯罪移送检察机关，并终止其二十大代表资格。通报写明开除党籍待中央全会追认，即其为二十届中央委员，将在下次全会上被正式处理。统计造假被单独点名，值得关注。",
-   "noiseLevel": "L4",
-   "tags": [],
-   "source": "https://www.chinanews.com.cn/gn/2026/12-21/10752525.shtml"
-  },
-  {
-   "id": "20261221-cn-duanxiannian",
-   "date": "2026-12-21",
-   "line": "cn",
-   "title": "华侨城集团原党委书记、董事长段先念被开除党籍并移送起诉",
-   "explainer": "国务院国资委党委给予央企华侨城集团原董事长段先念开除党籍处分，通报称其“大肆举债、寅吃卯粮”“搞迷信活动”、收受巨额财物，涉嫌受贿和国企人员滥用职权罪，由天津市监委移送检察机关。“大肆举债”的措辞与央企地产板块债务压力相呼应。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://www.21jingji.com/article/20261221/herald/4b865a14be1c5cb2aa851dfeb9958ac4.html"
-  },
-  {
-   "id": "20261222-tw-rocketadiz",
-   "date": "2026-12-22",
-   "line": "tw",
-   "title": "台防务部门：大陆一枚运载火箭凌晨飞越台湾西南防空识别区",
-   "explainer": "台湾防务部门称，12 月 22 日 2:37 一枚从酒泉发射、携带卫星的火箭经台湾西南防空识别区飞向西太平洋，在大气层外飞行、“对台无威胁”。属例行发射，但台方选择公开通报，反映双方对空域动态的敏感度。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869916"
-  },
-  {
-   "id": "20261221-tw-nscprebunk",
-   "date": "2026-12-21",
-   "line": "tw",
-   "title": "台“国安会”吴钊燮：为 2028 年大选提前布防大陆认知战，改用“预先揭穿”",
-   "explainer": "吴钊燮在台立法机构委员会上称，11 月 28 日地方选举后大陆认知战未停，大量机器人账号放大移工等分化议题，相关部门将改为在虚假信息扩散前“预先揭穿”。民进党籍民代援引台湾人工智能实验室报告称选前半年有逾 2 万次协同攻击（该数据为民间报告，未经独立核实）。",
-   "noiseLevel": "L2",
-   "tags": [
-    "tw"
-   ],
-   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869886"
-  },
-  {
-   "id": "20261222-semi-trumpweighsign",
-   "date": "2026-12-22",
-   "line": "semi",
-   "title": "特朗普对是否签署《出口管制现代化法案》不表态：“再看看”，担心芯片股大跌",
-   "explainer": "参众两院全票通过的芯片出口管制法案已送到白宫，特朗普 12-22 只说“我刚收到，正在看”，并对《华尔街日报》表示法案可能让芯片股“大幅下跌”。法案把芯片分为“受限”（含 Blackwell，禁止对华发证）和“受管”（含 H200，发证需提前 15 天通知国会）两级，还管云租用和出口后追踪。总统迟疑意味着否决或拖延的可能性上升，但两院一致通过的票数足以推翻否决。",
-   "noiseLevel": "L3",
-   "actor": "白宫",
-   "move": "policy",
-   "dir": "loosen",
-   "loophole": "云租用",
-   "tags": [],
-   "source": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
-  },
-  {
-   "id": "20261222-semi-ndrcduv",
-   "date": "2026-12-22",
-   "line": "semi",
-   "title": "据 FT：发改委约谈长鑫、长江存储，摸底 DUV 光刻机和关键备件库存",
-   "explainer": "据《金融时报》援引两名知情人士报道，发改委上周约谈长鑫存储和长江存储，要求报告深紫外光刻设备和关键备件存量，并在研究反制措施；路透称无法立即核实，未经证实。这说明北京在为美国新法可能切断设备维修和零件供应做压力测试，存储芯片厂首当其冲。",
-   "noiseLevel": "L3",
-   "actor": "发改委",
-   "move": "counter",
-   "dir": "bj-block",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.yahoo.com/news/articles/china-summons-chipmakers-over-threat-052857031.html"
-  },
-  {
-   "id": "20261222-semi-intelchina",
-   "date": "2026-12-22",
-   "line": "semi",
-   "title": "据路透独家：字节、阿里、腾讯承诺采购逾 200 万颗英特尔 AI 芯片，英伟达在华受阻",
-   "explainer": "路透援引三名知情人士称，三家中国大厂承诺购买超过 200 万颗英特尔“Crescent Island”芯片，潜在金额 160 亿至 220 亿美元，但尚未下正式订单，预计 2027 年二季度量产；均为匿名信源，未经证实，各公司未回应。英伟达 RTX Pro 5500 对华出货已暂停，中国买家在转向合规的替代美国供应商，但国会新法可能连这条路也收窄。",
-   "noiseLevel": "L3",
-   "actor": "阿里",
-   "move": "counter",
-   "dir": "bj-open",
-   "loophole": "",
-   "tags": [],
-   "source": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
-  },
-  {
-   "id": "20261222-cn-pscquake",
-   "date": "2026-12-22",
-   "line": "cn",
-   "title": "政治局常委会开会部署甘肃会宁 5.8 级地震抗震救灾，习近平主持",
-   "explainer": "新华社通稿称会宁地震“造成重大人员伤亡”，要求“坚决打赢抗震救灾这场硬仗”“确保受灾群众安全温暖过冬”，并借岁末年初部署风险排查。通稿提到地震发生时习近平正在美国出席 G20 峰会并当即作指示，刘国中率国务院工作组赴灾区。常委会专门开会说明灾情严重，也是年底稳定压力的信号。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://xuexi.voc.com.cn/news/202612/34583168.html"
-  },
-  {
-   "id": "20261221-dip-helifengjapan",
-   "date": "2026-12-21",
-   "line": "dip",
-   "title": "何立峰会见关西经济界访华团，对高市涉台言论和日本新安保文件表达关切",
-   "explainer": "据时事通信社报道，何立峰 12-21 在北京会见关西经济联合会会长松本正义等两年来首个大型关西访华团，敦促日本政府坚持“正确立场”，并暗示经济和政治问题不能分开。中方原文通稿暂未检索到，表述以日方转述为准。北京在拉日本商界的同时，继续用经贸关系施压高市政府。",
-   "noiseLevel": "L2",
-   "tags": [
-    "jp"
-   ],
-   "source": "https://www.nippon.com/en/articles/-/59334"
-  },
-  {
-   "id": "20261221-dip-warrennvhf",
-   "date": "2026-12-21",
-   "line": "dip",
-   "title": "沃伦、舒默等民主党参议员致信司法部，要求严审英伟达近 130 亿美元收购 Hugging Face",
-   "explainer": "即将掌握参院的民主党人（沃伦、舒默联署，坎特韦尔、希夫签名）要求司法部反垄断局审查该交易，违法就阻止，理由是英伟达会“既当 AI 市场的老板又当卖家”。这是 1 月 3 日新国会就职前，民主党对英伟达从出口管制扩展到反垄断的又一轮施压；内容据二手转述（CASRAI 引沃伦办公室新闻稿），原信未直接读取。",
-   "noiseLevel": "L2",
-   "tags": [],
-   "source": "https://casrai.org/news/senate-democrats-urge-doj-block-nvidia-hugging-face-deal-2026"
-  },
-  {
-   "id": "20261222-tw-cgaregional",
-   "date": "2026-12-22",
-   "line": "tw",
-   "title": "台湾海巡署把 52 艘多用途巡防艇下放六个地区分署，1 月 1 日起“岸海合一”",
-   "explainer": "海巡署长张忠龙 12-21 主持交接，这批艇从海洋总队改归地区分署指挥，目的是缩短对大陆灰色地带行动的反应时间、补近岸巡逻漏洞。但海巡人力缺口超过 1300 人，立法机构监督单位警告有船没人开。",
-   "noiseLevel": "L2",
-   "tags": [
-    "tw"
-   ],
-   "source": "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy"
-  },
-  {
-   "id": "20261222-tw-plamedian",
-   "date": "2026-12-22",
-   "line": "tw",
-   "title": "解放军 12-22 午间出动 14 架次，11 架次越过海峡中线；日本另为一架中国无人机穿越与那国—台湾间隙紧急升空",
-   "explainer": "据 The War Post 汇总台防务部门通报：截至 12-22 早 6 点 24 小时内 9 架次、6 艘舰、1 艘公务船，当日中午又一波 14 架次（歼-10、歼-16、苏-30、运-9 电子侦察机），11 架次越中线；日本统合幕僚监部称一架无人机经与那国岛和台湾之间往返太平洋。规模属常态，但在美国芯片法案和军售悬而未决时持续维持压力。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://thewarpost.com/conflicts/taiwan-strait/"
-  },
-  {
-   "id": "20261224-dip-truceext",
-   "date": "2026-12-24",
-   "line": "dip",
-   "title": "中美关税休战延长六个月：吉隆坡联合安排由 2027-01-10 延至 2027-07-10",
-   "explainer": "美方 12-23 由贝森特、格里尔发联合声明宣布，中国商务部 12-24 确认“在两国元首迈阿密会晤重要共识的战略引领下”达成延期共识，双方将“根据各自国内程序，适时公布落实延期的相关公告”。原定 1 月 10 日的悬崖被推后半年，但商务部原文没有逐项列出关税、稀土管制、50% 关联方规则暂停是否全部顺延，要等后续公告。核实差异：部分转载称系发言人黄玲在例行发布会上宣布，财新原文写的是“据商务部官网消息”。",
-   "noiseLevel": "L4",
-   "tags": [],
-   "source": "https://international.caixin.com/2026-12-24/102518505.html"
-  },
-  {
-   "id": "20261223-semi-trumptradewar",
-   "date": "2026-12-23",
-   "line": "semi",
-   "title": "特朗普称芯片出口管制法案“可能引发大规模贸易战”，外界解读为暗示否决",
-   "explainer": "据《华尔街日报》采访和后续短信，特朗普称《出口管制现代化法案》“likely cause a large-scale trade war”，并说要“对中国强硬但尊重”；同日在农业法案签署仪式上说要把 Blackwell 等最先进芯片留给美国、其他“很好的芯片”可卖往全世界。他尚未表态签或否，按 10 天规则签署期限约在 1 月 1 日前后；参众两院均一致通过，票数足以推翻否决。",
-   "noiseLevel": "L4",
-   "actor": "白宫",
-   "move": "policy",
-   "dir": "loosen",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
-  },
-  {
-   "id": "20261223-semi-rareearthban",
-   "date": "2026-12-23",
-   "line": "semi",
-   "title": "据路透独家：北京考虑扩大稀土出口管制直至全面禁运，以报复美国芯片法案",
-   "explainer": "据路透援引三名知情人士报道，未经证实：北京在考虑更广的稀土出口限制，包括可能的全面禁止，并考虑把管制延伸到含中国稀土的外国芯片设备，欧洲设备商自 10 月起已被警告。路透称无法确定北京是否已决定实施；中国半导体行业协会一度发声明呼吁制裁外企、重估美国芯片关税，随后从官网撤下。",
-   "noiseLevel": "L3",
-   "actor": "北京",
-   "move": "counter",
-   "dir": "bj-block",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
-  },
-  {
-   "id": "20261223-ai-minimaxm4",
-   "date": "2026-12-23",
-   "line": "ai",
-   "title": "据彭博：MiniMax 发布适配昇腾的 M4 模型，用 SSD 替代部分 HBM 绕开内存瓶颈",
-   "explainer": "首尔经济日报转述彭博报道：MiniMax 的基础模型 M4 针对华为昇腾等国产芯片优化，并发布把大量推理数据存到 SSD 而非 HBM 的软件；DeepSeek、月之暗面也已用昇腾做训练。这说明中国厂商在用软件绕开 HBM 短缺，但字节研究人员估计美国头部实验室预训练数据量接近 200 万亿 token，仍数倍于国内。属二手转述，未见原始技术文档。",
-   "noiseLevel": "L2",
-   "direction": "narrow",
-   "tags": [],
-   "source": "https://en.sedaily.com/world/2026/12/23/china-counters-us-chip-law-with-homegrown-ai-chips"
-  },
-  {
-   "id": "20261224-cn-huhenghua",
-   "date": "2026-12-24",
-   "line": "cn",
-   "title": "二十届中央委员、重庆市原市长胡衡华被“双开”并移送起诉",
-   "explainer": "中央纪委国家监委通报（《人民日报》12-24 刊发）：胡衡华“搞家族式腐败”“非法收受巨额财物”“滥用职权，违规决策”，在十八大后“不收敛、不收手”，开除党籍待中央全会追认。这是继易炼红（12-21）之后又一名中央委员被双开，据香港01报道两人曾“搭班”；年末清理中委的节奏在加快。",
-   "noiseLevel": "L4",
-   "tags": [],
-   "source": "https://www.sohu.com/a/1119064092_120578424"
-  },
-  {
-   "id": "20261224-tw-pla23",
-   "date": "2026-12-24",
-   "line": "tw",
-   "title": "解放军 23 架次军机、6 艘舰艇在台周边活动，19 架次越过海峡中线",
-   "explainer": "台防务部门通报截至 12-24 早 6 时：23 架次军机、6 艘解放军舰艇和 5 艘公务船，19 架次越线，较前一日（17 架次）上升。属于常态化压力，未见大规模演习迹象。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://news.webindia123.com/news/Articles/World/20261224/4536939.html"
-  },
-  {
-   "id": "20261224-semi-trumpsign",
-   "date": "2026-12-24",
-   "line": "semi",
-   "title": "特朗普改口：将签署《出口管制现代化法案》，“不会否决”，但称“很多细节由总统决定”",
-   "explainer": "12-24 特朗普在接受 NBC 电话采访和在海湖庄园对记者表示会签署两院全票通过的芯片出口管制法案，称“这个法案可能带来很多问题，但我会签”“我不会否决”，同时说“很多细节取决于总统”，暗示执行层面（如受管级 H200 发证）仍留有行政裁量。尚未正式签署、未给出日期。法案一旦生效，Blackwell 等受限级芯片对华禁发许可，H200 级发证须提前 15 天通知国会，并要求出口后防转移/位置验证机制，盟友有 150 天对齐设备管制。",
-   "noiseLevel": "L4",
-   "actor": "白宫",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "云租用",
-   "tags": [],
-   "source": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
-  },
-  {
-   "id": "20261224-cn-niaochengyun",
-   "date": "2026-12-24",
-   "line": "cn",
-   "title": "青海省人大常委会原副主任鸟成云被查",
-   "explainer": "中央纪委国家监委网站 12-24 通报，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法接受审查调查。他长期在青海任职，曾任省商务厅厅长、海东市长和市委书记。属副省级“打虎”，年末地方人大系统仍有老干部落马。",
-   "noiseLevel": "L2",
-   "tags": [],
-   "source": "https://news.qq.com/rain/a/20261224A0ESH100"
-  },
-  {
-   "id": "20261224-tw-laidrill",
-   "date": "2026-12-24",
-   "line": "tw",
-   "title": "赖清德视察屏东联合实弹演训，强调“以实力维护和平”；顾立雄称大陆军事施压“无缓和迹象”",
-   "explainer": "12-24 赖清德在屏东联合作战训练基地视察“联勇”系列旅级实弹考核（M1A2T 战车射击 118 发，多于上周营级的 76 发）。同日防务部门负责人顾立雄在“立法院”表示，大陆灰色地带袭扰与军事恫吓“持续进行，没有缓和迹象”。此前解放军连续两天开展联合战备警巡。",
-   "noiseLevel": "L2",
-   "tags": [
-    "tw"
-   ],
-   "source": "https://focustaiwan.tw/politics/202612240013"
-  },
-  {
-   "id": "20261225-tw-pla7",
-   "date": "2026-12-25",
-   "line": "tw",
-   "title": "解放军军机降至 7 架次但全部越过中线，另有 8 艘舰艇、5 艘海警船",
-   "explainer": "台防务部门通报 12-24 早 6 时至 12-25 早 6 时：7 架次军机（全部越过海峡中线进入西南空域）、8 艘解放军舰艇和 5 艘海警船。军机数量较前日 23 架次明显回落，舰船总数增至 13 艘，联合战备警巡后转为海上为主的常态施压。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://www.taiwannews.com.tw/news/6492901"
-  },
-  {
-   "id": "20261227-semi-trumpnosign",
-   "date": "2026-12-27",
-   "line": "semi",
-   "title": "特朗普再次改口：不签署《2026 年出口管制现代化法案》，但放任其不经签字自动成为法律",
-   "explainer": "特朗普 12-27 在社交媒体发文说不会签署这部国会一致通过的芯片出口管制法案，称它“严重损害我们与中国的关系”，但会让它“向前推进”。按宪法 10 天规则，法案将在本届国会 1 月 3 日结束前自动生效：Blackwell 等“受限”芯片不得对华发证，H200 等“受管”芯片出口须提前 15 天通知国会，并限制云租用、要求追踪出口芯片。白宫不签字等于表态不认同，后续执行力度仍取决于商务部。",
-   "noiseLevel": "L4",
-   "actor": "白宫",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "云租用",
-   "tags": [],
-   "source": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-  },
-  {
-   "id": "20261225-semi-mofcomsign",
-   "date": "2026-12-25",
-   "line": "semi",
-   "title": "商务部回应美方拟签署出口管制法案：“坚决反对”“必将坚决反制”，未点名具体措施",
-   "explainer": "针对特朗普 12-24 表态将签署法案，商务部发言人 12-25 称该立法“严重干涉他国主权”“严重冲击全球产供链稳定”，“中方必将坚决反制”，若实施美方“应承担全部责任”。措辞比 12-22 更重，但仍没宣布具体反制清单；此前路透报道北京在考虑扩大稀土管制。",
-   "noiseLevel": "L3",
-   "actor": "北京",
-   "move": "counter",
-   "dir": "bj-block",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.stdaily.com/web/gdxw/2026-12/26/content_636378.html"
-  },
-  {
-   "id": "20261228-semi-mfamaoning",
-   "date": "2026-12-28",
-   "line": "semi",
-   "title": "外交部毛宁：法案“严重背离两国元首共识”，敦促美方“不得推动法案落地实施”",
-   "explainer": "特朗普表示不签字但放行后，外交部 12-28 例行记者会称法案将冲击全球半导体产供链和国际 AI 合作，要求美方停止把经贸科技问题“政治化、武器化”，否则“中方必将坚决反制”。北京把法案与元首共识、经贸磋商安排挂钩，暗示刚延长的关税休战可能受影响，但仍未出具体招。",
-   "noiseLevel": "L3",
-   "actor": "北京",
-   "move": "counter",
-   "dir": "bj-block",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.chinanews.com.cn/gn/2026/12-28/10755981.shtml"
-  },
-  {
-   "id": "20261227-dip-probesdone",
-   "date": "2026-12-27",
-   "line": "dip",
-   "title": "商务部完成对美两起贸易壁垒调查，结论“适时公布”，暂不出手",
-   "explainer": "这两起调查是 3 月对美方 301 调查的对等反制，9 月延期至 12-27。商务部说已依法作出最终结论，但暂不公布（据路透）。在休战刚延到 2027-07-10、芯片法案即将生效的节点，北京把结论握在手里，可作为日后反制的现成工具。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
-  },
-  {
-   "id": "20261227-cn-renzhufeng",
-   "date": "2026-12-27",
-   "line": "cn",
-   "title": "江西省委原常委、原常务副省长任珠峰被查（周末打虎）",
-   "explainer": "中纪委 12-27 晚通报任珠峰涉嫌严重违纪违法接受审查调查。他出身中国五矿（曾任副总经理、五矿资本董事长），2021 年调任江西，2023 年起任常务副省长，据报道 2026 年 11 月刚辞去副省长职务。金融央企背景干部再落马，延续了今年对金融系统和地方“一把手”副手的清理。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://www.thepaper.cn/newsDetail_forward_34798190"
-  },
-  {
-   "id": "20261225-cn-pbdemlife",
-   "date": "2026-12-25",
-   "line": "cn",
-   "title": "政治局召开年度民主生活会：主题“正确政绩观”，首次点出“明年将召开党的二十一大”",
-   "explainer": "12-24 至 25 日政治局民主生活会，习近平要求把中央八项规定作为“铁规矩、硬杠杠”，抵住“围猎”，模范执行民主集中制、对违反者“坚决纠正”。通稿明确“明年将召开党的二十一大”，标志二十一大人事周期正式进入倒计时；通稿未提科技自立、军队和人工智能。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://www.qstheory.cn/20261225/8ac2b54246d74b6381a6301b91740c0d/c.html"
-  },
-  {
-   "id": "20261227-tw-plalull",
-   "date": "2026-12-27",
-   "line": "tw",
-   "title": "解放军台海空中活动骤降：12-26 仅 1 架次、12-27 零架次，舰艇维持 5 艘",
-   "explainer": "据台湾防务部门每日通报，12-24 的 23 架次高点后，军机迅速回落到 1 架次和 0 架次，但海军舰艇每天仍有 5 艘、公务船 3–4 艘在周边。圣诞—元旦间空中降温、海上维持存在，是近年年底常见节奏，暂无大规模演习迹象。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://www.mnd.gov.tw/en/News/PLAAct/88579"
-  },
-  {
-   "id": "20261227-tw-arms2027",
-   "date": "2026-12-27",
-   "line": "tw",
-   "title": "据《台北时报》引述安全消息人士：2027 年将是对台军售交付高峰，F-16V 再交 55 架",
-   "explainer": "报道称 66 架 F-16V 已到 11 架、其余 55 架明年交付，另有 4 架 MQ-9B、6 套爱国者 PAC-3 和 3 套 NASAMS 明年到位，海鲲号潜舰本月开始深海测试。均为匿名消息来源，未经官方证实；报道未提及约 140 亿美元军售包的审批进展。",
-   "noiseLevel": "L2",
-   "tags": [
-    "tw"
-   ],
-   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870150"
-  },
-  {
-   "id": "20261228-ai-ailawdraft",
-   "date": "2026-12-28",
-   "line": "ai",
-   "title": "国务院把《人工智能法草案》提请全国人大常委会审议，司法部长贺荣作说明",
-   "explainer": "12-28 开幕的十四届全国人大常委会第二十六次会议首次收到人工智能法草案，立法目的写为“统筹发展和安全，充分释放人工智能发展活力，有效防范人工智能安全风险”。这是中国第一部 AI 专门法进入立法程序，通稿未公布具体条款；按惯例首次审议后会公开征求意见，届时才能看出对大模型备案、安全评估的硬约束。",
-   "noiseLevel": "L3",
-   "direction": "neutral",
-   "tags": [],
-   "source": "https://www.news.cn/politics/leaders/20261228/7f2318ed687b4fcba11e4cd8fa2eb82f/c.html"
-  },
-  {
-   "id": "20261227-dip-farmdead",
-   "date": "2026-12-27",
-   "line": "dip",
-   "title": "特朗普称因芯片法案，中方原本准备翻倍的美国农产品采购“已经死了”",
-   "explainer": "特朗普 12-27 在放行芯片出口管制法案的同一篇长帖里说，中国本打算大幅增购美国农产品，“现在全都死了”，并称农民将付出“很大代价”，但没给出具体采购数字。据 Capital Press 引美国农业部数据，2026 年 1–10 月对华农产品出口同比 +104%；这意味着白宫把国会立法与刚延长的关税休战成果对立起来，农业州议员和北京的反制方向（农产品是传统筹码）值得盯。中方尚未宣布停购。",
-   "noiseLevel": "L3",
-   "tags": [],
-   "source": "https://capitalpress.com/2026/12/28/trump-u-s-farmers-will-lose-in-china-chip-crackdown/"
-  },
-  {
-   "id": "20261228-semi-marketreact",
-   "date": "2026-12-28",
-   "line": "semi",
-   "title": "法案放行后首个交易日：恒生科技跌 3.5%，中芯国际跌 5.2% 创 18 个月收盘新低",
-   "explainer": "据路透（经 Business Recorder 转载），12-28 恒指跌 1.4%、恒生科技指数跌 3.5%，智谱（Z.AI）跌 19%，中芯国际跌 5.2%；南华期货称“海外 AI 芯片可得性下降”拖慢国内算力扩张。市场把法案理解为美方实质收紧，并在押注北京反制，但截至 12-29 北京仍未出具体措施。",
-   "noiseLevel": "L2",
-   "actor": "国会",
-   "move": "policy",
-   "dir": "tighten",
-   "loophole": "",
-   "tags": [],
-   "source": "https://www.brecorder.com/news/40455743/hk-shares-slide-china-edges-lower-as-us-chip-curbs-weigh"
-  },
-  {
-   "id": "20261228-tw-usmaritime",
-   "date": "2026-12-28",
-   "line": "tw",
-   "title": "美国务院表态“反对”中方在台湾以东的所谓海上执法行动，称其“蓄意胁迫、破坏稳定”",
-   "explainer": "交通运输部 12-26 宣布结束在台湾以东为期四天的“海上交通专项执法行动”，据新华社海警曾登临检查过往船只。美国务院发言人回复中央社称反对这类行动，敦促北京停止对台施压、与台湾民选当局对话，并重申航行自由。中方灰色地带手段从台海延伸到台湾东侧航道，美方用书面表态而非军事动作回应。",
-   "noiseLevel": "L3",
-   "tags": [
-    "us"
-   ],
-   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870225"
-  },
-  {
-   "id": "20261228-tw-pla0",
-   "date": "2026-12-28",
-   "line": "tw",
-   "title": "台防务部门：截至 12-28 早 6 时零架次解放军军机、6 艘舰艇",
-   "explainer": "连续第二天未侦获解放军军机，舰艇由 5 艘增至 6 艘。空中活动骤停与海上维持并存，较可能与年末训练节奏有关，不宜解读为降温信号。",
-   "noiseLevel": "L2",
-   "tags": [
-    "pla"
-   ],
-   "source": "https://www.defconlevel.com/alert/2026-12-28-taiwan-ministry-of-national-defense-6-plan-vessels-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
   }
  ],
  "twNews": [
@@ -2144,8 +2180,8 @@
   }
  ],
  "meta": {
-  "syncDate": "2026-12-29",
-  "note": "周二，检索 2026-12-28 午后至 12-29 晚（北京时间）的新增动态；补录 12-27 特朗普称对华农产品采购“已死”。ccporg.org 人事列表本次抓取权限未获批准已跳过；人大常委会第二十六次会议 12-28 开幕，任免案名单待 12-31 闭幕公布；国家统计局、民政部、海关检索期内无新发布；LPR、降准、月度金融数据无新发布；Nikkei、Digitimes 关于 DeepSeek 用昇腾训练的报道无法打开，未写入。"
+  "syncDate": "2026-12-30",
+  "note": "周三，检索 2026-12-29 午后至 12-30 午间（北京时间）的新增动态，补录 12-27 澎湖水下无人载具、12-28 中纪委月报。ccporg.org 人事列表本次抓取权限未获批准已跳过；人大常委会第二十六次会议任免名单待 12-31 闭幕公布；国家统计局、民政部、海关检索期内无新发布；LPR、降准、月度金融数据无新发布；中美 AI 安全对话轨道无新进展；CNBC、NPR、华邮 12-29 相关报道无法打开，未写入。"
  },
  "memberUpdates": [
   {
@@ -2542,7 +2578,7 @@
   }
  ],
  "tickerUpdates": [],
- "generatedAt": "2026-12-29T12:28:00Z",
+ "generatedAt": "2026-12-30T12:10:00Z",
  "pbocUpdates": [
   {
    "id": "omo",
@@ -2619,16 +2655,16 @@
    "n": "外汇局公布外储较 10 月末（34052 亿美元）下降约 211 亿，主因 11 月美元指数上涨的估值效应；央行当月增持黄金 64 万盎司，继续“去美元化”式小步增持，不属于货币政策松紧信号。"
   },
   {
-   "d": "2026-12-10",
-   "t": "中央经济工作会议定调 2027 年“适度宽松”，明确“综合运用降准降息”",
-   "dir": "ease",
-   "n": "货币政策基调延续适度宽松并点名降准降息、保持流动性充裕，人民币汇率“合理均衡水平上基本稳定”；为明年一季度降准降息留出预期。"
-  },
-  {
    "d": "2026-12-09",
    "t": "美联储加息 25 个基点至 4.00%–4.25%（对照）",
    "dir": "tight",
    "n": "受油价和关税推升通胀影响，美联储年内第二次加息、利率升至 2025 年 10 月以来最高；中美利差进一步拉大，人民银行降息空间受汇率约束。"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "中央经济工作会议定调 2027 年“适度宽松”，明确“综合运用降准降息”",
+   "dir": "ease",
+   "n": "货币政策基调延续适度宽松并点名降准降息、保持流动性充裕，人民币汇率“合理均衡水平上基本稳定”；为明年一季度降准降息留出预期。"
   },
   {
    "d": "2026-12-14",
@@ -2659,6 +2695,12 @@
    "t": "六部门：中小微企业、设备更新、服务业经营主体、个人消费四类贷款贴息延至 2027 年底",
    "dir": "ease",
    "n": "财政部、发改委、工信部、商务部、人民银行、金融监管总局联合发文，自 2027-01-01 起所有相关银行均可办理贴息，服务业贴息新增出行、住房、教育培训、网销等领域，中央财政另向国家融资担保基金增资 100 亿元；属财政+信贷协同的定向宽松，而非总量降息（据央视财经，正式文件名未见）。"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "跨年前加码投放：12-28 隔夜逆回购 560 亿，12-29 开展 2000 亿 7 天期逆回购",
+   "dir": "ease",
+   "n": "12-28 隔夜逆回购 560 亿元、利率 1.25% 不变，当日净投放 380 亿；12-29 以固定数量、利率招标方式开展 2000 亿元 7 天期逆回购，跨年资金面预计平稳，属于季节性呵护而非政策转向。"
   }
  ],
  "trackUpdates": [
