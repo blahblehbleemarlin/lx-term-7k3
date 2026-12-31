@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-31T12:45:00Z",
+  "meta": {"syncDate": "2026-12-31", "note": "周四，检索 2026-12-30 午间至 12-31 晚间（北京时间）的新增动态，补录 12-28 新加坡起诉 Megaspeed、12-29 五角大楼《中国军力报告》、12-25 MLF 缩量续作。ccporg.org 人事列表本次抓取权限未获批准已跳过；人民网页面重定向失败改用新华网/光明网原文；五角大楼报告 PDF、CNBC、NBC、华盛顿时报、路透 12-30 独家（设备依赖）无法打开，相关内容未写入或标注待核；国家统计局 12 月 PMI 不在体温计指标内未写入；中美 AI 安全对话轨道、对台军售审批无新进展；民政部、海关、LPR、降准、月度金融数据无新发布。"},
+  "items": [
+    {"id":"20261231-semi-ecmalaw","date":"2026-12-31","line":"semi","title":"《2026 年出口管制现代化法案》将在特朗普不签字的情况下生效：先进 AI 芯片对华许可一律禁发，违规罚款升至每次 120 万美元","explainer":"据 CBS，法案（S.6088）要求商务部 BIS 不再向中国及白俄罗斯、古巴、伊朗、朝鲜、俄罗斯实体发放先进 AI 处理器许可（H200 等低一档芯片仍可卖），一年内出口数据中心芯片须带位置验证机制，违规罚款由约 37.4 万美元提到 120 万美元、追诉时效由 5 年延至 10 年，并要求 BIS 出台远程访问（云租用）最终规则。生效日存在出入：CBS、美联社称 1 月 1 日，彭博称 1 月 2 日，白宫未发正式公告；BIS 实施细则尚未发布，彭博称设备限制有 150 天盟国协调期和可能 90 天国安豁免，实际落地或拖到 2027 年下半年。","noiseLevel":"L4","actor":"国会","move":"policy","dir":"tighten","loophole":"云租用","tags":[],"source":"https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"},
+    {"id":"20261230-semi-bjstartsmall","date":"2026-12-30","line":"semi","title":"据彭博：北京对芯片法案或“先小后大”反制，顾问称可能动美国农产品采购、药品贸易救济调查、钇出口","explainer":"彭博引述中国政府智库顾问（如复旦大学吴心伯）称，法律 1 月生效时北京会先发“早期预警”，待美方真正执行再出重拳；可选手段包括调整农产品采购、对美药品发起贸易救济调查、限制钇出口。这些是顾问看法，截至 12-31 中方官方仍只有“坚决反制”表态、未公布具体措施；路透 12-23 稀土全面禁运的说法仍为匿名信源、未获官方证实。","noiseLevel":"L3","actor":"北京","move":"counter","dir":"bj-block","loophole":"","tags":[],"source":"https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"},
+    {"id":"20261228-semi-sgmegaspeed","date":"2026-12-28","line":"semi","title":"【暗线】新加坡警方以两项共谋罪起诉 Megaspeed：涉嫌非法转移 576 台英伟达芯片服务器、约 1.62 亿美元（补录）","explainer":"新加坡警方 12-28 起诉英伟达前客户 Megaspeed，指其共谋把 576 台装有英伟达芯片的服务器（约 1.6184 亿美元）非法转给一家名为“Superphi”的公司；Megaspeed 是该案第 7 家被起诉的公司，已有 5 人被起诉。新加坡成为首个正式起诉 Megaspeed 的国家，比美国司法部更早出手。起诉书本身未提中国国家机构；CBS 称该公司被怀疑与中国情报机构有关联，属媒体报道、未经证实，Megaspeed 否认违法。","noiseLevel":"L4","actor":"新加坡","move":"policy","dir":"bj-acquire","loophole":"转运走私","tags":[],"source":"https://qz.com/singapore-megaspeed-charges-nvidia-servers-122826"},
+    {"id":"20261230-ai-mtts6000","date":"2026-12-30","line":"ai","title":"摩尔线程发布训练芯片 MTT S6000，称算力为前代三倍、“首个全国产”大模型训练芯片，但未给量产时间","explainer":"摩尔线程在北京开发者大会发布新一代 AI 训练芯片，CEO 张建中称是公司全国产大模型训练的里程碑（据《日经亚洲》）；发布当天股价盘中涨约 10%、收盘仅涨 0.2%，说明市场对量产和良率仍存疑。时间点卡在美国新法生效前几天，是国产替代叙事的又一信号，但没有第三方性能测试。","noiseLevel":"L3","direction":"narrow","tags":[],"source":"https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"},
+    {"id":"20261229-ai-cmpr2026","date":"2026-12-29","line":"ai","title":"五角大楼发布 2026 年《中国军力报告》：解放军继续打磨对台“火力打击、封锁、登岛”三套方案，2025 年台湾 ADIZ 军机增 22%（补录）","explainer":"据台北时报/中央社和台湾英文新闻转述，报告称解放军对台准备已转向“两栖登陆和阻止外部介入”的实战化演练，2025 年进入台湾防空识别区约 3800 架次（2024 年约 3075 架次），海警与解放军整合加深，中国在扩充远程导弹并利用关键矿产向美施压。报告原文 PDF 本次无法打开，核弹头数量估计和 AI/核指挥相关内容未能核实，暂不写入。","noiseLevel":"L3","direction":"neutral","tags":[],"source":"https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386"},
+    {"id":"20261231-cn-npcclose","date":"2026-12-31","line":"cn","title":"人大常委会闭幕：通过金融法、修改人民银行法，任命巴特尔为自然资源部部长，免去军队将领肖天亮人大教科文卫委员职务","explainer":"赵乐际主持闭幕会，表决通过金融法、新修订的银行业监督管理法、修改中国人民银行法的决定、国家消防救援人员法，习近平签署第 92–96 号主席令；12-28 首次提请的《人工智能法草案》本次未付表决。会议免去肖天亮、王小鸣的人大专门委员会委员职务，通稿未说明原因，另有“其他任免案”未公布名单；十四届人大五次会议定于 2027-03-05 召开。","noiseLevel":"L3","tags":[],"source":"https://www.news.cn/politics/leaders/20261231/4a7712a286ec4998ba18a6ace8b723f3/c.html"},
+    {"id":"20261231-cn-xinewyear","date":"2026-12-31","line":"cn","title":"习近平新年贺词与政协茶话会讲话：预计 2026 年增长 4.6% 左右、GDP 约 148 万亿元，再次点出“2027 年将召开党的二十一大”","explainer":"新年贺词提到“国产智算集群拔地而起”和“中俄美三国元首实现历史性会晤”，未直接提芯片或“卡脖子”；茶话会讲话称“坚定不移推进祖国统一大业”，七常委与韩正出席、王沪宁主持。继 12-25 民主生活会后，二十一大已成为明年主轴，增长 4.6% 为领导人口径的预估，国家统计局正式数据待 1 月发布。","noiseLevel":"L3","tags":[],"source":"https://www.news.cn/politics/leaders/20261231/ecc7071401e24623a393346bad70c9b6/c.html"},
+    {"id":"20261231-tw-pla1","date":"2026-12-31","line":"tw","title":"台防务部门：12-30 至 12-31 早 6 时解放军军机仅 1 架次，但舰艇增至 7 艘、公务船 5 艘，另有 2 个气球","explainer":"空中活动继续处于低位，海上力量和海警等公务船反而增多，与 12-28 美方批评的“台湾以东海上执法行动”相呼应，显示施压重心偏向海上灰色地带。据台湾国防部数据，2026 年 1–11 月解放军军机 2558 架次，较 2025 年同期减少约 48%。","noiseLevel":"L2","tags":["pla"],"source":"https://www.defconlevel.com/alert/2026-12-31-1-sorties-of-pla-aircraft-7-plan-vessels-and-5-official-ships-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"}
+  ],
+  "formulations": [],
+  "statements": [
+    {"pid":"xjp","date":"2026-12-31","topic":"ai","quote":"当前，人工智能迅猛发展，国产智算集群拔地而起","source":"二〇二七年新年贺词（新华社，光明网转载）","url":"https://politics.gmw.cn/2026-12/31/content_39186419.htm"},
+    {"pid":"xjp","date":"2026-12-31","topic":"tw","quote":"深化两岸交流合作，坚定不移推进祖国统一大业。","source":"全国政协新年茶话会讲话（新华社）","url":"https://www.news.cn/politics/leaders/20261231/ecc7071401e24623a393346bad70c9b6/c.html"}
+  ],
+  "thermoUpdates": [],
+  "pbocUpdates": [],
+  "pbocEvents": [
+    {"d":"2026-12-25","t":"1 年期 MLF 投放 2000 亿、到期 4000 亿，连续第三个月缩量（补录）","dir":"neu","n":"MLF 净回笼 2000 亿，与买断式逆回购净投放 2000 亿相抵，12 月中期流动性净投放为零（11 月净回笼 5000 亿）；央行用短端工具保跨年，中期“水位”没加，降准仍是更可能的总量工具（据第一财经）。"},
+    {"d":"2026-12-31","t":"全国人大常委会通过修改中国人民银行法的决定和金融法","dir":"neu","n":"为央行职责和金融监管搭新的法律框架，修改具体条文待全文公布；不是利率或流动性动作，影响在于中长期制度。"}
+  ],
+  "tickerUpdates": [],
+  "memberUpdates": [
+    {"id":"bte","name":"巴特尔","role":"自然资源部部长（新任）","status":"promoted","fall":"","cat":"party","date":"2026-12-31","note":"十四届全国人大常委会第二十六次会议决定任命；原任职务与中委身份本次未从通稿核实。"},
+    {"id":"xtl","name":"肖天亮","role":"全国人大教育科学文化卫生委员会原委员（军队将领）","status":"ok","fall":"","cat":"mil","date":"2026-12-31","note":"人大常委会表决免去其人大教科文卫委员会委员职务，通稿未说明原因，未见被查通报；军队将领在人大专委会被免职常被外界关注，但目前不能据此推断其状态。"}
+  ]
+}
